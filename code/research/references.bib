@@ -1,0 +1,391 @@
+% =====================================================================
+% references.bib
+% CSE 307/407 Structural Bioinformatics -- Project Proposal
+%
+% Consolidated. Contains only entries cited by:
+%   proposal_sections_v2.tex   (Sections 1-2)
+%   sections_3_to_5.tex        (Sections 3-5)
+%   section_6_experiments.tex  (Section 6)
+%
+% Primary paper: chen2005algorithms
+%
+% Verification key:
+%   [V]  = bibliographic details verified against an authoritative source
+%          (PubMed / publisher page / DOI landing page)
+%   [V*] = standard citation, cross-checked against citing sources
+%
+% Four errors were found in the reference lists of the two Chen et al.
+% papers; each is noted at the relevant entry below.
+% =====================================================================
+
+
+% ---------------------------------------------------------------------
+% PRIMARY PAPER AND THE AUTHORS' SUBSEQUENT WORK
+% ---------------------------------------------------------------------
+
+% [V] PSB 2005, 10:334-345. Lehigh Informatics Lab publication record.
+@inproceedings{chen2005algorithms,
+  author    = {Chen, Brian Y. and Fofanov, Viacheslav Y. and
+               Kristensen, David M. and Kimmel, Marek and Lichtarge, Olivier
+               and Kavraki, Lydia E.},
+  title     = {Algorithms for Structural Comparison and Statistical Analysis
+               of {3D} Protein Motifs},
+  booktitle = {Proceedings of the Pacific Symposium on Biocomputing (PSB 2005)},
+  volume    = {10},
+  pages     = {334--345},
+  year      = {2005}
+}
+
+% [V] Lehigh Informatics Lab biblio; cited in the JBCB 2007 reference list.
+@inproceedings{chen2006geometric,
+  author    = {Chen, Brian Y. and Fofanov, Viacheslav Y. and Bryant, Drew H.
+               and Dodson, Brad D. and Kristensen, David M. and
+               Lisewski, Andreas M. and Kimmel, Marek and Lichtarge, Olivier
+               and Kavraki, Lydia E.},
+  title     = {Geometric Sieving: Automated Distributed Optimization of {3D}
+               Motifs for Protein Function Prediction},
+  booktitle = {Proceedings of the Tenth Annual International Conference on
+               Computational Molecular Biology (RECOMB 2006)},
+  pages     = {500--515},
+  year      = {2006},
+  address   = {Venice, Italy}
+}
+
+% [V] PMID 17369649; DOI confirmed via the CSB 2006 proceedings.
+@inproceedings{chen2006cavity,
+  author    = {Chen, Brian Y. and Bryant, Drew H. and Fofanov, Viacheslav Y.
+               and Kristensen, David M. and Cruess, Amanda E. and Kimmel, Marek
+               and Lichtarge, Olivier and Kavraki, Lydia E.},
+  title     = {Cavity-Aware Motifs Reduce False Positives in Protein Function
+               Prediction},
+  booktitle = {Proceedings of the 2006 IEEE Computational Systems
+               Bioinformatics Conference (CSB 2006)},
+  pages     = {311--323},
+  year      = {2006},
+  address   = {Stanford, CA, USA},
+  doi       = {10.1142/9781860947575_0037}
+}
+
+% [V] J. Comput. Biol. 14(6):791-816, 2007; DOI 10.1089/cmb.2007.R017.
+@article{chen2007mash,
+  author  = {Chen, Brian Y. and Fofanov, Viacheslav Y. and Bryant, Drew H.
+             and Dodson, Brad D. and Kristensen, David M. and
+             Lisewski, Andreas M. and Kimmel, Marek and Lichtarge, Olivier
+             and Kavraki, Lydia E.},
+  title   = {The {MASH} Pipeline for Protein Function Prediction and an
+             Algorithm for the Geometric Refinement of {3D} Motifs},
+  journal = {Journal of Computational Biology},
+  volume  = {14},
+  number  = {6},
+  pages   = {791--816},
+  year    = {2007},
+  doi     = {10.1089/cmb.2007.R017}
+}
+
+% [V*] BMC Bioinformatics 11:555, 2010; PMC2996407.
+@article{moll2010labelhash,
+  author  = {Moll, Mark and Bryant, Drew H. and Kavraki, Lydia E.},
+  title   = {The {LabelHash} Algorithm for Substructure Matching},
+  journal = {BMC Bioinformatics},
+  volume  = {11},
+  pages   = {555},
+  year    = {2010},
+  doi     = {10.1186/1471-2105-11-555}
+}
+
+
+% ---------------------------------------------------------------------
+% EVOLUTIONARY TRACE AND CONSERVATION SCORING
+% ---------------------------------------------------------------------
+
+% [V*] J. Mol. Biol. 257(2):342-358, 1996.
+@article{lichtarge1996evolutionary,
+  author  = {Lichtarge, Olivier and Bourne, Henry R. and Cohen, Fred E.},
+  title   = {An Evolutionary Trace Method Defines Binding Surfaces Common to
+             Protein Families},
+  journal = {Journal of Molecular Biology},
+  volume  = {257},
+  number  = {2},
+  pages   = {342--358},
+  year    = {1996},
+  doi     = {10.1006/jmbi.1996.0167}
+}
+
+% [V*] J. Mol. Biol. 274(3):325-337, 1997.
+%      NOTE: the CSB 2006 reference list (ref. 24) prints "274:325-7"; the
+%      full page range is 325--337.
+@article{lichtarge1997identification,
+  author  = {Lichtarge, Olivier and Yamamoto, Keith R. and Cohen, Fred E.},
+  title   = {Identification of Functional Surfaces of the Zinc Binding Domains
+             of Intracellular Receptors},
+  journal = {Journal of Molecular Biology},
+  volume  = {274},
+  number  = {3},
+  pages   = {325--337},
+  year    = {1997},
+  doi     = {10.1006/jmbi.1997.1395}
+}
+
+% [V*] J. Mol. Biol. 336(5):1265-1282, 2004. The entropy-hybrid ET ranking.
+@article{mihalek2004family,
+  author  = {Mihalek, Ivana and Re{\v{s}}, Ivica and Lichtarge, Olivier},
+  title   = {A Family of Evolution-Entropy Hybrid Methods for Ranking of
+             Protein Residues by Importance},
+  journal = {Journal of Molecular Biology},
+  volume  = {336},
+  number  = {5},
+  pages   = {1265--1282},
+  year    = {2004},
+  doi     = {10.1016/j.jmb.2003.12.078}
+}
+
+% [V] Protein Science 32(3):e4582, 2023; PMC9942591. Fallback for ET.
+@article{yariv2023consurf,
+  author  = {Yariv, Barak and Yariv, Elon and Kessel, Amit and Masrati, Gal and
+             Chorin, Adi Ben and Martz, Eric and Mayrose, Itay and Pupko, Tal
+             and Ben-Tal, Nir},
+  title   = {Using Evolutionary Data to Make Sense of Macromolecules with a
+             ``Face-Lifted'' {ConSurf}},
+  journal = {Protein Science},
+  volume  = {32},
+  number  = {3},
+  pages   = {e4582},
+  year    = {2023},
+  doi     = {10.1002/pro.4582}
+}
+
+
+% ---------------------------------------------------------------------
+% COMPARISON METHODS AND MOTIF TEMPLATES
+% ---------------------------------------------------------------------
+
+% [V*] Nucleic Acids Research 25(17):3389-3402, 1997.
+@article{altschul1997gapped,
+  author  = {Altschul, Stephen F. and Madden, Thomas L. and
+             Sch{\"a}ffer, Alejandro A. and Zhang, Jinghui and Zhang, Zheng
+             and Miller, Webb and Lipman, David J.},
+  title   = {Gapped {BLAST} and {PSI-BLAST}: A New Generation of Protein
+             Database Search Programs},
+  journal = {Nucleic Acids Research},
+  volume  = {25},
+  number  = {17},
+  pages   = {3389--3402},
+  year    = {1997},
+  doi     = {10.1093/nar/25.17.3389}
+}
+
+% [V] J. Mol. Biol. 233(1):123-138, 1993; PMID 8377180.
+%     NOTE: the PSB 2005 reference list (ref. 15) dates this to 1990.
+%     The correct year is 1993.
+@article{holm1993protein,
+  author  = {Holm, Liisa and Sander, Chris},
+  title   = {Protein Structure Comparison by Alignment of Distance Matrices},
+  journal = {Journal of Molecular Biology},
+  volume  = {233},
+  number  = {1},
+  pages   = {123--138},
+  year    = {1993},
+  doi     = {10.1006/jmbi.1993.1489}
+}
+
+% [V] Bioinformatics 19(13):1644-1649, 2003. JESS.
+@article{barker2003algorithm,
+  author  = {Barker, Jonathan A. and Thornton, Janet M.},
+  title   = {An Algorithm for Constraint-Based Structural Template Matching:
+             Application to {3D} Templates with Statistical Analysis},
+  journal = {Bioinformatics},
+  volume  = {19},
+  number  = {13},
+  pages   = {1644--1649},
+  year    = {2003},
+  doi     = {10.1093/bioinformatics/btg226}
+}
+
+% [V*] J. Mol. Biol. 326(5):1307-1316, 2003. PINTS statistical model.
+@article{stark2003model,
+  author  = {Stark, Alexander and Sunyaev, Shamil and Russell, Robert B.},
+  title   = {A Model for Statistical Significance of Local Similarities in
+             Structure},
+  journal = {Journal of Molecular Biology},
+  volume  = {326},
+  number  = {5},
+  pages   = {1307--1316},
+  year    = {2003},
+  doi     = {10.1016/S0022-2836(03)00045-7}
+}
+
+% [V] Nucleic Acids Research 31(13):3324-3327, 2003; PMID 12824318.
+%     NOTE: the PSB 2005 reference list (ref. 8) gives the first author as
+%     "Laing M.P."; the correct surname is Liang.
+@article{liang2003webfeature,
+  author  = {Liang, Mike P. and Banatao, D. Rey and Klein, Teri E. and
+             Brutlag, Douglas L. and Altman, Russ B.},
+  title   = {{WebFEATURE}: An Interactive Web Tool for Identifying and
+             Visualizing Functional Sites on Macromolecular Structures},
+  journal = {Nucleic Acids Research},
+  volume  = {31},
+  number  = {13},
+  pages   = {3324--3327},
+  year    = {2003},
+  doi     = {10.1093/nar/gkg553}
+}
+
+% [V*] IEEE Computational Science and Engineering 4(4):10-21, 1997.
+@article{wolfson1997geometric,
+  author  = {Wolfson, Haim J. and Rigoutsos, Isidore},
+  title   = {Geometric Hashing: An Overview},
+  journal = {IEEE Computational Science and Engineering},
+  volume  = {4},
+  number  = {4},
+  pages   = {10--21},
+  year    = {1997},
+  doi     = {10.1109/99.641604}
+}
+
+% [V*] Proc. IEEE Conf. on Computer Vision, pp. 238-249, 1988.
+@inproceedings{lamdan1988geometric,
+  author    = {Lamdan, Yehezkel and Wolfson, Haim J.},
+  title     = {Geometric Hashing: A General and Efficient Model-Based
+               Recognition Scheme},
+  booktitle = {Proceedings of the IEEE International Conference on
+               Computer Vision (ICCV)},
+  pages     = {238--249},
+  year      = {1988}
+}
+
+% [V*] Prot. Eng. 11(4):263-277, 1998. The GH formulation the authors
+%      reimplemented as their speed baseline.
+@article{rosen1998molecular,
+  author  = {Rosen, Meir and Lin, Shuo Liang and Wolfson, Haim and
+             Nussinov, Ruth},
+  title   = {Molecular Shape Comparisons in Searches for Active Sites and
+             Functional Similarity},
+  journal = {Protein Engineering},
+  volume  = {11},
+  number  = {4},
+  pages   = {263--277},
+  year    = {1998},
+  doi     = {10.1093/protein/11.4.263}
+}
+
+% [V*] Protein Science 5(6):1001-1013, 1996. Ser-His-Asp catalytic templates.
+@article{wallace1996derivation,
+  author  = {Wallace, Andrew C. and Laskowski, Roman A. and Thornton, Janet M.},
+  title   = {Derivation of {3D} Coordinate Templates for Searching Structural
+             Databases: Application to {S}er-{H}is-{A}sp Catalytic Triads in
+             the Serine Proteinases and Lipases},
+  journal = {Protein Science},
+  volume  = {5},
+  number  = {6},
+  pages   = {1001--1013},
+  year    = {1996},
+  doi     = {10.1002/pro.5560050602}
+}
+
+% [V*] Proc. ISAAC, 1994. NP-hardness of point-set congruity.
+@inproceedings{akutsu1994determining,
+  author    = {Akutsu, Tatsuya},
+  title     = {On Determining the Congruity of Point Sets in Higher
+               Dimensions},
+  booktitle = {Proceedings of the 5th International Symposium on Algorithms
+               and Computation (ISAAC)},
+  pages     = {38--46},
+  year      = {1994}
+}
+
+
+% ---------------------------------------------------------------------
+% STATISTICS
+% ---------------------------------------------------------------------
+
+% [V*] Chapman and Hall, London, 1986.
+@book{silverman1986density,
+  author    = {Silverman, Bernard W.},
+  title     = {Density Estimation for Statistics and Data Analysis},
+  publisher = {Chapman and Hall},
+  address   = {London, UK},
+  year      = {1986}
+}
+
+% [V*] J. Roy. Statist. Soc. Ser. B 53(3):683-690, 1991.
+@article{sheather1991reliable,
+  author  = {Sheather, Simon J. and Jones, Michael C.},
+  title   = {A Reliable Data-Based Bandwidth Selection Method for Kernel
+             Density Estimation},
+  journal = {Journal of the Royal Statistical Society, Series B},
+  volume  = {53},
+  number  = {3},
+  pages   = {683--690},
+  year    = {1991}
+}
+
+% [V*] Ann. Math. Statist. 22(4):592-596, 1951.
+%     NOTE: the PSB 2005 reference list (ref. 28) dates this to December
+%     2003. Volume 22 of the Annals of Mathematical Statistics is 1951.
+@article{birnbaum1951onesided,
+  author  = {Birnbaum, Z. W. and Tingey, Fred H.},
+  title   = {One-Sided Confidence Contours for Probability Distribution
+             Functions},
+  journal = {The Annals of Mathematical Statistics},
+  volume  = {22},
+  number  = {4},
+  pages   = {592--596},
+  year    = {1951},
+  doi     = {10.1214/aoms/1177729550}
+}
+
+
+% ---------------------------------------------------------------------
+% DATABASES
+% ---------------------------------------------------------------------
+
+% [V*] Nucleic Acids Research 28(1):235-242, 2000.
+@article{berman2000pdb,
+  author  = {Berman, Helen M. and Westbrook, John and Feng, Zukang and
+             Gilliland, Gary and Bhat, T. N. and Weissig, Helge and
+             Shindyalov, Ilya N. and Bourne, Philip E.},
+  title   = {The {P}rotein {D}ata {B}ank},
+  journal = {Nucleic Acids Research},
+  volume  = {28},
+  number  = {1},
+  pages   = {235--242},
+  year    = {2000},
+  doi     = {10.1093/nar/28.1.235}
+}
+
+% [V] Nucleic Acids Research 52(D1):D368-D375, 2024; PMID 37933859.
+@article{varadi2024alphafold,
+  author  = {Varadi, Mihaly and Bertoni, Damian and Magana, Paulyna and
+             Paramval, Urmila and Pidruchna, Ivanna and
+             Radhakrishnan, Malarvizhi and Tsenkov, Maxim and Nair, Sreenath
+             and Mirdita, Milot and Yeo, Jingi and Kovalevskiy, Oleg and
+             Tunyasuvunakool, Kathryn and Laydon, Agata and
+             {\v{Z}}{\'i}dek, Augustin and Tomlinson, Hamish and
+             Hariharan, Dhavanthi and Abrahamson, Josh and Green, Tim and
+             Jumper, John and Birney, Ewan and Steinegger, Martin and
+             Hassabis, Demis and Velankar, Sameer},
+  title   = {{A}lpha{F}old {P}rotein {S}tructure {D}atabase in 2024: Providing
+             Structure Coverage for over 214 Million Protein Sequences},
+  journal = {Nucleic Acids Research},
+  volume  = {52},
+  number  = {D1},
+  pages   = {D368--D375},
+  year    = {2024},
+  doi     = {10.1093/nar/gkad1011}
+}
+
+% [V] Nucleic Acids Research 46(D1):D618-D623, 2018; PMID 29106569.
+%     M-CSA merges the former Catalytic Site Atlas and MACiE.
+@article{ribeiro2018mcsa,
+  author  = {Ribeiro, Ant{\'o}nio J. M. and Holliday, Gemma L. and
+             Furnham, Nicholas and Tyzack, Jonathan D. and Ferris, Katherine
+             and Thornton, Janet M.},
+  title   = {Mechanism and Catalytic Site Atlas ({M-CSA}): A Database of
+             Enzyme Reaction Mechanisms and Active Sites},
+  journal = {Nucleic Acids Research},
+  volume  = {46},
+  number  = {D1},
+  pages   = {D618--D623},
+  year    = {2018},
+  doi     = {10.1093/nar/gkx1012}
+}

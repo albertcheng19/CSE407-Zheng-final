@@ -1,0 +1,434 @@
+[
+  {
+    "motif": "16pk",
+    "target": "7B4V/model1/chain2:A",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 128
+  },
+  {
+    "motif": "16pk",
+    "target": "9NCD/model1/chain1:L",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 214
+  },
+  {
+    "motif": "16pk",
+    "target": "2QY1/model1/chain2:B",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 330
+  },
+  {
+    "motif": "16pk",
+    "target": "6NPS/model1/chain1:A",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 968
+  },
+  {
+    "motif": "1a3k",
+    "target": "2IG6/model1/chain2:B",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 139
+  },
+  {
+    "motif": "1a3k",
+    "target": "1IU8/model1/chain1:A",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 206
+  },
+  {
+    "motif": "1a3k",
+    "target": "4FCC/model1/chain1:A",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 442
+  },
+  {
+    "motif": "1a3k",
+    "target": "8QDQ/model1/chain2:B",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 827
+  },
+  {
+    "motif": "1a6m",
+    "target": "5YDE/model1/chain1:A",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 111
+  },
+  {
+    "motif": "1a6m",
+    "target": "2Y0O/model1/chain1:A",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 171
+  },
+  {
+    "motif": "1a6m",
+    "target": "9DKS/model1/chain1:B",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 347
+  },
+  {
+    "motif": "1a6m",
+    "target": "7WJ9/model1/chain1:A",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 733
+  },
+  {
+    "motif": "1aky",
+    "target": "9LUA/model1/chain1:A",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 87
+  },
+  {
+    "motif": "1aky",
+    "target": "7K8N/model1/chain2:B",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 214
+  },
+  {
+    "motif": "1aky",
+    "target": "3S2E/model1/chain2:B",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 340
+  },
+  {
+    "motif": "1aky",
+    "target": "7EOX/model1/chain1:A",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 634
+  },
+  {
+    "motif": "1amk",
+    "target": "7COH/model1/chain6:F",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 91
+  },
+  {
+    "motif": "1amk",
+    "target": "5FTZ/model1/chain1:A",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 172
+  },
+  {
+    "motif": "1amk",
+    "target": "3UG3/model1/chain1:A",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 482
+  },
+  {
+    "motif": "1amk",
+    "target": "7NPA/model1/chain14:N",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 616
+  },
+  {
+    "motif": "1bqk",
+    "target": "2ZON/model1/chain4:G",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 81
+  },
+  {
+    "motif": "1bqk",
+    "target": "3KZP/model1/chain2:B",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 232
+  },
+  {
+    "motif": "1bqk",
+    "target": "8H6Q/model1/chain1:A",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 334
+  },
+  {
+    "motif": "1bqk",
+    "target": "6B05/model1/chain1:A",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 896
+  },
+  {
+    "motif": "1f8eA",
+    "target": "1ZVH/model1/chain1:L",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 127
+  },
+  {
+    "motif": "1f8eA",
+    "target": "3CJW/model1/chain1:A",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 207
+  },
+  {
+    "motif": "1f8eA",
+    "target": "8VMK/model1/chain2:B",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 301
+  },
+  {
+    "motif": "1f8eA",
+    "target": "3NVW/model1/chain6:L",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 745
+  },
+  {
+    "motif": "1finA",
+    "target": "9RXW/model1/chain2:B",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 91
+  },
+  {
+    "motif": "1finA",
+    "target": "9YEB/model1/chain1:A",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 291
+  },
+  {
+    "motif": "1finA",
+    "target": "3WMY/model1/chain1:A",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 302
+  },
+  {
+    "motif": "1finA",
+    "target": "6ZTX/model1/chain2:B",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 727
+  },
+  {
+    "motif": "1juk",
+    "target": "2GMY/model1/chain2:B",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 146
+  },
+  {
+    "motif": "1juk",
+    "target": "6T5A/model1/chain7:G",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 276
+  },
+  {
+    "motif": "1juk",
+    "target": "2JER/model1/chain5:E",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 367
+  },
+  {
+    "motif": "1juk",
+    "target": "9QZ8/model1/chain1:A",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 600
+  },
+  {
+    "motif": "1ukrA",
+    "target": "4GT8/model1/chain1:A",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 133
+  },
+  {
+    "motif": "1ukrA",
+    "target": "9L35/model1/chain1:A",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 297
+  },
+  {
+    "motif": "1ukrA",
+    "target": "8HHV/model1/chain1:A",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 479
+  },
+  {
+    "motif": "1ukrA",
+    "target": "6E0V/model1/chain1:A",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 602
+  },
+  {
+    "motif": "3lzt",
+    "target": "8EHD/model1/chain1:A",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 101
+  },
+  {
+    "motif": "3lzt",
+    "target": "5MLD/model1/chain7:G",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 252
+  },
+  {
+    "motif": "3lzt",
+    "target": "5D6E/model1/chain1:A",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 370
+  },
+  {
+    "motif": "3lzt",
+    "target": "3SXX/model1/chain2:B",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 664
+  },
+  {
+    "motif": "7a3hA",
+    "target": "3SUM/model1/chain3:C",
+    "length_bin": [
+      80,
+      150
+    ],
+    "length": 136
+  },
+  {
+    "motif": "7a3hA",
+    "target": "2P5Q/model1/chain3:C",
+    "length_bin": [
+      150,
+      300
+    ],
+    "length": 160
+  },
+  {
+    "motif": "7a3hA",
+    "target": "7DBJ/model1/chain2:B",
+    "length_bin": [
+      300,
+      600
+    ],
+    "length": 333
+  },
+  {
+    "motif": "7a3hA",
+    "target": "8IC7/model1/chain1:B",
+    "length_bin": [
+      600,
+      1000
+    ],
+    "length": 855
+  }
+]

@@ -1,0 +1,62 @@
+nadd =  75
+npair =  35100
+nseq =  543
+nlen =  588
+use multipair, weighti=2.7!
+nadd = 75
+rescale = 1
+    0 / 468 (thread    0)  100 / 468 (thread    1)  200 / 468 (thread    1)  300 / 468 (thread    0)  400 / 468 (thread    0)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 75
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 468
+njobc = 469
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 75 (thread 0)                    STEP 1 / 75 (thread 1)                    WARNING: negative branch length -0.134073, step 333-0
+ccSTEP 2 / 75 (thread 1)                    cSTEP 3 / 75 (thread 0)                    WARNING: negative branch length -0.119908, step 209-0
+STEP 4 / 75 (thread 1)                    cWARNING: negative branch length -0.447083, step 463-0
+cSTEP 5 / 75 (thread 0)                    WARNING: negative branch length -0.269286, step 411-1
+cSTEP 6 / 75 (thread 0)                    cSTEP 7 / 75 (thread 1)                    cSTEP 8 / 75 (thread 0)                    cSTEP 9 / 75 (thread 1)                    cSTEP 10 / 75 (thread 0)                    cSTEP 11 / 75 (thread 1)                    cSTEP 12 / 75 (thread 0)                    cSTEP 13 / 75 (thread 1)                    cSTEP 14 / 75 (thread 0)                    cSTEP 15 / 75 (thread 1)                    cSTEP 16 / 75 (thread 0)                    cSTEP 17 / 75 (thread 1)                    cSTEP 18 / 75 (thread 0)                    cSTEP 19 / 75 (thread 0)                    cSTEP 20 / 75 (thread 1)                    cSTEP 21 / 75 (thread 0)                    cSTEP 22 / 75 (thread 1)                    cSTEP 23 / 75 (thread 0)                    cSTEP 24 / 75 (thread 1)                    cSTEP 25 / 75 (thread 0)                    cSTEP 26 / 75 (thread 1)                    cSTEP 27 / 75 (thread 0)                    cSTEP 28 / 75 (thread 1)                    cSTEP 29 / 75 (thread 0)                    cSTEP 30 / 75 (thread 1)                    cSTEP 31 / 75 (thread 0)                    cSTEP 32 / 75 (thread 1)                    cSTEP 33 / 75 (thread 0)                    cSTEP 34 / 75 (thread 1)                    cSTEP 35 / 75 (thread 0)                    cSTEP 36 / 75 (thread 1)                    cSTEP 37 / 75 (thread 0)                    cSTEP 38 / 75 (thread 1)                    cSTEP 39 / 75 (thread 0)                    cSTEP 40 / 75 (thread 1)                    cSTEP 41 / 75 (thread 0)                    cSTEP 42 / 75 (thread 1)                    cSTEP 43 / 75 (thread 0)                    cSTEP 44 / 75 (thread 1)                    cSTEP 45 / 75 (thread 0)                    cSTEP 46 / 75 (thread 1)                    cSTEP 47 / 75 (thread 0)                    cSTEP 48 / 75 (thread 1)                    cSTEP 49 / 75 (thread 0)                    cSTEP 50 / 75 (thread 1)                    cSTEP 51 / 75 (thread 1)                    STEP 52 / 75 (thread 0)                    ccSTEP 53 / 75 (thread 1)                    STEP 54 / 75 (thread 0)                    ccSTEP 55 / 75 (thread 1)                    cSTEP 56 / 75 (thread 0)                    cSTEP 57 / 75 (thread 1)                    cSTEP 58 / 75 (thread 0)                    cSTEP 59 / 75 (thread 1)                    cSTEP 60 / 75 (thread 0)                    cSTEP 61 / 75 (thread 1)                    cSTEP 62 / 75 (thread 0)                    cSTEP 63 / 75 (thread 1)                    cSTEP 64 / 75 (thread 0)                    cSTEP 65 / 75 (thread 1)                    cSTEP 66 / 75 (thread 0)                    cSTEP 67 / 75 (thread 1)                    cSTEP 68 / 75 (thread 1)                    cSTEP 69 / 75 (thread 0)                    cSTEP 70 / 75 (thread 0)                    cSTEP 71 / 75 (thread 1)                    cSTEP 72 / 75 (thread 0)                    cSTEP 73 / 75 (thread 0)                    STEP 74 / 75 (thread 1)                    cc
+
+Combining ..
+0 / 75 0 / 75   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 3176 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

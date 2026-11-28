@@ -1,0 +1,54 @@
+nadd = 8
+nthread = 2
+nthreadpair = 2
+nthreadtb = 2
+ppenalty_ex = 0
+stacksize: 8192 kb
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+    1 / 446 (thread    0)  101 / 446 (thread    1)  201 / 446 (thread    0)  301 / 446 (thread    0)  401 / 446 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 446   10 / 446   20 / 446   30 / 446   40 / 446   50 / 446   60 / 446   70 / 446   80 / 446   90 / 446  100 / 446  110 / 446  120 / 446  130 / 446  140 / 446  150 / 446  160 / 446  170 / 446  180 / 446  190 / 446  200 / 446  210 / 446  220 / 446  230 / 446  240 / 446  250 / 446  260 / 446  270 / 446  280 / 446  290 / 446  300 / 446  310 / 446  320 / 446  330 / 446  340 / 446  350 / 446  360 / 446  370 / 446  380 / 446  390 / 446  400 / 446  410 / 446  420 / 446  430 / 446  440 / 446
+done.
+
+Progressive alignment 1/2... 
+STEP     1 / 445  fSTEP     4 / 445  fSTEP     5 / 445  fSTEP    24 / 445  fSTEP    60 / 445  fSTEP   136 / 445  fSTEP   407 / 445  fSTEP   439 / 445  d
+done.
+
+Making a distance matrix from msa.. 
+    0 / 446 (thread    0)  100 / 446 (thread    1)  200 / 446 (thread    0)  300 / 446 (thread    0)  400 / 446 (thread    1)
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 446   10 / 446   20 / 446   30 / 446   40 / 446   50 / 446   60 / 446   70 / 446   80 / 446   90 / 446  100 / 446  110 / 446  120 / 446  130 / 446  140 / 446  150 / 446  160 / 446  170 / 446  180 / 446  190 / 446  200 / 446  210 / 446  220 / 446  230 / 446  240 / 446  250 / 446  260 / 446  270 / 446  280 / 446  290 / 446  300 / 446  310 / 446  320 / 446  330 / 446  340 / 446  350 / 446  360 / 446  370 / 446  380 / 446  390 / 446  400 / 446  410 / 446  420 / 446  430 / 446  440 / 446
+done.
+
+Progressive alignment 2/2... 
+STEP     3 / 445  fSTEP     4 / 445  fSTEP     5 / 445  fSTEP    13 / 445  fSTEP    29 / 445  fSTEP   101 / 445  fSTEP   440 / 445  fSTEP   441 / 445  d
+done.
+
+disttbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 27 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

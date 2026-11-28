@@ -1,0 +1,106 @@
+{
+  "external_SC_CA": {
+    "cohort": "main",
+    "representation": "sc",
+    "motifs": [
+      "16pk",
+      "1a3k",
+      "1a6m",
+      "1aky",
+      "1amk",
+      "1bqk",
+      "1f8eA",
+      "1finA",
+      "1juk",
+      "1ukrA",
+      "3lzt",
+      "7a3hA"
+    ],
+    "full_cohort_effect_motifs": [
+      "16pk",
+      "1a3k",
+      "1a6m",
+      "1aky",
+      "1amk",
+      "1bqk",
+      "1f8eA",
+      "1finA",
+      "1juk",
+      "1ukrA",
+      "3lzt",
+      "7a3hA"
+    ],
+    "full_cohort_mean_effect_bounds": [
+      -0.03722714807602601,
+      -0.03719221484583377
+    ],
+    "n_motifs": 12,
+    "nonzero_pairs": 12,
+    "mean_difference": -0.03721002818061528,
+    "motif_bootstrap_95CI": [
+      -0.07959380514697433,
+      -0.0012339023427102623
+    ],
+    "exact_signed_rank_p": 0.2333984375,
+    "differences": [
+      -0.00027473501164321235,
+      0.007361871431388556,
+      -0.047690907132596605,
+      -0.008433462087693688,
+      -0.13678311075634975,
+      9.048463570970888e-06,
+      -0.15535167672196437,
+      0.04395571340976656,
+      -0.023459644208050245,
+      -0.16404981515512918,
+      0.005293566555598872,
+      0.03290281304571874
+    ],
+    "Holm_primary_p": 0.3125
+  },
+  "release_date_CA": {
+    "representation": "ca",
+    "motifs": [
+      "16pk",
+      "1a3k",
+      "1a6m",
+      "1aky",
+      "1amk",
+      "1bqk",
+      "1f8eA",
+      "1finA",
+      "1juk",
+      "1ukrA",
+      "3lzt",
+      "7a3hA"
+    ],
+    "full_cohort_mean_difference_bounds": [
+      -0.0040968631306608485,
+      -0.004077191595038331
+    ],
+    "n_motifs": 12,
+    "nonzero_pairs": 7,
+    "mean_difference": -0.004093682709820375,
+    "motif_bootstrap_95CI": [
+      -0.009578845809442517,
+      -0.00018096738658450253
+    ],
+    "exact_signed_rank_p": 0.15625,
+    "differences": [
+      0.0,
+      -0.0017774194469941385,
+      -0.007325064744542087,
+      0.00035701670091527193,
+      -0.030137155948958883,
+      -0.0006547435866926053,
+      0.0,
+      -0.011403886488673853,
+      0.0018170609971017966,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Holm_primary_p": 0.3125
+  },
+  "interpretation": "Two primary hypotheses fixed before extended scoring. Date contrast is current-coordinate composition, not historic reconstruction or a causal effect of database size."
+}

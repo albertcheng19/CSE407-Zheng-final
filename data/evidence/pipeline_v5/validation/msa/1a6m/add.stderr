@@ -1,0 +1,56 @@
+nadd = 4
+nthread = 2
+nthreadpair = 2
+nthreadtb = 2
+ppenalty_ex = 0
+stacksize: 8192 kb
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+
+There are 1 ambiguous characters.
+    1 / 383 (thread    0)  101 / 383 (thread    1)  201 / 383 (thread    1)  301 / 383 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 383   10 / 383   20 / 383   30 / 383   40 / 383   50 / 383   60 / 383   70 / 383   80 / 383   90 / 383  100 / 383  110 / 383  120 / 383  130 / 383  140 / 383  150 / 383  160 / 383  170 / 383  180 / 383  190 / 383  200 / 383  210 / 383  220 / 383  230 / 383  240 / 383  250 / 383  260 / 383  270 / 383  280 / 383  290 / 383  300 / 383  310 / 383  320 / 383  330 / 383  340 / 383  350 / 383  360 / 383  370 / 383  380 / 383
+done.
+
+Progressive alignment 1/2... 
+STEP     1 / 382  fSTEP     3 / 382  fSTEP     7 / 382  fSTEP    14 / 382  f
+done.
+
+Making a distance matrix from msa.. 
+    0 / 383 (thread    1)  100 / 383 (thread    1)  200 / 383 (thread    1)  300 / 383 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 383   10 / 383   20 / 383   30 / 383   40 / 383   50 / 383   60 / 383   70 / 383   80 / 383   90 / 383  100 / 383  110 / 383  120 / 383  130 / 383  140 / 383  150 / 383  160 / 383  170 / 383  180 / 383  190 / 383  200 / 383  210 / 383  220 / 383  230 / 383  240 / 383  250 / 383  260 / 383  270 / 383  280 / 383  290 / 383  300 / 383  310 / 383  320 / 383  330 / 383  340 / 383  350 / 383  360 / 383  370 / 383  380 / 383
+done.
+
+Progressive alignment 2/2... 
+STEP     1 / 382  fSTEP    13 / 382  fSTEP    16 / 382  fSTEP    20 / 382  f
+done.
+
+disttbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 34 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

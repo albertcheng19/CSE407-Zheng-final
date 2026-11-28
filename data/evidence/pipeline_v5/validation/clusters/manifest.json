@@ -1,0 +1,24 @@
+{
+  "key": "ea30784aac9bf52697d3f9781e6dae2b292a40e31f7140b8ebd249254c736d72",
+  "version": "15-6f452+ds-2",
+  "arguments": [
+    "wsl",
+    "-d",
+    "ZebraheartBench",
+    "--",
+    "mmseqs",
+    "easy-cluster",
+    "/mnt/d/autobiobench/mycourseproject/pipeline_v5/validation/clusters/candidates.fasta",
+    "/mnt/d/autobiobench/mycourseproject/pipeline_v5/validation/clusters/clusters_ea30784aac9b",
+    "/mnt/d/autobiobench/mycourseproject/pipeline_v5/validation/clusters/tmp_ea30784aac9b",
+    "--threads",
+    "4",
+    "--min-seq-id",
+    "0.7",
+    "-c",
+    "0.8",
+    "--cov-mode",
+    "0"
+  ],
+  "sha256": "d23b86fa2de2d2a7d3afa98feafa9964f712c303a9365420e24d7959939dc982"
+}

@@ -1,0 +1,128 @@
+{
+  "candidates": 224,
+  "entries": 232,
+  "candidate_status_counts": {
+    "function_supported_EC": 108,
+    "function_supported_name": 17,
+    "broader_family_supported": 25,
+    "function_conflict": 73,
+    "sequence_homolog_function_unresolved": 1
+  },
+  "chain_status_counts": {
+    "function_supported_EC": 217,
+    "function_supported_name": 32,
+    "broader_family_supported": 47,
+    "function_conflict": 92,
+    "sequence_homolog_function_unresolved": 1
+  },
+  "acquisition_errors": {},
+  "rules": {
+    "EC": {
+      "16pk": "2.7.2.3",
+      "1amk": "5.3.1.1",
+      "1aky": "2.7.4.3",
+      "1ukrA": "3.2.1.8",
+      "3lzt": "3.2.1.17",
+      "7a3hA": "3.2.1.4",
+      "1juk": "4.1.1.48",
+      "1f8eA": "3.2.1.18"
+    },
+    "description_terms": {
+      "16pk": [
+        [
+          "phosphoglycerate",
+          "kinase"
+        ]
+      ],
+      "1bqk": [
+        [
+          "pseudoazurin"
+        ],
+        [
+          "amicyanin"
+        ],
+        [
+          "plastocyanin"
+        ],
+        [
+          "azurin"
+        ],
+        [
+          "auracyanin"
+        ],
+        [
+          "cupredoxin"
+        ]
+      ],
+      "1amk": [
+        [
+          "triose",
+          "isomerase"
+        ]
+      ],
+      "1aky": [
+        [
+          "adenylate",
+          "kinase"
+        ],
+        [
+          "adenosine",
+          "monophosphate",
+          "kinase"
+        ]
+      ],
+      "1a6m": [
+        [
+          "myoglobin"
+        ]
+      ],
+      "1a3k": [
+        [
+          "galectin"
+        ]
+      ],
+      "1finA": [
+        [
+          "cyclin",
+          "dependent",
+          "kinase"
+        ]
+      ],
+      "1ukrA": [
+        [
+          "xylanase"
+        ]
+      ],
+      "3lzt": [
+        [
+          "lysozyme"
+        ]
+      ],
+      "7a3hA": [
+        [
+          "endoglucanase"
+        ],
+        [
+          "cellulase"
+        ]
+      ],
+      "1juk": [
+        [
+          "indole",
+          "glycerol",
+          "phosphate",
+          "synthase"
+        ]
+      ],
+      "1f8eA": [
+        [
+          "neuraminidase"
+        ],
+        [
+          "sialidase"
+        ]
+      ]
+    }
+  },
+  "scope": "annotation-supported status not geometry; broad family and conflicting function excluded from strict functional-positive cohort but retained in homolog cohort"
+}

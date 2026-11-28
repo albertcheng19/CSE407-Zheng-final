@@ -1,0 +1,11 @@
+{
+  "scope": "Exploratory descriptive X1 sensitivity; not an additional primary hypothesis",
+  "endpoint": "entry-balanced CDF at 1 Angstrom, late minus early",
+  "entry_length": "mean coordinate-residue count over all protein-chain/model records in the entry, independent of search scores",
+  "length_cutpoints_residues": [150, 300, 600],
+  "resolution": "minimum reported RCSB resolution_combined; missing values outside standardization support",
+  "resolution_cutpoints_A_inclusive_upper": [1.5, 1.8],
+  "support": "at least10 entries per release period within each joint stratum",
+  "standardization_weights": "pooled early+late entry proportions on shared support",
+  "unknown_scores": "propagate lower/upper event fractions; report identified ranges, not confidence intervals or a causal effect"
+}

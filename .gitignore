@@ -1,0 +1,12 @@
+/outputs/*
+!/outputs/.gitkeep
+/data/archives/
+__pycache__/
+*.pyc
+*.aux
+*.nav
+*.out
+*.snm
+*.toc
+*.log
+/.venv/

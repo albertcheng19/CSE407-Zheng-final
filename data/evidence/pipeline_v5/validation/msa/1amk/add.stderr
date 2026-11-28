@@ -1,0 +1,56 @@
+nadd = 42
+nthread = 2
+nthreadpair = 2
+nthreadtb = 2
+ppenalty_ex = 0
+stacksize: 8192 kb
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+
+There are 1 ambiguous characters.
+    1 / 509 (thread    0)  101 / 509 (thread    1)  201 / 509 (thread    1)  301 / 509 (thread    0)  401 / 509 (thread    0)  501 / 509 (thread    1)
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 509   10 / 509   20 / 509   30 / 509   40 / 509   50 / 509   60 / 509   70 / 509   80 / 509   90 / 509  100 / 509  110 / 509  120 / 509  130 / 509  140 / 509  150 / 509  160 / 509  170 / 509  180 / 509  190 / 509  200 / 509  210 / 509  220 / 509  230 / 509  240 / 509  250 / 509  260 / 509  270 / 509  280 / 509  290 / 509  300 / 509  310 / 509  320 / 509  330 / 509  340 / 509  350 / 509  360 / 509  370 / 509  380 / 509  390 / 509  400 / 509  410 / 509  420 / 509  430 / 509  440 / 509  450 / 509  460 / 509  470 / 509  480 / 509  490 / 509  500 / 509
+done.
+
+Progressive alignment 1/2... 
+STEP     1 / 508  fSTEP     2 / 508  fSTEP     3 / 508  fSTEP     5 / 508  fSTEP     6 / 508  fSTEP     7 / 508  fSTEP     8 / 508  fSTEP     9 / 508  fSTEP    10 / 508  fSTEP    11 / 508  fSTEP    13 / 508  fSTEP    14 / 508  fSTEP    16 / 508  fSTEP    17 / 508  fSTEP    20 / 508  fSTEP    25 / 508  fSTEP    27 / 508  fSTEP    40 / 508  fSTEP    53 / 508  fSTEP    60 / 508  fSTEP   179 / 508  fSTEP   189 / 508  fSTEP   228 / 508  fSTEP   280 / 508  fSTEP   313 / 508  fSTEP   346 / 508  fSTEP   417 / 508  fSTEP   425 / 508  fSTEP   441 / 508  fSTEP   462 / 508  fSTEP   469 / 508  fSTEP   482 / 508  fSTEP   484 / 508  fSTEP   486 / 508  fSTEP   487 / 508  fSTEP   491 / 508  fSTEP   492 / 508  fSTEP   496 / 508  f
+done.
+
+Making a distance matrix from msa.. 
+    0 / 509 (thread    1)  100 / 509 (thread    0)  200 / 509 (thread    0)  300 / 509 (thread    0)  400 / 509 (thread    1)  500 / 509 (thread    1)
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 509   10 / 509   20 / 509   30 / 509   40 / 509   50 / 509   60 / 509   70 / 509   80 / 509   90 / 509  100 / 509  110 / 509  120 / 509  130 / 509  140 / 509  150 / 509  160 / 509  170 / 509  180 / 509  190 / 509  200 / 509  210 / 509  220 / 509  230 / 509  240 / 509  250 / 509  260 / 509  270 / 509  280 / 509  290 / 509  300 / 509  310 / 509  320 / 509  330 / 509  340 / 509  350 / 509  360 / 509  370 / 509  380 / 509  390 / 509  400 / 509  410 / 509  420 / 509  430 / 509  440 / 509  450 / 509  460 / 509  470 / 509  480 / 509  490 / 509  500 / 509
+done.
+
+Progressive alignment 2/2... 
+STEP     1 / 508  fSTEP     4 / 508  fSTEP     5 / 508  fSTEP     6 / 508  fSTEP     7 / 508  fSTEP     8 / 508  fSTEP    11 / 508  fSTEP    12 / 508  fSTEP    14 / 508  fSTEP    15 / 508  fSTEP    16 / 508  fSTEP    17 / 508  fSTEP    19 / 508  fSTEP    20 / 508  fSTEP    21 / 508  fSTEP    23 / 508  fSTEP    24 / 508  fSTEP    31 / 508  fSTEP    51 / 508  fSTEP    99 / 508  fSTEP   116 / 508  fSTEP   188 / 508  fSTEP   243 / 508  fSTEP   286 / 508  fSTEP   339 / 508  fSTEP   364 / 508  fSTEP   434 / 508  fSTEP   446 / 508  fSTEP   460 / 508  fSTEP   465 / 508  fSTEP   480 / 508  fSTEP   483 / 508  fSTEP   489 / 508  fSTEP   494 / 508  fSTEP   498 / 508  fSTEP   501 / 508  f
+done.
+
+disttbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 73 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,54 @@
+nadd = 24
+nthread = 2
+nthreadpair = 2
+nthreadtb = 2
+ppenalty_ex = 0
+stacksize: 8192 kb
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+    1 / 404 (thread    0)  101 / 404 (thread    1)  201 / 404 (thread    0)  301 / 404 (thread    1)  401 / 404 (thread    1)
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 404   10 / 404   20 / 404   30 / 404   40 / 404   50 / 404   60 / 404   70 / 404   80 / 404   90 / 404  100 / 404  110 / 404  120 / 404  130 / 404  140 / 404  150 / 404  160 / 404  170 / 404  180 / 404  190 / 404  200 / 404  210 / 404  220 / 404  230 / 404  240 / 404  250 / 404  260 / 404  270 / 404  280 / 404  290 / 404  300 / 404  310 / 404  320 / 404  330 / 404  340 / 404  350 / 404  360 / 404  370 / 404  380 / 404  390 / 404  400 / 404
+done.
+
+Progressive alignment 1/2... 
+STEP     1 / 403  fSTEP     2 / 403  fSTEP     3 / 403  fSTEP     4 / 403  fSTEP     6 / 403  fSTEP     7 / 403  fSTEP     8 / 403  fSTEP     9 / 403  fSTEP    10 / 403  fSTEP    19 / 403  fSTEP    20 / 403  fSTEP    27 / 403  fSTEP    29 / 403  fSTEP    31 / 403  fSTEP    34 / 403  fSTEP    37 / 403  fSTEP    56 / 403  fSTEP    88 / 403  fSTEP    90 / 403  fSTEP   101 / 403  fSTEP   132 / 403  fSTEP   167 / 403  fSTEP   211 / 403  fSTEP   290 / 403  f
+done.
+
+Making a distance matrix from msa.. 
+    0 / 404 (thread    0)  100 / 404 (thread    1)  200 / 404 (thread    0)  300 / 404 (thread    0)  400 / 404 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 404   10 / 404   20 / 404   30 / 404   40 / 404   50 / 404   60 / 404   70 / 404   80 / 404   90 / 404  100 / 404  110 / 404  120 / 404  130 / 404  140 / 404  150 / 404  160 / 404  170 / 404  180 / 404  190 / 404  200 / 404  210 / 404  220 / 404  230 / 404  240 / 404  250 / 404  260 / 404  270 / 404  280 / 404  290 / 404  300 / 404  310 / 404  320 / 404  330 / 404  340 / 404  350 / 404  360 / 404  370 / 404  380 / 404  390 / 404  400 / 404
+done.
+
+Progressive alignment 2/2... 
+STEP     3 / 403  fSTEP     5 / 403  fSTEP     8 / 403  fSTEP     9 / 403  fSTEP    11 / 403  fSTEP    12 / 403  fSTEP    13 / 403  fSTEP    14 / 403  fSTEP    16 / 403  fSTEP    17 / 403  fSTEP    20 / 403  fSTEP    21 / 403  fSTEP    35 / 403  fSTEP    36 / 403  fSTEP    37 / 403  fSTEP    39 / 403  fSTEP    58 / 403  fSTEP    89 / 403  fSTEP   112 / 403  fSTEP   117 / 403  fSTEP   185 / 403  fSTEP   202 / 403  fSTEP   213 / 403  fSTEP   252 / 403  f
+done.
+
+disttbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 53 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

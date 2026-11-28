@@ -1,0 +1,156 @@
+\documentclass[aspectratio=169,11pt]{beamer}
+\usepackage{fontspec,booktabs,amsmath,graphicx}
+\setsansfont{Arial}
+\definecolor{navy}{HTML}{153149}
+\definecolor{teal}{HTML}{007C78}
+\definecolor{graytext}{HTML}{43525C}
+\setbeamercolor{normal text}{fg=navy,bg=white}
+\setbeamercolor{frametitle}{fg=navy}
+\setbeamercolor{structure}{fg=teal}
+\setbeamertemplate{navigation symbols}{}
+\setbeamertemplate{footline}{\hfill\color{graytext}\scriptsize CSE 407 \quad Ruizhe Zheng \quad \insertframenumber\hspace{.35cm}\vspace{.18cm}}
+\setbeamersize{text margin left=.68cm,text margin right=.68cm}
+\graphicspath{{code/presentation/assets/}}
+\newcommand{\kicker}[1]{\textcolor{teal}{\small\bfseries #1}\par\smallskip}
+\newcommand{\notefoot}[1]{\vfill{\scriptsize\color{graytext}#1}}
+\begin{document}
+\begin{frame}[plain]
+  \kicker{CSE 407 Structural Bioinformatics}
+  \vspace{.5cm}
+  {\LARGE\bfseries Does side-chain geometry improve\\[.14cm] protein motif search?\par}
+  \vspace{.4cm}
+  {\large Reproducing and extending Match Augmentation\par}
+  \vspace{.67cm}
+  Ruizhe Zheng \quad Lehigh University
+  \notefoot{Based on Chen et al., Pacific Symposium on Biocomputing, 2005.}
+\end{frame}
+
+\begin{frame}{The original question and my extension}
+  \begin{columns}[T,onlytextwidth]
+    \column{.47\textwidth}
+    \kicker{Chen et al. (2005)}
+    Can a search guided by evolutionary residue importance efficiently recover corresponding sites in homologs?
+
+    \medskip
+    Can a database of structural matches tell us how unusual a low LRMSD is?
+    \column{.47\textwidth}
+    \kicker{My proposal}
+    Holding the motif residues, ET ranks and labels fixed, does side-chain geometry improve homolog/background separation over C$\alpha$?
+
+    \medskip
+    I measure exact residue correspondence, family AUC and geometric rarity separately.
+  \end{columns}
+  \notefoot{LRMSD is the least root-mean-square displacement after a rigid fit. ET is Evolutionary Trace.}
+\end{frame}
+
+\begin{frame}{I reimplemented the ranked search}
+  \begin{enumerate}
+    \item Start with the three highest-ranked motif residues. Enumerate distinct, label-compatible target triples and screen their pair distances.
+    \item Fit a rigid rotation and translation. Keep the 30 best seeds with all seed residuals below 3~\AA.
+    \item Extend by rank within a 6~\AA{} vicinity. Refit at each step and check all residuals at a complete match.
+    \item Keep the lowest-LRMSD explored complete mapping. Preserve no-match and budget exhaustion as different outcomes.
+  \end{enumerate}
+  \notefoot{I wrote and checked the Python/Numba reimplementation with LLM assistance. Independent SVD checks covered 12,060 searches.}
+\end{frame}
+
+\begin{frame}{What changed in the dataset and why}
+  \small\raggedright
+  \begin{tabular}{>{\raggedright\arraybackslash}p{.20\textwidth}>{\raggedright\arraybackslash}p{.28\textwidth}>{\raggedright\arraybackslash}p{.45\textwidth}}
+    \toprule
+    & Published study & My experiment\\\midrule
+    Motifs and targets & 12 motifs, 73 homolog targets & Recovered the original residues, ranks and labels. Retained all 73 targets and cross-family comparisons.\\[.13cm]
+    Correspondence & Original family alignments & Original annotations were unavailable. Used fixed later alignments and independent positional checks.\\[.13cm]
+    Reference & 2003 snapshot, 55,305 split structures & Historical coordinates could not be reconstructed. Used 27,636 entries and all 64,602 protein chain/model records.\\[.13cm]
+    Exclusions & Historical archive composition & X-ray, resolution $\le$2~\AA, $R_{\mathrm{free}}\le.25$. Filters support side-chain analysis. Legacy file availability limits coverage.\\
+    \bottomrule
+  \end{tabular}
+\end{frame}
+
+\begin{frame}{Original paper and reproduction show family-dependent separation}
+  \begin{columns}[T,onlytextwidth]
+    \column{.48\textwidth}
+    \kicker{Published Figure 2}
+    \includegraphics[width=\linewidth]{original-figure2.png}
+
+    \small $69/73$ reported complete cognate correspondences
+    \column{.48\textwidth}
+    \kicker{My C$\alpha$ result}
+    \includegraphics[width=\linewidth]{current-figure2.pdf}
+
+    \small $61/73$ confirmed\quad Family macro-AUC $0.9082$
+  \end{columns}
+  \notefoot{Same 12 motifs and 73 target identifiers. Only finite LRMSDs are plotted here. V68N rejects the specified cognate mapping in both mutant targets.}
+\end{frame}
+
+\begin{frame}{Five residue representations on matched inputs}
+  \begin{columns}[T,onlytextwidth]
+    \column{.46\textwidth}
+    \kicker{What I changed}
+    C$\alpha$, C$\beta$, side-chain centroid, a fixed representative atom, and C$\alpha$ plus centroid
+
+    \medskip
+    Reused the same ET sites and label sets. Applied each representation to the motif and the target.
+    \column{.49\textwidth}
+    \kicker{What I evaluated}
+    224 sequence-family candidates, including 150 main positives and 73 function conflicts
+
+    \medskip
+    Built 60 separate geometric references using 3,876,120 model-chain searches. Used whole-entry exclusion for query rarity.
+  \end{columns}
+  \notefoot{Fixed representative atoms approximate the proposal's site-specific functional atom condition.}
+\end{frame}
+
+\begin{frame}{Side-chain centroids did not improve average separation}
+  \centering
+  \includegraphics[width=.9\textwidth,height=.61\textheight,keepaspectratio]{Fig2_AUC.pdf}
+
+  \medskip
+  \raggedright Extended cohort macro-AUC: C$\alpha$ $0.9036$ and centroid $0.8664$.
+
+  Mean paired $\Delta$AUC $=-0.0372$. Holm-adjusted $p=0.3125$ across the two primary tests.
+  \notefoot{Paired inference uses families. The panels have different background cohorts and represent separate comparisons.}
+\end{frame}
+
+\begin{frame}{Reference sampling kept the overall distribution close}
+  \begin{columns}[T,onlytextwidth]
+    \column{.43\textwidth}
+    \kicker{Published analysis}
+    The authors compared full-reference and repeatedly sampled distributions using 5\% subsets (Fig. 3). They used the fitted density to interpret LRMSDs (Fig. 4).
+
+    \medskip
+    \kicker{My analysis}
+    Over 5,000 draws per condition, the largest across-model 95th-percentile CDF errors were $0.0330$ at 5\% and $0.0227$ at 10\%.
+    \column{.53\textwidth}
+    \includegraphics[width=\linewidth]{Fig10_sampling_cdf.pdf}
+  \end{columns}
+  \notefoot{A small overall CDF error can still change the classification of an individual score near its threshold.}
+\end{frame}
+
+\begin{frame}{Geometric fits and functional correspondence address different decisions}
+  \begin{columns}[T,onlytextwidth]
+    \column{.47\textwidth}
+    \kicker{Expanded C$\alpha$ evaluation}
+    72 of 150 main-positive representatives returned the exact mapped site.
+
+    \medskip
+    In 18 more, a different correspondence scored better than the independently fitted cognate site.
+    \column{.47\textwidth}
+    \kicker{Implication}
+    More reference entries refine rarity estimates. A biologically wrong but lower-LRMSD fit requires better functional evidence or a different score.
+
+    \medskip
+    My five-representation test provides no general separation advantage for the side-chain centroid.
+  \end{columns}
+\end{frame}
+
+\begin{frame}{Reproduce the analysis}
+  \large\texttt{python runProject.py}
+
+  \medskip
+  \normalsize The runner prepares the frozen coordinate dataset, rebuilds search results and generates tables and figures under \texttt{outputs/}.
+
+  \medskip
+  The README identifies the inputs, commands, figures that correspond to the paper and the optional faster path for statistical review.
+  \notefoot{Chen BY, Fofanov VY, Kristensen DM, Kimmel M, Lichtarge O, Kavraki LE. Algorithms for Structural Comparison and Statistical Analysis of 3D Protein Motifs. PSB 2005, 334--345.}
+\end{frame}
+\end{document}

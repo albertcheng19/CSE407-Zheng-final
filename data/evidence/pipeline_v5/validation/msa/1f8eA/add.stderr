@@ -1,0 +1,44 @@
+outputhat23=0
+treein = 0
+compacttree = 0
+stacksize: 8192 kb
+rescale = 1
+All-to-all alignment.
+    0 / 37 (by thread   0)    10 / 37 (by thread   0)    20 / 37 (by thread   1)    30 / 37 (by thread   1) tbfast-pair (aa) Version 7.505
+alg=L, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+outputhat23=0
+Loading 'hat3.seed' ... 
+done.
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+tbutree = 1, compacttree = 0
+Constructing a UPGMA tree ... 
+    0 / 37   10 / 37   20 / 37   30 / 37
+done.
+
+Progressive alignment ... 
+STEP     2 /36 STEP     9 /36 STEP    10 /36 STEP    14 /36 STEP    15 /36 STEP    16 /36 STEP    17 /36 STEP    22 /36 STEP    28 /36 STEP    34 /36 
+Reallocating..done. *alloclen = 1988
+STEP    36 /36 
+done.
+tbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 146 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ L-INS-1 (Not tested.)
+ Progressive method incorporating LOCAL pairwise alignment information
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

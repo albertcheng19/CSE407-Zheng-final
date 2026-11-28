@@ -1,0 +1,3508 @@
+{
+  "16pk|1vpe": {
+    "motif": "16pk",
+    "identifier": "1vpe",
+    "target": "eval:1vpe/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      217,
+      293,
+      319,
+      322,
+      351,
+      352
+    ],
+    "proposals": {
+      "add": [
+        217,
+        293,
+        319,
+        322,
+        351,
+        352
+      ],
+      "addfragments": [
+        217,
+        293,
+        319,
+        322,
+        351,
+        352
+      ]
+    },
+    "source_positions": [
+      237,
+      312,
+      338,
+      341,
+      371,
+      372
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      217,
+      293,
+      319,
+      322,
+      351,
+      352
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "16pk|1php": {
+    "motif": "16pk",
+    "identifier": "1php",
+    "target": "eval:1php/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      218,
+      293,
+      319,
+      322,
+      349,
+      350
+    ],
+    "proposals": {
+      "add": [
+        218,
+        293,
+        319,
+        322,
+        349,
+        350
+      ],
+      "addfragments": [
+        218,
+        293,
+        319,
+        322,
+        349,
+        350
+      ]
+    },
+    "source_positions": [
+      237,
+      312,
+      338,
+      341,
+      371,
+      372
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      218,
+      293,
+      319,
+      322,
+      349,
+      350
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|8paz": {
+    "motif": "1bqk",
+    "identifier": "8paz",
+    "target": "eval:8paz/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1aaj": {
+    "motif": "1bqk",
+    "identifier": "1aaj",
+    "target": "eval:1aaj/model1/chain1:A",
+    "status": "identical_sequence_metal_role_transfer",
+    "indices": [
+      93,
+      97,
+      91,
+      94
+    ],
+    "proposals": {
+      "add": [
+        93,
+        97,
+        91,
+        94
+      ],
+      "addfragments": [
+        93,
+        99,
+        91,
+        94
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      93,
+      99,
+      91,
+      94
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false,
+    "mapping_evidence": "same complete canonical sequence as >=2 metal-role-anchored structures; proposal confirmed, no fit score"
+  },
+  "1bqk|1aan": {
+    "motif": "1bqk",
+    "identifier": "1aan",
+    "target": "eval:1aan/model1/chain1:A",
+    "status": "metal_role_supported_unique",
+    "indices": [
+      93,
+      97,
+      91,
+      94
+    ],
+    "proposals": {
+      "add": [
+        93,
+        97,
+        91,
+        94
+      ],
+      "addfragments": [
+        93,
+        99,
+        91,
+        94
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      93,
+      99,
+      91,
+      94
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false,
+    "mapping_evidence": "Cu/Zn-S ligand-role consistency at all 3/3.5/4 A cutoffs; geometry fit and search not consulted"
+  },
+  "1bqk|1ag6": {
+    "motif": "1bqk",
+    "identifier": "1ag6",
+    "target": "eval:1ag6/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      85,
+      91,
+      83,
+      86
+    ],
+    "proposals": {
+      "add": [
+        85,
+        91,
+        83,
+        86
+      ],
+      "addfragments": [
+        85,
+        91,
+        83,
+        86
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      85,
+      91,
+      83,
+      86
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1b3i": {
+    "motif": "1bqk",
+    "identifier": "1b3i",
+    "target": "eval:1b3i/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      83,
+      89,
+      81,
+      84
+    ],
+    "proposals": {
+      "add": [
+        83,
+        89,
+        81,
+        84
+      ],
+      "addfragments": [
+        83,
+        89,
+        81,
+        84
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      83,
+      89,
+      81,
+      84
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1baw": {
+    "motif": "1bqk",
+    "identifier": "1baw",
+    "target": "eval:1baw/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      90,
+      96,
+      88,
+      91
+    ],
+    "proposals": {
+      "add": [
+        90,
+        96,
+        88,
+        91
+      ],
+      "addfragments": [
+        90,
+        96,
+        88,
+        91
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      90,
+      96,
+      88,
+      91
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1bxa": {
+    "motif": "1bqk",
+    "identifier": "1bxa",
+    "target": "eval:1bxa/model1/chain1:A",
+    "status": "metal_role_supported_unique",
+    "indices": [
+      93,
+      97,
+      91,
+      94
+    ],
+    "proposals": {
+      "add": [
+        93,
+        97,
+        91,
+        94
+      ],
+      "addfragments": [
+        93,
+        99,
+        91,
+        94
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      93,
+      99,
+      91,
+      94
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false,
+    "mapping_evidence": "Cu/Zn-S ligand-role consistency at all 3/3.5/4 A cutoffs; geometry fit and search not consulted"
+  },
+  "1bqk|1bxv": {
+    "motif": "1bqk",
+    "identifier": "1bxv",
+    "target": "eval:1bxv/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      77,
+      83,
+      75,
+      78
+    ],
+    "proposals": {
+      "add": [
+        77,
+        83,
+        75,
+        78
+      ],
+      "addfragments": [
+        77,
+        83,
+        75,
+        78
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      77,
+      83,
+      75,
+      78
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1paz": {
+    "motif": "1bqk",
+    "identifier": "1paz",
+    "target": "eval:1paz/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1pza": {
+    "motif": "1bqk",
+    "identifier": "1pza",
+    "target": "eval:1pza/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1pzb": {
+    "motif": "1bqk",
+    "identifier": "1pzb",
+    "target": "eval:1pzb/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1pzc": {
+    "motif": "1bqk",
+    "identifier": "1pzc",
+    "target": "eval:1pzc/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1zia": {
+    "motif": "1bqk",
+    "identifier": "1zia",
+    "target": "eval:1zia/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1zib": {
+    "motif": "1bqk",
+    "identifier": "1zib",
+    "target": "eval:1zib/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|2plt": {
+    "motif": "1bqk",
+    "identifier": "2plt",
+    "target": "eval:2plt/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      84,
+      90,
+      82,
+      85
+    ],
+    "proposals": {
+      "add": [
+        84,
+        90,
+        82,
+        85
+      ],
+      "addfragments": [
+        84,
+        90,
+        82,
+        85
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      84,
+      90,
+      82,
+      85
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|2rac": {
+    "motif": "1bqk",
+    "identifier": "2rac",
+    "target": "eval:2rac/model1/chain1:A",
+    "status": "metal_role_supported_unique",
+    "indices": [
+      93,
+      97,
+      91,
+      94
+    ],
+    "proposals": {
+      "add": [
+        93,
+        97,
+        91,
+        94
+      ],
+      "addfragments": [
+        93,
+        99,
+        91,
+        94
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      93,
+      99,
+      91,
+      94
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false,
+    "mapping_evidence": "Cu/Zn-S ligand-role consistency at all 3/3.5/4 A cutoffs; geometry fit and search not consulted"
+  },
+  "1bqk|3paz": {
+    "motif": "1bqk",
+    "identifier": "3paz",
+    "target": "eval:3paz/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "proposals": {
+      "add": [
+        79,
+        85,
+        77,
+        80
+      ],
+      "addfragments": [
+        79,
+        85,
+        77,
+        80
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      79,
+      85,
+      77,
+      80
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1bqk|1aac": {
+    "motif": "1bqk",
+    "identifier": "1aac",
+    "target": "eval:1aac/model1/chain1:A",
+    "status": "metal_role_supported_unique",
+    "indices": [
+      93,
+      97,
+      91,
+      94
+    ],
+    "proposals": {
+      "add": [
+        93,
+        97,
+        91,
+        94
+      ],
+      "addfragments": [
+        93,
+        99,
+        91,
+        94
+      ]
+    },
+    "source_positions": [
+      80,
+      86,
+      78,
+      81
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      93,
+      99,
+      91,
+      94
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false,
+    "mapping_evidence": "Cu/Zn-S ligand-role consistency at all 3/3.5/4 A cutoffs; geometry fit and search not consulted"
+  },
+  "1amk|1tpe": {
+    "motif": "1amk",
+    "identifier": "1tpe",
+    "target": "eval:1tpe/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      165,
+      209,
+      210,
+      171
+    ],
+    "proposals": {
+      "add": [
+        165,
+        209,
+        210,
+        171
+      ],
+      "addfragments": [
+        165,
+        209,
+        210,
+        171
+      ]
+    },
+    "source_positions": [
+      168,
+      212,
+      213,
+      174
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      165,
+      209,
+      210,
+      171
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1aky|5ukd": {
+    "motif": "1aky",
+    "identifier": "5ukd",
+    "target": "eval:5ukd/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      89,
+      91,
+      92,
+      96
+    ],
+    "proposals": {
+      "add": [
+        89,
+        91,
+        92,
+        96
+      ],
+      "addfragments": [
+        89,
+        91,
+        92,
+        96
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      89,
+      91,
+      92,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "1aky|1qf9": {
+    "motif": "1aky",
+    "identifier": "1qf9",
+    "target": "eval:1qf9/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      89,
+      91,
+      92,
+      96
+    ],
+    "proposals": {
+      "add": [
+        89,
+        91,
+        92,
+        96
+      ],
+      "addfragments": [
+        89,
+        91,
+        92,
+        96
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      89,
+      91,
+      92,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "1aky|1uke": {
+    "motif": "1aky",
+    "identifier": "1uke",
+    "target": "eval:1uke/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      88,
+      90,
+      91,
+      95
+    ],
+    "proposals": {
+      "add": [
+        88,
+        90,
+        91,
+        95
+      ],
+      "addfragments": [
+        88,
+        90,
+        91,
+        95
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      88,
+      90,
+      91,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "1aky|1zin": {
+    "motif": "1aky",
+    "identifier": "1zin",
+    "target": "eval:1zin/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      84,
+      86,
+      87,
+      91
+    ],
+    "proposals": {
+      "add": [
+        84,
+        86,
+        87,
+        91
+      ],
+      "addfragments": [
+        84,
+        86,
+        87,
+        91
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      84,
+      86,
+      87,
+      91
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1aky|1zio": {
+    "motif": "1aky",
+    "identifier": "1zio",
+    "target": "eval:1zio/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      84,
+      86,
+      87,
+      91
+    ],
+    "proposals": {
+      "add": [
+        84,
+        86,
+        87,
+        91
+      ],
+      "addfragments": [
+        84,
+        86,
+        87,
+        91
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      84,
+      86,
+      87,
+      91
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1aky|1zip": {
+    "motif": "1aky",
+    "identifier": "1zip",
+    "target": "eval:1zip/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      84,
+      86,
+      87,
+      91
+    ],
+    "proposals": {
+      "add": [
+        84,
+        86,
+        87,
+        91
+      ],
+      "addfragments": [
+        84,
+        86,
+        87,
+        91
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      84,
+      86,
+      87,
+      91
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1aky|2ak2": {
+    "motif": "1aky",
+    "identifier": "2ak2",
+    "target": "eval:2ak2/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      87,
+      89,
+      90,
+      94
+    ],
+    "proposals": {
+      "add": [
+        87,
+        89,
+        90,
+        94
+      ],
+      "addfragments": [
+        87,
+        89,
+        90,
+        94
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      87,
+      89,
+      90,
+      94
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1aky|2ukd": {
+    "motif": "1aky",
+    "identifier": "2ukd",
+    "target": "eval:2ukd/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      86,
+      88,
+      89,
+      93
+    ],
+    "proposals": {
+      "add": [
+        86,
+        88,
+        89,
+        93
+      ],
+      "addfragments": [
+        86,
+        88,
+        89,
+        93
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      86,
+      88,
+      89,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "1aky|3ukd": {
+    "motif": "1aky",
+    "identifier": "3ukd",
+    "target": "eval:3ukd/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      86,
+      88,
+      89,
+      93
+    ],
+    "proposals": {
+      "add": [
+        86,
+        88,
+        89,
+        93
+      ],
+      "addfragments": [
+        86,
+        88,
+        89,
+        93
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      86,
+      88,
+      89,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "1aky|4ukd": {
+    "motif": "1aky",
+    "identifier": "4ukd",
+    "target": "eval:4ukd/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      86,
+      88,
+      89,
+      93
+    ],
+    "proposals": {
+      "add": [
+        86,
+        88,
+        89,
+        93
+      ],
+      "addfragments": [
+        86,
+        88,
+        89,
+        93
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      86,
+      88,
+      89,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "1aky|1ak2": {
+    "motif": "1aky",
+    "identifier": "1ak2",
+    "target": "eval:1ak2/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      87,
+      89,
+      90,
+      94
+    ],
+    "proposals": {
+      "add": [
+        87,
+        89,
+        90,
+        94
+      ],
+      "addfragments": [
+        87,
+        89,
+        90,
+        94
+      ]
+    },
+    "source_positions": [
+      90,
+      92,
+      93,
+      97
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      87,
+      89,
+      90,
+      94
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1ymc": {
+    "motif": "1a6m",
+    "identifier": "1ymc",
+    "target": "eval:1ymc/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1dwr": {
+    "motif": "1a6m",
+    "identifier": "1dwr",
+    "target": "eval:1dwr/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1dws": {
+    "motif": "1a6m",
+    "identifier": "1dws",
+    "target": "eval:1dws/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1dwt": {
+    "motif": "1a6m",
+    "identifier": "1dwt",
+    "target": "eval:1dwt/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1m6c": {
+    "motif": "1a6m",
+    "identifier": "1m6c",
+    "target": "eval:1m6c/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1mbs": {
+    "motif": "1a6m",
+    "identifier": "1mbs",
+    "target": "eval:1mbs/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1mno": {
+    "motif": "1a6m",
+    "identifier": "1mno",
+    "target": "eval:1mno/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1mwd": {
+    "motif": "1a6m",
+    "identifier": "1mwd",
+    "target": "eval:1mwd/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1myg": {
+    "motif": "1a6m",
+    "identifier": "1myg",
+    "target": "eval:1myg/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1pmb": {
+    "motif": "1a6m",
+    "identifier": "1pmb",
+    "target": "eval:1pmb/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1wla": {
+    "motif": "1a6m",
+    "identifier": "1wla",
+    "target": "eval:1wla/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1ymb": {
+    "motif": "1a6m",
+    "identifier": "1ymb",
+    "target": "eval:1ymb/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a6m|1azi": {
+    "motif": "1a6m",
+    "identifier": "1azi",
+    "target": "eval:1azi/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "proposals": {
+      "add": [
+        42,
+        67,
+        38,
+        70
+      ],
+      "addfragments": [
+        42,
+        67,
+        38,
+        70
+      ]
+    },
+    "source_positions": [
+      43,
+      68,
+      39,
+      71
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      42,
+      67,
+      38,
+      70
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a3k|1slt": {
+    "motif": "1a3k",
+    "identifier": "1slt",
+    "target": "eval:1slt/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      66,
+      46,
+      69,
+      42,
+      44
+    ],
+    "proposals": {
+      "add": [
+        66,
+        46,
+        69,
+        42,
+        44
+      ],
+      "addfragments": [
+        66,
+        46,
+        69,
+        42,
+        44
+      ]
+    },
+    "source_positions": [
+      68,
+      49,
+      71,
+      45,
+      47
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      66,
+      46,
+      69,
+      42,
+      44
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a3k|1sla": {
+    "motif": "1a3k",
+    "identifier": "1sla",
+    "target": "eval:1sla/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      67,
+      47,
+      70,
+      43,
+      45
+    ],
+    "proposals": {
+      "add": [
+        67,
+        47,
+        70,
+        43,
+        45
+      ],
+      "addfragments": [
+        67,
+        47,
+        70,
+        43,
+        45
+      ]
+    },
+    "source_positions": [
+      68,
+      49,
+      71,
+      45,
+      47
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      67,
+      47,
+      70,
+      43,
+      45
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a3k|1slc": {
+    "motif": "1a3k",
+    "identifier": "1slc",
+    "target": "eval:1slc/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      67,
+      47,
+      70,
+      43,
+      45
+    ],
+    "proposals": {
+      "add": [
+        67,
+        47,
+        70,
+        43,
+        45
+      ],
+      "addfragments": [
+        67,
+        47,
+        70,
+        43,
+        45
+      ]
+    },
+    "source_positions": [
+      68,
+      49,
+      71,
+      45,
+      47
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      67,
+      47,
+      70,
+      43,
+      45
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1a3k|1qmj": {
+    "motif": "1a3k",
+    "identifier": "1qmj",
+    "target": "eval:1qmj/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      66,
+      46,
+      69,
+      42,
+      44
+    ],
+    "proposals": {
+      "add": [
+        66,
+        46,
+        69,
+        42,
+        44
+      ],
+      "addfragments": [
+        66,
+        46,
+        69,
+        42,
+        44
+      ]
+    },
+    "source_positions": [
+      68,
+      49,
+      71,
+      45,
+      47
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      66,
+      46,
+      69,
+      42,
+      44
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1finA|1hcl": {
+    "motif": "1finA",
+    "identifier": "1hcl",
+    "target": "eval:1hcl/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      140,
+      124,
+      129,
+      81
+    ],
+    "proposals": {
+      "add": [
+        140,
+        124,
+        129,
+        81
+      ],
+      "addfragments": [
+        140,
+        124,
+        129,
+        81
+      ]
+    },
+    "source_positions": [
+      145,
+      129,
+      134,
+      86
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      140,
+      124,
+      129,
+      81
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1finA|1hck": {
+    "motif": "1finA",
+    "identifier": "1hck",
+    "target": "eval:1hck/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      140,
+      124,
+      129,
+      81
+    ],
+    "proposals": {
+      "add": [
+        140,
+        124,
+        129,
+        81
+      ],
+      "addfragments": [
+        140,
+        124,
+        129,
+        81
+      ]
+    },
+    "source_positions": [
+      145,
+      129,
+      134,
+      86
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      140,
+      124,
+      129,
+      81
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1finA|1b38": {
+    "motif": "1finA",
+    "identifier": "1b38",
+    "target": "eval:1b38/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      136,
+      120,
+      125,
+      77
+    ],
+    "proposals": {
+      "add": [
+        136,
+        120,
+        125,
+        77
+      ],
+      "addfragments": [
+        136,
+        120,
+        125,
+        77
+      ]
+    },
+    "source_positions": [
+      145,
+      129,
+      134,
+      86
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      136,
+      120,
+      125,
+      77
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1ukrA|1xyn": {
+    "motif": "1ukrA",
+    "identifier": "1xyn",
+    "target": "eval:1xyn/model1/chain1:A",
+    "status": "msa_gap_or_missing_coordinates",
+    "indices": null,
+    "proposals": {
+      "add": [
+        127,
+        82,
+        null,
+        81,
+        null,
+        165,
+        null,
+        51,
+        84
+      ],
+      "addfragments": [
+        127,
+        82,
+        null,
+        81,
+        null,
+        165,
+        null,
+        51,
+        84
+      ]
+    },
+    "source_positions": [
+      134,
+      87,
+      37,
+      86,
+      93,
+      172,
+      94,
+      56,
+      89
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      127,
+      null,
+      32,
+      null,
+      86,
+      165,
+      87,
+      51,
+      82
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false
+  },
+  "1ukrA|1xnb": {
+    "motif": "1ukrA",
+    "identifier": "1xnb",
+    "target": "eval:1xnb/model1/chain1:A",
+    "status": "msa_gap_or_missing_coordinates",
+    "indices": null,
+    "proposals": {
+      "add": [
+        131,
+        85,
+        null,
+        84,
+        null,
+        173,
+        null,
+        55,
+        87
+      ],
+      "addfragments": [
+        131,
+        85,
+        null,
+        84,
+        null,
+        173,
+        null,
+        55,
+        87
+      ]
+    },
+    "source_positions": [
+      134,
+      87,
+      37,
+      86,
+      93,
+      172,
+      94,
+      56,
+      89
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      131,
+      85,
+      34,
+      84,
+      null,
+      173,
+      90,
+      54,
+      87
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false
+  },
+  "1ukrA|1yna": {
+    "motif": "1ukrA",
+    "identifier": "1yna",
+    "target": "eval:1yna/model1/chain1:A",
+    "status": "msa_gap_or_missing_coordinates",
+    "indices": null,
+    "proposals": {
+      "add": [
+        140,
+        93,
+        null,
+        92,
+        null,
+        179,
+        100,
+        63,
+        95
+      ],
+      "addfragments": [
+        140,
+        93,
+        null,
+        92,
+        null,
+        179,
+        100,
+        63,
+        95
+      ]
+    },
+    "source_positions": [
+      134,
+      87,
+      37,
+      86,
+      93,
+      172,
+      94,
+      56,
+      89
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      140,
+      93,
+      43,
+      92,
+      99,
+      179,
+      100,
+      63,
+      95
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|2ihl": {
+    "motif": "3lzt",
+    "identifier": "2ihl",
+    "target": "eval:2ihl/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|2lz2": {
+    "motif": "3lzt",
+    "identifier": "2lz2",
+    "target": "eval:2lz2/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1jhlA": {
+    "motif": "3lzt",
+    "identifier": "1jhlA",
+    "target": "eval:1jhl/model1/chain3:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1ghlA": {
+    "motif": "3lzt",
+    "identifier": "1ghlA",
+    "target": "eval:1ghl/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "proposals": {
+      "add": [
+        36,
+        52,
+        53,
+        35,
+        42,
+        6,
+        123,
+        59
+      ],
+      "addfragments": [
+        36,
+        52,
+        53,
+        35,
+        42,
+        6,
+        123,
+        59
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1fbiX": {
+    "motif": "3lzt",
+    "identifier": "1fbiX",
+    "target": "eval:1fbi/model1/chain3:X",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1lz3": {
+    "motif": "3lzt",
+    "identifier": "1lz3",
+    "target": "eval:1lz3/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1hhl": {
+    "motif": "3lzt",
+    "identifier": "1hhl",
+    "target": "eval:1hhl/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1jug": {
+    "motif": "3lzt",
+    "identifier": "1jug",
+    "target": "eval:1jug/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "proposals": {
+      "add": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ],
+      "addfragments": [
+        35,
+        51,
+        52,
+        34,
+        41,
+        5,
+        122,
+        58
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      51,
+      52,
+      34,
+      41,
+      5,
+      122,
+      58
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|2eql": {
+    "motif": "3lzt",
+    "identifier": "2eql",
+    "target": "eval:2eql/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      35,
+      52,
+      53,
+      34,
+      41,
+      5,
+      122,
+      59
+    ],
+    "proposals": {
+      "add": [
+        35,
+        52,
+        53,
+        34,
+        41,
+        5,
+        122,
+        59
+      ],
+      "addfragments": [
+        35,
+        52,
+        53,
+        34,
+        41,
+        5,
+        122,
+        59
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      35,
+      52,
+      53,
+      34,
+      41,
+      5,
+      122,
+      59
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1gd6A": {
+    "motif": "3lzt",
+    "identifier": "1gd6A",
+    "target": "eval:1gd6/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      32,
+      48,
+      49,
+      31,
+      38,
+      5,
+      115,
+      55
+    ],
+    "proposals": {
+      "add": [
+        32,
+        48,
+        49,
+        31,
+        38,
+        5,
+        115,
+        55
+      ],
+      "addfragments": [
+        32,
+        48,
+        49,
+        31,
+        38,
+        5,
+        115,
+        55
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "gap_or_missing_coordinates",
+    "pairwise_indices": [
+      32,
+      48,
+      49,
+      31,
+      38,
+      5,
+      null,
+      55
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  },
+  "3lzt|1f6rA": {
+    "motif": "3lzt",
+    "identifier": "1f6rA",
+    "target": "eval:1f6r/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      33,
+      48,
+      49,
+      32,
+      39,
+      5,
+      117,
+      55
+    ],
+    "proposals": {
+      "add": [
+        33,
+        48,
+        49,
+        32,
+        39,
+        5,
+        117,
+        55
+      ],
+      "addfragments": [
+        33,
+        48,
+        49,
+        32,
+        39,
+        5,
+        117,
+        55
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      33,
+      48,
+      49,
+      32,
+      39,
+      5,
+      117,
+      55
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "3lzt|1hfx": {
+    "motif": "3lzt",
+    "identifier": "1hfx",
+    "target": "eval:1hfx/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      33,
+      48,
+      49,
+      32,
+      39,
+      5,
+      117,
+      55
+    ],
+    "proposals": {
+      "add": [
+        33,
+        48,
+        49,
+        32,
+        39,
+        5,
+        117,
+        55
+      ],
+      "addfragments": [
+        33,
+        48,
+        49,
+        32,
+        39,
+        5,
+        117,
+        55
+      ]
+    },
+    "source_positions": [
+      36,
+      52,
+      53,
+      35,
+      42,
+      6,
+      123,
+      59
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      33,
+      48,
+      49,
+      32,
+      39,
+      5,
+      117,
+      55
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "7a3hA|1g01A": {
+    "motif": "7a3hA",
+    "identifier": "1g01A",
+    "target": "eval:1g01/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      221,
+      183,
+      209,
+      225,
+      268,
+      245,
+      278,
+      289
+    ],
+    "proposals": {
+      "add": [
+        221,
+        183,
+        209,
+        225,
+        268,
+        245,
+        278,
+        289
+      ],
+      "addfragments": [
+        221,
+        183,
+        209,
+        225,
+        268,
+        245,
+        278,
+        289
+      ]
+    },
+    "source_positions": [
+      202,
+      163,
+      190,
+      206,
+      234,
+      211,
+      244,
+      255
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      221,
+      183,
+      209,
+      225,
+      268,
+      245,
+      278,
+      289
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "7a3hA|1egzA": {
+    "motif": "7a3hA",
+    "identifier": "1egzA",
+    "target": "eval:1egz/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      193,
+      154,
+      181,
+      197,
+      225,
+      202,
+      235,
+      246
+    ],
+    "proposals": {
+      "add": [
+        193,
+        154,
+        181,
+        197,
+        225,
+        202,
+        235,
+        246
+      ],
+      "addfragments": [
+        193,
+        154,
+        181,
+        197,
+        225,
+        202,
+        235,
+        246
+      ]
+    },
+    "source_positions": [
+      202,
+      163,
+      190,
+      206,
+      234,
+      211,
+      244,
+      255
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      193,
+      154,
+      181,
+      197,
+      225,
+      202,
+      235,
+      246
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1juk|1j5tA": {
+    "motif": "1juk",
+    "identifier": "1j5tA",
+    "target": "eval:1j5t/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      67,
+      32,
+      33,
+      163,
+      30,
+      29
+    ],
+    "proposals": {
+      "add": [
+        67,
+        32,
+        33,
+        163,
+        30,
+        29
+      ],
+      "addfragments": [
+        67,
+        32,
+        33,
+        163,
+        30,
+        29
+      ]
+    },
+    "source_positions": [
+      89,
+      56,
+      57,
+      184,
+      54,
+      53
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      67,
+      32,
+      33,
+      163,
+      30,
+      29
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1juk|1i4nA": {
+    "motif": "1juk",
+    "identifier": "1i4nA",
+    "target": "eval:1i4n/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      85,
+      50,
+      51,
+      181,
+      48,
+      47
+    ],
+    "proposals": {
+      "add": [
+        85,
+        50,
+        51,
+        181,
+        48,
+        47
+      ],
+      "addfragments": [
+        85,
+        50,
+        51,
+        181,
+        48,
+        47
+      ]
+    },
+    "source_positions": [
+      89,
+      56,
+      57,
+      184,
+      54,
+      53
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      85,
+      50,
+      51,
+      181,
+      48,
+      47
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1f8eA|1nn2": {
+    "motif": "1f8eA",
+    "identifier": "1nn2",
+    "target": "eval:1nn2/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      28,
+      57,
+      26,
+      30,
+      63,
+      86,
+      87,
+      55,
+      65
+    ],
+    "proposals": {
+      "add": [
+        28,
+        57,
+        26,
+        30,
+        63,
+        86,
+        87,
+        55,
+        65
+      ],
+      "addfragments": [
+        28,
+        57,
+        26,
+        30,
+        63,
+        86,
+        87,
+        55,
+        65
+      ]
+    },
+    "source_positions": [
+      29,
+      58,
+      27,
+      31,
+      64,
+      87,
+      88,
+      56,
+      66
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "unique",
+    "pairwise_indices": [
+      28,
+      57,
+      26,
+      30,
+      63,
+      86,
+      87,
+      55,
+      65
+    ],
+    "agrees_with_pairwise": true,
+    "rescues_pairwise_unknown": false
+  },
+  "1f8eA|1nsbA": {
+    "motif": "1f8eA",
+    "identifier": "1nsbA",
+    "target": "eval:1nsb/model1/chain1:A",
+    "status": "msa_consensus_unique",
+    "indices": [
+      28,
+      60,
+      26,
+      33,
+      66,
+      89,
+      90,
+      58,
+      68
+    ],
+    "proposals": {
+      "add": [
+        28,
+        60,
+        26,
+        33,
+        66,
+        89,
+        90,
+        58,
+        68
+      ],
+      "addfragments": [
+        28,
+        60,
+        26,
+        33,
+        66,
+        89,
+        90,
+        58,
+        68
+      ]
+    },
+    "source_positions": [
+      29,
+      58,
+      27,
+      31,
+      64,
+      87,
+      88,
+      56,
+      66
+    ],
+    "source": "two frozen MAFFT modes added to later UET MSA; independent of motif search",
+    "pairwise_status": "ambiguous",
+    "pairwise_indices": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "agrees_with_pairwise": false,
+    "rescues_pairwise_unknown": true
+  }
+}

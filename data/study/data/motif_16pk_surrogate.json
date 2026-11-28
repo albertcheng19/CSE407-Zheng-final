@@ -1,0 +1,68 @@
+{
+  "source": "311.2006.pdf, Figure 4",
+  "fidelity": "follow-up residue list; original 2005 motif and ET ranks/alternates NOT recovered",
+  "rank_rule": "table order",
+  "labels": "exact amino acid identity",
+  "residues": [
+    {
+      "chain": "A",
+      "number": 39,
+      "icode": "",
+      "name": "ARG",
+      "label": "R",
+      "xyz": [
+        0.11,
+        39.418,
+        15.205
+      ]
+    },
+    {
+      "chain": "A",
+      "number": 45,
+      "icode": "",
+      "name": "PRO",
+      "label": "P",
+      "xyz": [
+        -1.74,
+        31.962,
+        24.015
+      ]
+    },
+    {
+      "chain": "A",
+      "number": 376,
+      "icode": "",
+      "name": "GLY",
+      "label": "G",
+      "xyz": [
+        -8.343,
+        43.333,
+        5.67
+      ]
+    },
+    {
+      "chain": "A",
+      "number": 399,
+      "icode": "",
+      "name": "GLY",
+      "label": "G",
+      "xyz": [
+        -9.346,
+        36.408,
+        1.504
+      ]
+    },
+    {
+      "chain": "A",
+      "number": 202,
+      "icode": "",
+      "name": "LYS",
+      "label": "K",
+      "xyz": [
+        -22.077,
+        30.459,
+        13.459
+      ]
+    }
+  ]
+}

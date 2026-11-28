@@ -1,0 +1,82 @@
+nadd =  24
+npair =  9120
+nseq =  404
+nlen =  244
+use multipair, weighti=2.7!
+nadd = 24
+rescale = 1
+    0 / 380 (thread    0)  100 / 380 (thread    0)  200 / 380 (thread    1)  300 / 380 (thread    1)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 24
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 380
+njobc = 381
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 24 (thread 0)                    STEP 1 / 24 (thread 1)                    WARNING: negative branch length -0.597699, step 370-0
+WARNING: negative branch length -0.161127, step 229-1
+ccSTEP 2 / 24 (thread 0)                    WARNING: negative branch length -0.239052, step 313-0
+cSTEP 3 / 24 (thread 0)                    WARNING: negative branch length -0.078792, step 315-1
+cSTEP 4 / 24 (thread 1)                    WARNING: negative branch length -0.060392, step 163-1
+cSTEP 5 / 24 (thread 0)                    STEP 6 / 24 (thread 1)                    WARNING: negative branch length -0.031563, step 287-1
+WARNING: negative branch length -0.180266, step 259-1
+ccSTEP 7 / 24 (thread 0)                    WARNING: negative branch length -0.143532, step 288-0
+STEP 8 / 24 (thread 1)                    cWARNING: negative branch length -0.147815, step 276-1
+cSTEP 9 / 24 (thread 1)                    WARNING: negative branch length -0.230372, step 299-1
+STEP 10 / 24 (thread 0)                    cWARNING: negative branch length -0.157210, step 259-1
+cSTEP 11 / 24 (thread 0)                    WARNING: negative branch length -0.379513, step 366-0
+cSTEP 12 / 24 (thread 1)                    WARNING: negative branch length -0.557250, step 372-1
+cSTEP 13 / 24 (thread 0)                    WARNING: negative branch length -0.126885, step 322-0
+cSTEP 14 / 24 (thread 1)                    WARNING: negative branch length -0.238160, step 322-0
+cSTEP 15 / 24 (thread 0)                    STEP 16 / 24 (thread 1)                    WARNING: negative branch length -0.261510, step 336-1
+cWARNING: negative branch length -0.161142, step 322-0
+cSTEP 17 / 24 (thread 1)                    WARNING: negative branch length -0.240510, step 338-0
+cSTEP 18 / 24 (thread 1)                    WARNING: negative branch length -0.019610, step 287-1
+cSTEP 19 / 24 (thread 1)                    WARNING: negative branch length -0.450389, step 372-1
+cSTEP 20 / 24 (thread 0)                    WARNING: negative branch length -0.041809, step 223-0
+cSTEP 21 / 24 (thread 0)                    WARNING: negative branch length -0.033876, step 310-1
+cSTEP 22 / 24 (thread 0)                    WARNING: negative branch length -0.225071, step 322-0
+cSTEP 23 / 24 (thread 0)                    WARNING: negative branch length -0.762993, step 377-1
+c
+
+Combining ..
+0 / 24 0 / 24   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 177 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,1042 @@
+% =====================================================================
+% proposal.tex
+% CSE 407 Structural Bioinformatics -- Project Proposal
+%
+% Primary paper: Chen, Fofanov, Kristensen, Kimmel, Lichtarge & Kavraki,
+% "Algorithms for Structural Comparison and Statistical Analysis of 3D
+% Protein Motifs," Pacific Symposium on Biocomputing 10:334-345, 2005.
+%
+% Organized by the five graded project milestones.
+%
+% Requires, beyond the ICLR style file:
+%   \usepackage{booktabs}
+%   \usepackage{url}
+%   \usepackage{amsmath,amssymb}
+%   \usepackage{verbatim}
+% Bibliography: references.bib
+% =====================================================================
+
+\section{Overview and Research Question}
+
+\subsection{The paper}
+
+Match Augmentation (MA) searches a target protein structure for the
+substructure most geometrically and chemically similar to a \emph{motif}
+representing a known functional site \citep{chen2005algorithms}. Its central
+idea is that the residues of a functional site are not equally important, and
+that a search organized to resolve the most important points first will
+converge far faster than one that treats all points symmetrically. Importance
+is supplied by the Evolutionary Trace \citep{lichtarge1996evolutionary,
+mihalek2004family}, which ranks residues by evolutionary significance and
+records the residues to which each position has mutated without loss of
+function.
+
+The paper makes two separable contributions. The first is the MA algorithm
+itself. The second is a nonparametric statistical model that converts a
+geometric match into a $p$-value by estimating, from a sampled reference
+database, the distribution of match quality expected by chance. Both are
+reproduced in this project.
+
+\subsection{Research question}
+
+The paper evaluates MA under one never-varied choice: every motif point is the
+alpha carbon of its residue. The authors state that this is preliminary, and
+that rather than debate whether $C_\alpha$ atoms adequately represent function
+they seek only to document that their techniques are correct, leaving motif
+design to future work.
+
+That deferral has not since been taken up. Later work from the same group
+varied \emph{which} residues enter a motif \citep{chen2006geometric}, added
+volumetric constraints around it \citep{chen2006cavity}, assembled the parts
+into a pipeline \citep{chen2007mash}, and reorganized the search for scale
+\citep{moll2010labelhash}. Throughout, a motif point remains a single atom
+chosen by a fixed rule.
+
+The choice is not obviously harmless. An alpha carbon position is determined by
+backbone conformation, and backbones are more conserved than the side chains
+they carry. Chemical function, however, resides in the side chains. A
+representation recording only where residues sit, and not how their side chains
+are oriented, may discard exactly the information distinguishing a cognate
+active site from an incidental geometric coincidence.
+
+\textbf{Research question.} To what extent are the accuracy and specificity
+reported for Match Augmentation bounded by the alpha-carbon representation
+rather than by the matching algorithm or the statistical model?
+
+A point of clarification is required before the variable can be defined, because
+the paper specifies its target representation only indirectly. Section~2.4
+reports timings for targets of 123 to 398 target points. A whole protein
+contains one to three thousand non-hydrogen atoms, so these counts cannot be
+atom counts; they are residue counts. The lower bound matches the 123 residues
+of pseudoazurin, the major structure of one family, and the upper bound is close
+to the 394 residues of the phosphoglycerate kinase used as a target in another.
+Targets are therefore represented, like motifs, by one point per residue, and
+that point is the alpha carbon. Any change of representation must accordingly be
+applied to motif and target alike; matching side chain centroids against alpha
+carbons would be geometrically meaningless.
+
+Let $\varphi$ be a \emph{representation function} mapping a residue to
+one or more points in $\mathbb{R}^3$. The original evaluation fixes
+$\varphi = \varphi_{C\alpha}$. This project treats $\varphi$ as the single
+independent variable and holds everything else constant: residue selection,
+Evolutionary Trace ranks and labels, the geometric tolerance $\epsilon$, the
+seed count $k$, the target sets, and the statistical model.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{0.46\textwidth}@{}}
+\toprule
+& \textbf{Representation} & \textbf{Rationale} \\
+\midrule
+$R_0$ & Alpha carbon & Baseline; reproduces the original evaluation \\
+$R_1$ & Beta carbon & Cheapest proxy for side chain direction; glycine
+                      requires a constructed virtual $C_\beta$ \\
+$R_2$ & Side chain centroid & Encodes side chain bulk and orientation together \\
+$R_3$ & Functional atom & The atom bearing the chemistry (OG of serine,
+                      NE2/ND1 of histidine); closest to the template
+                      conventions of \citet{wallace1996derivation} \\
+$R_4$ & $C_\alpha$ + centroid & Two points per residue; tests whether more
+                      points help, and at what runtime cost \\
+\bottomrule
+\end{tabular}
+\caption{The five representations compared. Only $\varphi$ varies.}
+\label{tab:reps}
+\end{table}
+
+\subsection{Hypotheses}
+
+\begin{description}
+  \item[H1 (separability).] Representations encoding side chain geometry
+    increase the separation between homolog and non-homolog match LRMSDs
+    relative to $\varphi_{C\alpha}$.
+  \item[H2 (specificity failures).] The improvement is concentrated in the two
+    motifs the paper identifies as bearing incidental similarity to unrelated
+    proteins, \texttt{1amk} and \texttt{1f8eA}, whose $p$-values exceed 10\%
+    under $\varphi_{C\alpha}$.
+  \item[H3 (control).] The improvement does \emph{not} extend to
+    \texttt{1finA}, whose failure the paper attributes to a flexible active
+    site. Its cognate sites differ conformationally, not representationally, so
+    no single-conformer representation should repair it.
+  \item[H4 (cost).] Multi-point representations improve accuracy at
+    disproportionate runtime cost. The reported complexity is
+    $O(m^2 c_r^{m-3})$, where $c_r$ is the number of compatible target points
+    in the search vicinity. Because $\varphi$ applies to targets as well as
+    motifs, $R_4$ doubles $m$ \emph{and} doubles $c_r$, so the cost grows as
+    $(2c_r)^{2m-3}$ rather than $c_r^{2m-3}$. For $m=6$ and $c_r=3$ this is a
+    change from roughly $3^3$ to roughly $6^9$.
+\end{description}
+
+H3 is deliberately a prediction of failure. A hypothesis predicting improvement
+everywhere is weakly falsifiable and is equally consistent with a merely more
+permissive matcher. If representation change repairs \texttt{1finA} as readily
+as \texttt{1amk}, the proposed mechanism is wrong.
+
+\subsection{Scope}
+
+Three adjacent problems are out of scope because the same group has already
+addressed each, and this project should not retrace that work. We do not
+optimize which residues form a motif \citep{chen2006geometric}. We do not add
+cavity or volumetric constraints \citep{chen2006cavity}. We do not modify Seed
+Matching or Augmentation; both are reimplemented as specified and held
+constant.
+
+
+\section{Milestone: Software Implementation}
+\label{sec:software}
+
+\subsection{Reimplementation scope}
+
+No public release of MA exists. The Kavraki Lab distributes LabelHash
+\citep{moll2010labelhash} and several web services, but not MA. This milestone
+is therefore a clean-room reimplementation from the algorithmic description in
+\citet{chen2005algorithms}. We will request the original code and motif
+definitions from the corresponding author, who is on the faculty of this
+department, before beginning; if they are available the reimplementation
+becomes reference-checked rather than from-scratch, and the saved effort moves
+to Section~\ref{sec:data}, where the harder problems lie.
+
+\subsection{Module decomposition}
+
+The decomposition is driven by the research question. Because $\varphi$ is the
+independent variable, representation must be a pluggable module the matcher
+never inspects; the matcher receives labeled points and knows nothing about
+which atom produced them.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Module} & \textbf{Responsibility} & \textbf{Output} \\
+\midrule
+\texttt{parse}     & Read mmCIF, resolve altlocs, split chains & Atom records \\
+\texttt{represent} & Apply $\varphi \in \{R_0,\dots,R_4\}$ to \emph{both} motif
+                     and target residues & Typed, labeled points \\
+\texttt{motif}     & Attach ET ranks and alternate labels & Motif $S$ \\
+\texttt{target}    & Build point set from represented residues & Point set $T$ \\
+\texttt{align}     & Kabsch superposition & Transform $A$, LRMSD \\
+\texttt{seed}      & Three-colored triangle search & $k$ seed matches \\
+\texttt{augment}   & Rank-ordered depth-first extension & Best complete match \\
+\texttt{stats}     & Sampling, KDE, $p$-values, K--S tests & $D_S$, $p$-values \\
+\bottomrule
+\end{tabular}
+\caption{Module decomposition. \texttt{represent} is the ablation surface, and
+applies to targets as well as motifs.}
+\end{table}
+
+\subsection{Algorithm specification to be implemented}
+
+\textbf{Matching criteria.} A match $M$ is a bijection between motif points and
+a subset of target points satisfying, with $A$ the rigid transformation placing
+$S$ in least-RMSD alignment with the matched target points:
+
+\begin{itemize}
+  \item \textbf{Criterion 1:} $\forall i,\; l(t_{M_i}) \in l(s_{M_i})$
+        (label compatibility).
+  \item \textbf{Criterion 2:} $\forall i,\; \|A(s_{M_i}) - t_{M_i}\| < \epsilon$
+        (geometric similarity).
+\end{itemize}
+
+\noindent MA returns the match with smallest LRMSD among those pairing every
+motif point to a distinct target point. Partial matches are rejected.
+
+\textbf{Seed Matching.} The three highest-ranked motif points
+$S' = \{s_1,s_2,s_3\}$ define three unordered pairs, each assigned a color. The
+target is treated as a geometric graph over its points. For the pair
+$(s_1,s_2)$, an edge is drawn between label-compatible target points $t_i,t_j$
+when $-2\epsilon \leq \|t_i - t_j\| - \|s_1 - s_2\| \leq 2\epsilon$, and
+analogously for the other two pairs. Any triangle bearing all three colors is a
+candidate; LRMSD against $S'$ is computed and the seed retained if all points
+align within $\epsilon$. The $k$ lowest-LRMSD seeds pass to Augmentation. Edges
+are found by range search; we will use a k-d tree over target coordinates.
+
+The distance window is $2\epsilon = 6.0\,\text{\AA}$, which is loose, so the
+edge sets are expected to be dense and three-colored triangle enumeration is
+the most likely implementation bottleneck. The paper reports $O(n^2)$ behavior
+on biological data, but that is observed at $n$ between 123 and 398. We will
+profile triangle enumeration explicitly and report how it scales with $n$,
+since the reference-set traversals run against targets well outside that range.
+
+\textbf{Augmentation.} Depth-first search over the remaining motif points in
+descending rank order. Given a partial match, the position of the
+highest-ranked unmatched point $s_i$ is plotted as if rigidly aligned with the
+matched points. Every label-compatible target point within a spherical vicinity
+$V$ of that position is tried; for each, the LRMSD alignment including
+$(s_i,t_i)$ is recomputed and the extension accepted if
+$\|A(s_i) - t_i\| < \epsilon$. Accepted partial matches are pushed onto a
+stack. When no unmatched points remain, the LRMSD of the whole match is
+computed and stored.
+
+\textbf{Statistical model.} For a motif $S$, the frequency distribution $D_S$
+of match LRMSDs against a reference set is interpreted as a density, giving
+$P(r) = \int_0^r D_S$. The reference set is sampled rather than exhausted;
+$D_S$ is estimated by kernel density estimation
+\citep{silverman1986density} with a Gaussian kernel and bandwidth chosen by the
+Sheather--Jones method \citep{sheather1991reliable}. Smoothing is required both
+to interpolate between sample points and to neutralize spikes arising from the
+deposition of many near-identical structures.
+
+\subsection{Parameters recovered from the paper}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{0.38\textwidth}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Value} & \textbf{Role} \\
+\midrule
+$\epsilon$ & $3.0\,\text{\AA}$ & Criterion 2 tolerance \\
+$k$ & 30 & Seed matches passed to Augmentation \\
+Seed edge tolerance & $2\epsilon$ & Range-search window on pairwise distance \\
+$m$ & 4--9 & Motif points per motif \\
+Kernel & Gaussian & KDE smoothing of $D_S$ \\
+Bandwidth & Sheather--Jones & KDE bandwidth selection \\
+Sampling & 5\%, 5000 replicates & Estimation of $D_S$ \\
+\bottomrule
+\end{tabular}
+\caption{Parameters stated explicitly in the primary paper.}
+\end{table}
+
+\subsection{Quantities requiring our own decision}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}p{0.24\textwidth}p{0.30\textwidth}p{0.36\textwidth}@{}}
+\toprule
+\textbf{Quantity} & \textbf{Status in original} & \textbf{Planned resolution} \\
+\midrule
+Augmentation vicinity $V$ & Called ``the spherical vicinity''; radius not given
+  & Set as a multiple of $\epsilon$; sweep the multiplier and report
+    sensitivity \\
+Waters, ions, hetero atoms as target points & Undefined & Test inclusion and
+  exclusion; report both \\
+Tie-breaking among equal-LRMSD matches & Undefined & Deterministic by target
+  atom serial number; documented \\
+Virtual $C_\beta$ for glycine ($R_1$, $R_4$) & Not applicable & Construct from
+  backbone N, $C_\alpha$, C using standard ideal geometry \\
+Residues with missing side chain density ($R_2$, $R_3$) & Not applicable &
+  Count, report, and fall back to $C_\alpha$ with the fallback flagged \\
+Point-type collision under $R_4$ & Not applicable & Under $R_4$ one residue
+  contributes two points sharing an amino acid label, so Criterion~1 alone
+  would let a motif $C_\alpha$ point match a target centroid point. Labels are
+  extended to (amino acid, point type) pairs and compatibility requires both
+  to agree \\
+$R_4$ search termination & Not applicable & Given the growth analyzed under H4,
+  $R_4$ runs under a per-search node budget and wall-clock timeout; searches
+  that exhaust either are recorded as unresolved rather than as failures, and
+  the unresolved rate is reported \\
+\bottomrule
+\end{tabular}
+\caption{Underdetermined quantities and how each is fixed.}
+\label{tab:decisions}
+\end{table}
+
+\subsection{Baseline scoping: Geometric Hashing}
+
+The paper's 60-fold speedup is measured against the authors' own
+implementation of Geometric Hashing following \citet{rosen1998molecular},
+undertaken because no source was available. Reproducing that claim would
+require implementing Geometric Hashing as well, roughly doubling this
+milestone.
+
+We propose not to. The figure was measured on Athlon 1900+ processors in 2004;
+reproducing it today would compare two fresh implementations of differing
+quality on unlike hardware, and the resulting number would speak to our
+implementations rather than to the algorithms. The speed claim is also
+orthogonal to H1--H4. We instead report runtime \emph{across representations}
+with the implementation held fixed, which is the comparison H4 requires and is
+internally valid in a way the cross-implementation comparison would not be.
+This is recorded as a scoping decision, not an oversight, and we will revisit
+it if the milestone is judged too light.
+
+\subsection{Validation strategy}
+
+\textbf{Stage 1, invariants.} LRMSD must be invariant under rigid
+transformation of the target. Criterion 1 must reject label-incompatible pairs
+independently of geometry. Under $R_0$, motif points must coincide exactly with
+the alpha carbons of the selected residues.
+
+\textbf{Stage 2, the residue-68 anchor.} The paper reports that two of its four
+failures, on targets \texttt{1m6c} and \texttt{1mno} against the \texttt{1a6m}
+myoglobin motif, arise because those structures carry an engineered
+valine-to-asparagine substitution at residue 68, rendering the label
+incompatible so the point is correctly unmatched. We have verified this
+independently of the paper: both entries are V68N sperm whale myoglobin
+mutants, \texttt{1m6c} the carbonmonoxy form and \texttt{1mno} the oxy form,
+deposited together from a study replacing the Val68(E11) isopropyl side chain
+with asparagine to raise oxygen affinity.
+
+This is the strongest available correctness test. The mutation is an objective
+property of two deposited structures, the expected behavior is exact rather
+than statistical, and a correct implementation must fail on precisely those two
+targets, at precisely that position, for that reason. It is treated as a
+required regression test gating all subsequent work.
+
+\textbf{The anchor is contingent on D2.} The test exists only if the
+\texttt{1a6m} motif contains residue 68, which depends on recovering the
+authors' residue list. If motifs must instead be reconstructed by rule
+(Section~\ref{sec:data}, route 4), we first check whether residue 68 is among
+the selected residues. Val68 is a distal heme pocket residue, so any rule
+targeting that pocket is likely to select it, but likelihood is not certainty.
+If it is not selected we declare the anchor unavailable and fall back to the
+Stage~1 invariants plus claim-level agreement, rather than forcing residue 68
+into the motif, which would make the test circular.
+
+\textbf{Stage 3, published claims.} The five falsifiable claims listed in
+Section~\ref{sec:results} serve as acceptance criteria.
+
+\subsection{Environment and deliverables}
+
+The geometric core will be written in C++ with a Python driver for
+orchestration and analysis, parallelized over (motif, target) pairs. Structure
+parsing uses \texttt{gemmi}, which reads PDBx/mmCIF natively; superposition
+uses Kabsch. Deliverables are the source repository, the resolved values for
+every quantity in Table~\ref{tab:decisions}, per-representation configuration files, and a
+container image pinning tool versions so the runs are reproducible.
+
+
+\section{Milestone: Dataset Construction}
+\label{sec:data}
+
+Dataset construction, not implementation, carries the principal risk of this
+project. The paper enumerates its targets completely but omits its motifs, and
+the reference set for the statistical model predates the earliest archived PDB
+snapshot by seventeen months. Each subsection below states the original
+specification, the acquisition procedure in concrete terms, and the residual
+deviation to be reported with results.
+
+\subsection{D1: Target families}
+
+\textbf{Original.} Twelve enzyme families, each with one \emph{major} structure
+carrying the motif and a set of \emph{minor} homologous structures used as
+targets, giving 73 motif--homolog pairs. Each motif is additionally searched
+against the minor structures of the other eleven families to provide
+non-homolog comparisons.
+
+\textbf{Acquisition.} Every PDB identifier appears in Figure~1 of the paper. We
+have transcribed the figure into a CSV with one row per family, recording the
+major structure, the minor structures, and the count. Summing minors across
+families yields exactly 73, matching the count stated in the text and
+confirming the transcription is complete.
+
+Files are fetched over HTTPS, one entry at a time, in PDBx/mmCIF format:
+
+\begin{small}
+\begin{verbatim}
+for id in 16pk 1vpe 1php 1bqk 8paz ... ; do
+  curl -f -o ${id}.cif.gz "https://files.rcsb.org/download/${id}.cif.gz"
+done
+\end{verbatim}
+\end{small}
+
+\noindent We use mmCIF rather than the legacy PDB format deliberately. The
+wwPDB no longer distributes legacy-format files for entries with extended
+chemical component or PDB identifiers, and has announced that the current
+archive will be replaced by a PDBx/mmCIF-only beta archive; the FTP protocol
+has likewise been deprecated in favor of HTTPS and rsync. Committing to mmCIF
+now avoids a format migration mid-project. The original paper worked in PDB
+format, so any parsing difference is a possible source of divergence and will
+be checked by confirming that atom counts and residue numbering agree between
+formats for the twelve major structures.
+
+\textbf{Format normalization.} Each downloaded entry is converted to an
+internal record set by a fixed pipeline: select the first protein polymer
+entity unless a chain is named explicitly in Figure~1; keep the highest
+occupancy alternate location and discard others; preserve insertion codes and
+negative residue numbers rather than renumbering, since the original paper
+notes that negatively indexed residues were among the degeneracies it had to
+repair and silent renumbering would break residue correspondence; record
+whether each residue has complete side chain density. Entries failing to parse
+are counted and listed rather than silently dropped.
+
+\textbf{Residual deviation.} Several identifiers carry explicit chain suffixes
+(\texttt{1finA}, \texttt{1ukrA}, \texttt{1f8eA}) while most do not, implying a
+chain-selection rule for the unsuffixed entries that the paper does not state.
+We select the first protein chain and report the rule. Some 2004-era entries
+may since have been obsoleted or remediated; these are identified against
+\url{https://files.wwpdb.org/pub/pdb/data/status/obsolete.dat} and reported
+with their replacements.
+
+\subsection{D2: Motif residue selection --- the principal gap}
+
+\textbf{Original.} Between four and nine of the most functionally significant
+residues surrounding the active site of each major structure are selected, and
+their alpha carbons become the motif points. \emph{The specific residues are
+not listed in the paper}; it directs readers to a supplementary page at the
+corresponding author's former institution.
+
+This differs in kind from every other gap in this section. Without the residue
+lists, no motif exists, and neither the reproduction nor the ablation has a
+defined input. It is the critical path of the entire project and is addressed
+first.
+
+\textbf{Acquisition, in order of preference.}
+
+\begin{enumerate}
+  \item \emph{Request from the author.} The corresponding author is on the
+        faculty of this department. This is by a wide margin the most reliable
+        route and will be attempted in week one, before any other work begins.
+  \item \emph{Archived supplementary material.} The supplementary page may be
+        recoverable through the Internet Archive.
+  \item \emph{Partial recovery from the follow-up paper.} One major structure,
+        \texttt{16pk}, also appears among the eighteen motifs tabulated in
+        \citet{chen2006cavity}, whose figure lists participating residues
+        explicitly. This recovers one motif directly and indicates the size and
+        character of residue set the selection rule produces. The follow-up
+        classifies \texttt{16pk} among motifs built from literature-documented
+        residues rather than evolutionarily selected ones, so the two lists may
+        differ; the comparison is informative but not authoritative.
+  \item \emph{Rule-based reconstruction.} Failing the above, select the
+        highest-ranked Evolutionary Trace residues within a fixed distance of
+        the annotated active site, with the count set per motif within the
+        stated range of four to nine and the distance threshold documented and
+        swept. Catalytic residue annotations come from M-CSA
+        \citep{ribeiro2018mcsa} for the families it covers, and from the
+        primary literature for the rest.
+\end{enumerate}
+
+\textbf{Residual deviation.} Under routes 3 and 4 the motifs are ours, not the
+authors', and the reproduction becomes conceptual rather than exact. This will
+be stated prominently in the results rather than in a footnote, because it
+changes what the reproduction can claim.
+
+\textbf{Why this does not endanger the contribution.} The ablation compares
+representations \emph{on the same residue selection}, whatever that selection
+turns out to be, applied identically across all five conditions. An imperfect
+reconstruction degrades what the reproduction can assert about the 2005 paper;
+it does not compromise what the ablation asserts about representation. This
+asymmetry is worth stating explicitly, since it means the project's
+contribution does not depend on resolving the gap perfectly.
+
+\subsection{D3: Evolutionary Trace ranks and labels}
+
+\textbf{Original.} Ranks and alternate amino acid labels come from the
+Evolutionary Trace computed over a BLAST-derived family alignment
+\citep{altschul1997gapped} and mapped onto the major structure
+\citep{lichtarge1996evolutionary, mihalek2004family}. Ranks determine which
+three points seed the search; labels determine Criterion~1 compatibility.
+
+\textbf{Acquisition, in order of fidelity.} First, the Evolutionary Trace
+server and ET Viewer from the Lichtarge Lab
+(\url{https://lichtargelab.org/software/ETserver}), which output per-residue
+importance rankings directly. Second, ConSurf \citep{yariv2023consurf}, which
+computes per-site evolutionary rates by a related but non-identical criterion
+and offers a standalone pipeline. Third, a self-built family alignment scored
+by the entropy-hybrid formulation of \citet{mihalek2004family}.
+
+Because the first two are web services of uncertain current availability, this
+is tested in week one alongside D2, so that a fallback can be adopted before
+motifs are built rather than after.
+
+\textbf{Labels} are the easier of the two quantities: $l(s_i)$ is the set of
+residues observed at the corresponding alignment column, which any multiple
+sequence alignment supplies. \textbf{Ranks} are the sensitive quantity, since a
+different ranking changes which three points seed the search and therefore
+changes results even with identical residue selection.
+
+\textbf{A deeper obstacle than service availability.} The Evolutionary Trace is
+computed over a family of homologous sequences gathered by BLAST, not over the
+structures themselves. The sequence databases of 2004 and of today differ
+enormously, so even a working ET service would return ranks derived from a
+different family membership than the authors obtained. Exact recovery of the
+original ranks is therefore not achievable by any route short of the authors'
+own stored output, and this should be stated plainly rather than presented as a
+tooling problem.
+
+\textbf{The paper anticipates this.} Describing the rank input, the authors
+note that ``MA can also accept rank information from other sources''
+\citep{chen2005algorithms}. Ranks are an interface, not a fixed dependency, and
+supplying
+them from ConSurf or from a self-built alignment is a substitution the method
+explicitly admits rather than a violation of it.
+
+\textbf{Residual deviation.} Any substitution for the Evolutionary Trace
+remains a methodological change and will be reported as such. Because ranks
+affect $R_0$ through $R_4$ identically, the ablation is again insulated where
+the reproduction is not.
+
+\subsection{D4: Historical reference set for the statistical model}
+
+\textbf{Original.} A PDB snapshot dated 17 August 2003, with multi-chain
+entries split into individual files, yielding 55{,}305 structures. Unparseable
+files were removed and degeneracies such as negatively indexed residues were
+repaired.
+
+\textbf{Acquisition.} The wwPDB has archived time-stamped snapshots annually
+since 2005; the earliest, \texttt{20050106}, postdates the paper's snapshot by
+roughly seventeen months. We synchronize only the coordinate subtree of that
+snapshot, not the whole snapshot, which additionally contains experimental data
+and is two orders of magnitude larger:
+
+\begin{small}
+\begin{verbatim}
+rsync -rlpt -v -z --delete \
+  snapshots.pdbj.org::20050106/pub/pdb/data/structures/divided/pdb/ \
+  ./pdb_20050106/
+curl -O https://files.wwpdb.org/pub/pdb/derived_data/index/entries.idx
+\end{verbatim}
+\end{small}
+
+\noindent \texttt{entries.idx} is a tab-separated index carrying, per entry,
+the deposition and initial release dates, experimental method, and resolution.
+Retaining entries released on or before 2003-08-17 approximates the original
+reference set. Multi-chain entries are then split per chain using the same
+normalization pipeline as D1, and the resulting count compared against the
+published 55{,}305.
+
+Note that this splitting convention is the opposite of the one used in the
+cavity-aware follow-up, which retained one chain per redundant multi-chain
+protein \citep{chen2006cavity}. The two papers define their reference sets
+incompatibly, which is worth recording as an observation about the group's
+evolving experimental practice.
+
+\textbf{Residual deviation.} Entries released before August 2003 but obsoleted
+before January 2005 are unrecoverable by this route; they will be identified
+from the obsolete list, counted, and reported. Any discrepancy from 55{,}305
+will be attributed to obsoletion, to differences in the chain-splitting and
+parse-failure rules, or to both.
+
+\subsection{D5: Modern Reference Subset (graduate extension)}
+\label{sec:mrs}
+
+The graduate extension requires reproducing the study on current PDB data. We
+define a subset rather than using the archive in full, and each filter below is
+justified by the experiment rather than by convenience.
+
+\textbf{Definition.} The Modern Reference Subset (MRS) comprises every PDB
+polymer entity satisfying all of:
+
+\begin{enumerate}
+  \item \emph{Experimentally determined protein entities.} Computed structure
+        models are excluded, since the original reference set was experimental
+        and mixing model-derived coordinates would confound the comparison.
+        Nucleic-acid-only entries are excluded.
+  \item \emph{Resolution $\leq 2.5\,\text{\AA}$}, X-ray or cryo-EM.
+        \textbf{This filter is required by the hypotheses, not adopted for
+        convenience.} Conditions $R_2$ and $R_3$ depend on side chain atom
+        positions, which are poorly determined at low resolution; including
+        such structures would systematically disadvantage exactly the
+        representations under test and would confound a representation effect
+        with a data quality effect.
+  \item \emph{One representative polymer entity per 90\% sequence identity
+        cluster.} The original paper reports that non-redundant PDB subsets
+        produced no significant difference in $D_S$ from the full PDB, so this
+        filter is licensed by the authors' own finding rather than being an
+        approximation we introduce. RCSB publishes precomputed weekly clusters
+        at 30, 40, 50, 70, 90, 95 and 100 percent identity with an 80 percent
+        coverage threshold, distributed as plain text with one cluster per line
+        under \url{https://cdn.rcsb.org/resources/sequence/clusters/}. Note
+        that current cluster files are keyed by polymer entity identifier, not
+        chain identifier; the older chain-based files were retired in 2022.
+  \item \emph{Motif-specific homolog removal.} For each motif, members of that
+        motif's family are removed from its reference set, matching the
+        original homolog / non-homolog logic.
+\end{enumerate}
+
+\textbf{Chain length.} Seed matching is quadratic in the number of target
+points, and the modern archive contains cryo-EM entries with chains far longer
+than anything in the 2003 archive. Splitting by chain keeps most entities under
+a thousand residues, but a small number of very long chains could consume a
+large share of the compute budget. We will report the chain length distribution
+of the MRS before running the extension block, and if the tail proves dominant
+we impose a documented length cap, stating what fraction of entities it
+excludes rather than applying it silently.
+
+\textbf{Acquisition.} Entity selection is performed through the RCSB Search API
+v2 (\url{https://search.rcsb.org/rcsbsearch/v2/query}), which accepts a JSON
+query combining experimental method, resolution, and polymer entity type
+attributes and returns identifiers; the identifier list is intersected with the
+cluster representative list, and coordinates are fetched as in D1. Entity
+identifiers are mapped to chains through the entry metadata returned by the
+Data API.
+
+\textbf{Expected size.} The archive passed 200{,}069 entries in December 2022
+and has continued to grow; the live count will be read from
+\url{https://www.rcsb.org/stats} at acquisition time rather than assumed. After
+the filters above we expect an MRS on the order of $10^4$ to $10^5$ chains. The
+exact count is a deliverable of this milestone and will be reported alongside
+the 55{,}305 of the original, since the ratio between them is itself a quantity
+the extension experiments interpret.
+
+\textbf{Why not the full archive.} Using every current entry would violate
+filter 2, mixing structures whose side chain coordinates cannot support $R_2$
+and $R_3$ with those that can. It would also reintroduce the redundancy the
+original paper's own smoothing step exists to suppress, since the modern
+archive contains far more near-identical depositions than the 2003 archive did.
+A defined subset is the scientifically correct choice here, not a reduction in
+ambition.
+
+\subsection{D6: Extended homolog sets (graduate extension)}
+
+The original accuracy claim rests on 73 motif--homolog pairs, which is a small
+basis for a 95.4\% figure. Within the MRS we define, for each of the twelve
+families, the set of all current members, identified by sequence similarity to
+that family's major structure using the RCSB Sequence Similarity Search at a
+documented identity threshold. This yields homolog sets one to two orders of
+magnitude larger than the original's.
+
+\textbf{Cognate residue mapping.} The original verifies matches by checking
+that matched target residues are cognate to motif residues, which their family
+multiple sequence alignment supplies directly. For newly identified homologs we
+have no such alignment, so cognate correspondence is established by pairwise
+sequence alignment of each new homolog to the family's major structure, with
+motif residue positions carried across the alignment. Ambiguous or gapped
+positions are counted and excluded rather than guessed, and the exclusion rate
+is reported, since it bounds how much of the extended homolog set the accuracy
+figure actually covers.
+
+\subsection{D7: Representation data}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{0.44\textwidth}@{}}
+\toprule
+& \textbf{Requires} & \textbf{Source and rule} \\
+\midrule
+$R_0$ & $C_\alpha$ & Directly from coordinates \\
+$R_1$ & $C_\beta$ & From coordinates; glycine gets a virtual $C_\beta$ built
+                    from backbone N, $C_\alpha$, C \\
+$R_2$ & Side chain atoms & All atoms beyond $C_\beta$, unweighted centroid;
+                    glycine falls back to $C_\alpha$, flagged \\
+$R_3$ & Functional atom identity & Per-residue-type table curated from M-CSA
+                    \citep{ribeiro2018mcsa} where covered, from the literature
+                    otherwise \\
+$R_4$ & Both & Two points per residue in motif \emph{and} target; doubles both
+                    $m$ and $c_r$, and requires typed labels \\
+\bottomrule
+\end{tabular}
+\caption{Additional data required per representation.}
+\end{table}
+
+\noindent $R_3$ is the only condition requiring human judgment. Its annotation
+protocol --- which atom is designated functional for each residue type, and on
+what evidence --- is fixed in advance, applied uniformly, and published with the
+data, so that the condition cannot be silently tuned to improve results.
+
+\subsection{Data manifest}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llll@{}}
+\toprule
+\textbf{Resource} & \textbf{Source} & \textbf{Approx.\ size} & \textbf{License} \\
+\midrule
+12 major + 73 minor structures & files.rcsb.org & $<$50\,MB & CC0 \\
+PDB \texttt{20050106} coordinates & snapshots.pdbj.org & 2--4\,GB & CC0 \\
+MRS coordinates & files.rcsb.org & 10--40\,GB & CC0 \\
+RCSB sequence clusters & cdn.rcsb.org & $<$500\,MB & CC0 \\
+ET ranks and labels & ET server or ConSurf & $<$10\,MB & Academic, cite \\
+M-CSA catalytic residues & ebi.ac.uk/thornton-srv/m-csa & $<$100\,MB & Academic, cite \\
+Motif residue lists & Author request or archive & $<$1\,MB & --- \\
+\bottomrule
+\end{tabular}
+\caption{Data manifest. Sizes are estimates to be confirmed on acquisition.}
+\end{table}
+
+\subsection{Construction order}
+
+The sequence is set by risk rather than dependency depth. D2 and D3 are pursued
+in week one, because without motif residues and ranks no motif exists and every
+downstream experiment is blocked. D1 follows, being cheap and unblocked. D4
+follows, gating only the statistical model. D5 and D6 follow, gating only the
+graduate extension. D7 is last, since it depends on the final residue
+selection.
+
+
+\section{Milestone: Experimental Results}
+\label{sec:results}
+
+\subsection{Design}
+
+Three blocks, run in order. The \textbf{reproduction} block ($R$) rebuilds the
+original evaluation and establishes that our implementation under $R_0$ behaves
+as published. The \textbf{ablation} block ($E$) varies $\varphi$ on the
+original data. The \textbf{extension} block ($X$) repeats the study on the
+Modern Reference Subset. No ablation experiment runs until the corresponding
+reproduction experiment passes, because a difference measured against an
+unvalidated baseline is uninterpretable.
+
+\subsection{Reproduction experiments}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{0.28\textwidth}p{0.30\textwidth}@{}}
+\toprule
+& \textbf{Experiment} & \textbf{Procedure} & \textbf{Claim under test} \\
+\midrule
+$R_{1}$ & Cognate match rate &
+  12 motifs against all 73 minor structures; same-family targets are homologs,
+  other-family targets non-homologs. 876 searches. &
+  100\% of the motif matched to cognate residues in 69 of 73 pairs. \\
+\addlinespace
+$R_{2}$ & Residue-68 anchor &
+  \texttt{1a6m} motif against \texttt{1m6c} and \texttt{1mno}. &
+  Both fail at residue 68 specifically, by label incompatibility. \\
+\addlinespace
+$R_{3}$ & LRMSD separability &
+  Homolog and non-homolog LRMSDs from $R_1$, plotted per motif and scored by
+  AUC. &
+  9 of 12 motifs separate; \texttt{1amk}, \texttt{1f8eA}, \texttt{1finA} do
+  not. \\
+\addlinespace
+$R_{4}$ & Statistical significance &
+  Brute-force $D_S$ per motif over the D4 reference set; $p$-values for every
+  match from $R_1$. &
+  Homolog $p$-values mostly 1\% to 0.01\%; non-homolog mostly above 10\%. \\
+\addlinespace
+$R_{5}$ & Sampling validity &
+  Each $D_S$ resampled at 5\%, 5000 replicates; compared to brute force by
+  Kolmogorov--Smirnov test \citep{birnbaum1951onesided}. &
+  No significant difference; runtime reduced about 95\%. \\
+\bottomrule
+\end{tabular}
+\caption{Reproduction experiments, all under $\varphi = R_0$.}
+\end{table}
+
+$R_2$ deserves emphasis disproportionate to its size, for the reasons given in
+Section~\ref{sec:software}. $R_3$ adds a metric the original did not report:
+the published claim rests on visual inspection of a scatter plot, adequate for
+a categorical statement about 9 of 12 motifs but unable to express \emph{how
+much} separation exists. Since the ablation must detect changes in separation,
+we compute AUC for homolog versus non-homolog discrimination using negative
+LRMSD as the score, and report it alongside the original plot.
+
+\subsection{Ablation experiments}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{0.36\textwidth}l@{}}
+\toprule
+& \textbf{Experiment} & \textbf{Procedure} & \textbf{Tests} \\
+\midrule
+$E_{1}$ & Accuracy & $R_1$ repeated under $\varphi \in \{R_1,\dots,R_4\}$;
+  876 searches per representation. & H1 \\
+$E_{2}$ & Separability & AUC per motif per representation, paired against the
+  $R_0$ baseline. & H1 \\
+$E_{3}$ & Failure cases & \texttt{1amk}, \texttt{1f8eA}, \texttt{1finA}
+  examined individually across all five representations. & H2, H3 \\
+$E_{4}$ & Significance & $R_4$ repeated per representation; $p$-value
+  distributions compared to baseline. & H2 \\
+$E_{5}$ & Runtime scaling & Wall-clock per search recorded throughout $E_1$;
+  growth from $m$ to $2m$ points compared against $O(m^2 c_r^{m-3})$. & H4 \\
+\bottomrule
+\end{tabular}
+\caption{Ablation experiments on the original data. Only $\varphi$ varies.}
+\end{table}
+
+$E_3$ carries the sharpest test in the plan. H2 predicts that \texttt{1amk} and
+\texttt{1f8eA} improve when side chain geometry is encoded; H3 predicts that
+\texttt{1finA} does not. The two are reported together, since it is their
+contrast rather than either alone that discriminates between the hypothesized
+mechanism and the alternative explanation that a changed representation has
+merely made matching more permissive.
+
+\subsection{Extension experiments on the Modern Reference Subset}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}llp{0.38\textwidth}@{}}
+\toprule
+& \textbf{Experiment} & \textbf{Question} \\
+\midrule
+$X_{1}$ & Reference-set drift &
+  $D_S$ and $p$-values recomputed for all 12 motifs on the MRS and compared
+  against the D4 reconstruction. Does the original's headline significance
+  claim survive a reference database several times larger and compositionally
+  different, now containing many cryo-EM structures, large complexes and
+  membrane proteins that the 2003 archive did not? \\
+\addlinespace
+$X_{2}$ & Accuracy at scale &
+  Cognate match rate remeasured on the extended homolog sets of D6, one to two
+  orders of magnitude larger than the original 73 pairs. Does 95.4\% hold? \\
+\addlinespace
+$X_{3}$ & Ablation at scale &
+  $E_1$ through $E_4$ repeated with the MRS as non-homolog set and the extended
+  homolog sets as positives. Are the H1 and H2 conclusions artifacts of the
+  small 2003-era dataset? \\
+\bottomrule
+\end{tabular}
+\caption{Graduate extension experiments.}
+\end{table}
+
+$X_1$ has a directional prediction worth stating in advance. Because $D_S$ is
+defined relative to a reference set, and because a larger and more diverse set
+offers more opportunities to find a low-LRMSD match by chance, we expect
+$p$-values to inflate relative to 2003 and some motifs that were significant
+then to lose significance now. If so, the practical implication is that a motif
+validated against a 2003 database should not be assumed still specific today,
+which is a statement about the durability of published function predictions
+generally and not only about these twelve motifs.
+
+\subsection{Metrics}
+
+\begin{itemize}
+  \item \textbf{Cognate match rate}: fraction of motif--homolog pairs in which
+    every motif point matches its cognate residue.
+  \item \textbf{AUC}: area under the ROC curve for homolog versus non-homolog
+    discrimination using negative LRMSD as score, computed per motif. The
+    primary continuous endpoint.
+  \item \textbf{$p$-value separation}: median and interquartile range of
+    homolog and non-homolog $p$-values per motif.
+  \item \textbf{Repair indicator}: for each of \texttt{1amk}, \texttt{1f8eA},
+    \texttt{1finA}, whether the motif crosses from the failing to the passing
+    side of the original paper's own criteria.
+  \item \textbf{Wall-clock per search} and empirical scaling with motif point
+    count.
+\end{itemize}
+
+\subsection{Statistical analysis plan}
+
+The unit of analysis is the motif, not the search. The 876 searches of $R_1$
+are not independent: matches produced by one motif share its residue selection,
+its ranks, and its geometry, so treating them as independent samples would
+badly overstate precision. The ablation is analyzed as a paired design over the
+twelve motifs, each representation compared against its own $R_0$ baseline on
+the same motif.
+
+\textbf{Primary endpoint.} The paired difference in per-motif AUC between $R_2$
+and $R_0$ across the twelve motifs, tested by Wilcoxon signed-rank. $R_2$ is
+designated in advance because it encodes side chain geometry without the
+per-residue curation $R_3$ requires and without the point-count confound $R_4$
+introduces.
+
+\textbf{Secondary endpoints.} Paired AUC differences for $R_1$, $R_3$, $R_4$
+against baseline, with Holm correction across the three comparisons. Cognate
+match rate and $p$-value separation are reported for all representations but
+treated as descriptive.
+
+\textbf{Effect sizes.} All comparisons report effect size and a confidence
+interval alongside any test statistic. With twelve motifs, power is limited and
+a null result is weak evidence of absence; the magnitude of a difference is
+more informative than whether it crosses a threshold.
+
+\textbf{Handling H3.} H3 predicts a null, and a null cannot be established by
+failing to reject. H3 is therefore assessed by comparing the magnitude of
+\texttt{1finA}'s change against those of \texttt{1amk} and \texttt{1f8eA},
+treating the hypothesis as supported only if the former is substantially
+smaller. This is a comparison of effect sizes within one experiment, not an
+appeal to a non-significant $p$-value.
+
+\subsection{Compute budget}
+
+The paper supplies two per-search timings, and using the wrong one understates
+the cost of the statistical model by an order of magnitude. Section~2.4 reports
+0.103 seconds per search, but that is measured against the twelve families'
+targets, which are small proteins of 123 to 398 residues. Section~3.2 reports
+the cost of computing $D_S$ across the whole reference set of 55{,}305
+structures: 12 hours 48 minutes on average per motif, 2 hours 40 minutes at
+best, and 631 hours 41 minutes at worst. Dividing through, a PDB-scale search
+averages roughly 0.83 seconds, eight times the small-target benchmark, and the
+worst motif averages roughly 41 seconds, four hundred times it.
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lllp{0.30\textwidth}@{}}
+\toprule
+\textbf{Block} & \textbf{Mode} & \textbf{Est.\ CPU-hours} & \textbf{Note} \\
+\midrule
+$R_1$--$R_3$ & --- & $<$1 & 876 searches on small targets \\
+$R_4$--$R_5$ & Brute force & $\sim$154 (2004 hardware) & 12 motifs $\times$ 12.8\,h
+  average; required, since $R_5$ has no meaning without a brute-force control \\
+$E_1$--$E_3$ & --- & $<$5 & 3504 searches; $R_4$ condition dominates \\
+$E_4$ & 5\% sampling & $\sim$31 & Four representations at 1/20 the brute-force cost \\
+$X_1$--$X_3$ & 5\% sampling & MRS-dependent & Scales with final MRS size \\
+\bottomrule
+\end{tabular}
+\caption{Compute budget. Brute-force figures are quoted on the paper's 2004
+hardware; modern per-core speedup is real but unquantified, and our
+reimplementation will not match the authors' optimization, so no speedup factor
+is assumed in planning.}
+\end{table}
+
+\textbf{Brute force is confined to $R_4$ and $R_5$.} Reproducing the claim that
+5\% sampling estimates $D_S$ without significant loss requires a brute-force
+distribution to compare against, so the reproduction block cannot use sampling.
+Once $R_5$ establishes that the sampled and brute-force distributions do not
+differ significantly, every later block uses sampling. This is not a concession
+forced by our budget; it is the procedure the paper itself introduces and
+validates, and adopting it is part of reproducing the paper rather than a
+departure from it.
+
+\textbf{The worst-case motif is the binding constraint.} One motif in the
+original study required 631 hours for a single brute-force $D_S$, roughly fifty
+times the average. Even a tenfold modern speedup leaves that motif at
+approximately 63 CPU-hours. It is therefore identified early, run first, and
+given its own wall-clock allocation; if it proves intractable, its brute-force
+$D_S$ is dropped from $R_5$ and the sampling validation is reported on the
+remaining eleven motifs, with the omission stated.
+
+\textbf{Why the study is nonetheless tractable.} The cavity-aware successor
+\citep{chen2006cavity} sweeps twenty constraint radii against a comparable
+reference set for eighteen motifs, and its per-constraint analysis multiplies
+that by a further order of magnitude, which is why it required a 672-core
+cluster. The present paper's design has no such sweep: the reference set is
+traversed once per motif, and the authors' own sampling procedure reduces every
+subsequent traversal twentyfold. The project fits on a workstation because the
+original experiment was modest and its statistical method was designed for
+exactly this cost, not because we have found a shortcut.
+
+\subsection{Threats to validity}
+
+\textbf{Construct validity of the reproduction.} If the motif residue lists
+cannot be recovered (D2), our motifs are not the authors' and the reproduction
+is conceptual rather than exact. Stated in the results, not a footnote.
+
+\textbf{Internal validity of the ablation is insulated from the above.} $E$ and
+$X$ compare representations on whatever residue selection we end up with,
+applied identically across conditions. An imperfect reconstruction degrades the
+reproduction's claims about the 2005 paper without compromising the ablation's
+claims about representation.
+
+\textbf{Fixed tolerance.} $\epsilon$ is held at $3.0\,\text{\AA}$ across
+conditions with differing characteristic geometry. If time permits we sweep
+$\epsilon$ per representation to test whether the H1 conclusion is an artifact
+of the fixed threshold; if not, this is reported as a limitation.
+
+\textbf{Incomplete side chains.} Older structures frequently lack side chain
+density, which can only affect $R_2$, $R_3$ and $R_4$ and would systematically
+disadvantage exactly the conditions the hypotheses favor. Affected residues are
+counted and their handling reported. The MRS resolution filter addresses this
+for the extension block but not for the reproduction block, which must use the
+original's structures whatever their quality.
+
+\textbf{External validity.} Twelve enzyme families remain the basis for motif
+construction even in the extension block; only the target and reference sets
+grow. No claim is made about families outside these twelve.
+
+
+\section{Milestone: Research Presentation}
+
+The presentation will follow the structure of this proposal: the deferred
+representation question, the reproduction and its deviations, the ablation
+result, and the extension to current PDB data. Two figures are planned as the
+centerpiece. The first overlays per-motif AUC across the five representations,
+paired by motif, which is the primary endpoint in a single view. The second
+places the 2003 and MRS $p$-value distributions side by side for all twelve
+motifs, which is the extension result and the most likely source of a finding
+of interest outside this course.
+
+Negative results will be presented as results. If H1 fails, the finding that
+alpha carbons are sufficient --- that backbone geometry alone carries the
+discriminative signal, and side chain orientation adds nothing measurable ---
+is a substantive answer to the question the original authors declined to
+settle, and will be presented as such rather than minimized.
+
+
+\section{Schedule and Principal Risks}
+
+\begin{table}[h]
+\centering
+\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+\textbf{Week} & \textbf{Activity} & \textbf{Gate} \\
+\midrule
+1 & Author request for motif lists (D2); test ET availability (D3) & --- \\
+2--3 & Implement \texttt{parse}, \texttt{align}, \texttt{seed}, \texttt{augment}
+  & Stage 1 invariants pass \\
+3 & Acquire and normalize D1 & Atom counts verified \\
+4 & Reproduce $R_1$, $R_2$, $R_3$ & \textbf{$R_2$ anchor passes} \\
+5 & Acquire D4; implement \texttt{stats} & Count compared to 55{,}305 \\
+6 & Reproduce $R_4$, $R_5$ & Five claims assessed \\
+7 & Implement \texttt{represent}; acquire D7 & --- \\
+8 & Run $E_1$--$E_5$ & Primary endpoint computed \\
+9--10 & Build MRS (D5) and extended homolog sets (D6) & MRS size reported \\
+11--12 & Run $X_1$--$X_3$ & --- \\
+13 & Analysis, writing, presentation & --- \\
+\bottomrule
+\end{tabular}
+\caption{Schedule. Week numbers are relative and will be fixed to calendar
+dates once milestone deadlines are announced.}
+\end{table}
+
+\textbf{Risk 1: motif residue lists unrecoverable.} Probability moderate,
+impact high. Mitigation is the four-route escalation of D2, pursued in week
+one so that route 4 can be executed with eleven weeks remaining if needed.
+
+\textbf{Risk 2: Evolutionary Trace services unavailable.} Probability moderate,
+impact moderate. Mitigation is the ConSurf fallback, tested in week one.
+
+\textbf{Risk 3: $R_2$ anchor fails.} Probability low, impact high, since it
+indicates a matcher defect. Mitigation is that it gates week 4 and nothing
+downstream proceeds until it passes.
+
+\textbf{Risk 4: $R_4$ intractable.} Probability moderate, impact low. The
+growth analyzed under H4 may make $R_4$ too slow to complete on some
+motif--target pairs. Mitigation is the node budget and timeout of Table~\ref{tab:decisions}, with
+the unresolved rate reported. A high unresolved rate is itself the H4 result
+rather than a failure of the experiment, so this risk degrades gracefully.
+
+\textbf{Risk 5: MRS larger than budgeted.} Probability moderate, impact
+moderate. Mitigation is that the identity threshold in D5 is a parameter;
+tightening from 90\% to 70\% reduces the subset substantially, and the original
+paper's own finding that non-redundant subsets do not change $D_S$ makes this a
+defensible adjustment rather than a compromise.

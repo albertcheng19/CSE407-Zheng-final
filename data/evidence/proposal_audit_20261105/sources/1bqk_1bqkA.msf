@@ -1,0 +1,881 @@
+PileUp
+
+  MSF: 211  Type: A  Check: 0000  ..
+
+ Name: S4NG31-1      Len: 211  Check:  6981  Weight: 0.00634898
+ Name: D9V0V0-1      Len: 211  Check:  2983  Weight: 0.00680204
+ Name: K0SZ08-1      Len: 211  Check:  5329  Weight: 0.0120037
+ Name: L9WHW1-1      Len: 211  Check:  2566  Weight: 0.00388273
+ Name: R4VZY1-1      Len: 211  Check:  2115  Weight: 0.00808379
+ Name: I7CMU9-1      Len: 211  Check:  3197  Weight: 0.00479423
+ Name: L9YTZ1-1      Len: 211  Check:   342  Weight: 0.00557538
+ Name: M0A068-1      Len: 211  Check:  9746  Weight: 0.0115768
+ Name: D2RTN5-1      Len: 211  Check:  1511  Weight: 0.00348148
+ Name: F8D913-1      Len: 211  Check:  9499  Weight: 0.00716912
+ Name: M0D6M2-1      Len: 211  Check:  6090  Weight: 0.00954157
+ Name: L9VGT2-1      Len: 211  Check:  1007  Weight: 0.00407477
+ Name: L9X2U1-1      Len: 211  Check:   952  Weight: 0.00557538
+ Name: R4W3Q4-1      Len: 211  Check:  8845  Weight: 0.00624056
+ Name: M0LS65-1      Len: 211  Check:  1631  Weight: 0.0104275
+ Name: A0A017HIQ4-1  Len: 211  Check:  4771  Weight: 0.0161246
+ Name: I4Z0S5-1      Len: 211  Check:  1991  Weight: 0.00464011
+ Name: B9LQ11-1      Len: 211  Check:  1490  Weight: 0.00866839
+ Name: W0K436-1      Len: 211  Check:  1490  Weight: 0.0069236
+ Name: M0DW05-1      Len: 211  Check:  2666  Weight: 0.00470252
+ Name: E7QW72-1      Len: 211  Check:  4796  Weight: 0.00282886
+ Name: D4GV20-1      Len: 211  Check:  7858  Weight: 0.00285254
+ Name: G2MM55-1      Len: 211  Check:  4446  Weight: 0.00579632
+ Name: M0M5X4-1      Len: 211  Check:  5154  Weight: 0.0104275
+ Name: M0G9L8-1      Len: 211  Check:  1565  Weight: 0.00470252
+ Name: A0A063ZIL0-1  Len: 211  Check:  8384  Weight: 0.0116167
+ Name: Q5V701-1      Len: 211  Check:  8759  Weight: 0.0135368
+ Name: W0K7H6-1      Len: 211  Check:  7938  Weight: 0.00815585
+ Name: I3R225-1      Len: 211  Check:  6364  Weight: 0.00266107
+ Name: G0HTU9-1      Len: 211  Check:  8261  Weight: 0.00618145
+ Name: R4VTW9-1      Len: 211  Check:  1669  Weight: 0.0083347
+ Name: B0R525-1      Len: 211  Check:  3677  Weight: 0.0085833
+ Name: B0R7A9-1      Len: 211  Check:  5322  Weight: 0.00926811
+ Name: M0MVC2-1      Len: 211  Check:    46  Weight: 0.0143904
+ Name: M0ML40-1      Len: 211  Check:   174  Weight: 0.0151969
+ Name: V4HAH4-1      Len: 211  Check:  3043  Weight: 0.00597252
+ Name: C7NY85-1      Len: 211  Check:  3640  Weight: 0.00799658
+ Name: C7NY85-2      Len: 211  Check:  2856  Weight: 0.00827936
+ Name: I3R6L9-1      Len: 211  Check:  3178  Weight: 0.00271458
+ Name: I3R6L9-2      Len: 211  Check:  1754  Weight: 0.00271458
+ Name: M0JIJ9-1      Len: 211  Check:  2171  Weight: 0.00726184
+ Name: V4YEZ2-1      Len: 211  Check:  3354  Weight: 0.00878086
+ Name: V4XS10-1      Len: 211  Check:  7686  Weight: 0.00638068
+ Name: D4GUI7-1      Len: 211  Check:  6369  Weight: 0.00327928
+ Name: U1Q544-1      Len: 211  Check:  7244  Weight: 0.00911806
+ Name: U1NS14-1      Len: 211  Check:  5643  Weight: 0.00447917
+ Name: Q9HRS0-1      Len: 211  Check:   722  Weight: 0.0151969
+ Name: W0K2L1-1      Len: 211  Check:   338  Weight: 0.00636581
+ Name: R4W7Q1-1      Len: 211  Check:  7211  Weight: 0.00606617
+ Name: R4W3M0-1      Len: 211  Check:  6466  Weight: 0.00600374
+ Name: W0JXL0-1      Len: 211  Check:  2054  Weight: 0.00636581
+ Name: J3A511-1      Len: 211  Check:  4468  Weight: 0.0103827
+ Name: E7QVP9-1      Len: 211  Check:  3824  Weight: 0.00282886
+ Name: E7QSC9-1      Len: 211  Check:  8888  Weight: 0.00684557
+ Name: E7QSG3-1      Len: 211  Check:  9794  Weight: 0.0059223
+ Name: E4NRB0-1      Len: 211  Check:  2582  Weight: 0.00620764
+ Name: U1PZL4-1      Len: 211  Check:   401  Weight: 0.00371363
+ Name: Q18JW9-1      Len: 211  Check:   738  Weight: 0.00438975
+ Name: U1PS04-1      Len: 211  Check:   777  Weight: 0.00371363
+ Name: G2MJ69-1      Len: 211  Check:  4334  Weight: 0.00422272
+ Name: G2MI99-1      Len: 211  Check:  1640  Weight: 0.00422272
+ Name: J3JGW8-1      Len: 211  Check:  5035  Weight: 0.00828206
+ Name: U1NPP6-1      Len: 211  Check:  4487  Weight: 0.00552977
+ Name: G0LGN8-1      Len: 211  Check:   979  Weight: 0.00615857
+ Name: R1GSG0-1      Len: 211  Check:  6863  Weight: 0.00919581
+ Name: F5SYC6-1      Len: 211  Check:  3350  Weight: 0.00500488
+ Name: M7P299-1      Len: 211  Check:  6662  Weight: 0.00410706
+ Name: F5SX72-1      Len: 211  Check:  5474  Weight: 0.00683051
+ Name: M7P407-1      Len: 211  Check:  5048  Weight: 0.00560184
+ Name: F5SZ92-1      Len: 211  Check:  8561  Weight: 0.00785361
+ Name: F5SZ01-1      Len: 211  Check:  2360  Weight: 0.00830586
+ Name: M7P3Z4-1      Len: 211  Check:  6431  Weight: 0.00410706
+ Name: A4EZW6-1      Len: 211  Check:  9177  Weight: 0.0084107
+ Name: T0RML8-1      Len: 211  Check:  2119  Weight: 0.00466055
+ Name: U4EC91-1      Len: 211  Check:  4508  Weight: 0.005893
+ Name: G9E9M9-1      Len: 211  Check:  6332  Weight: 0.00348019
+ Name: A0A067UBB7-1  Len: 211  Check:    11  Weight: 0.00666651
+ Name: G9ZCF1-1      Len: 211  Check:  2290  Weight: 0.00381443
+ Name: F5S8H2-1      Len: 211  Check:  4486  Weight: 0.00680204
+ Name: E8KKG4-1      Len: 211  Check:  3782  Weight: 0.00317395
+ Name: F9Q5R0-1      Len: 211  Check:  4027  Weight: 0.0066856
+ Name: F2BBF5-1      Len: 211  Check:  3609  Weight: 0.00799658
+ Name: G2DQ81-1      Len: 211  Check:  2755  Weight: 0.00600204
+ Name: E0XXI4-1      Len: 211  Check:  6706  Weight: 0.00620764
+ Name: K2IZG9-1      Len: 211  Check:  7036  Weight: 0.00748414
+ Name: E0XQZ5-1      Len: 211  Check:  5541  Weight: 0.00633755
+ Name: S6HN18-1      Len: 211  Check:  5842  Weight: 0.00478649
+ Name: W9UYY5-1      Len: 211  Check:  5565  Weight: 0.00518279
+ Name: A0A037XTB4-1  Len: 211  Check:  2239  Weight: 0.0107934
+ Name: A3X3Q8-1      Len: 211  Check:  6938  Weight: 0.00535013
+ Name: B6AY87-1      Len: 211  Check:  4577  Weight: 0.0106531
+ Name: B4W968-1      Len: 211  Check:  2590  Weight: 0.0066185
+ Name: A0A060QGF8-1  Len: 211  Check:  2794  Weight: 0.0125219
+ Name: A0A060QA84-1  Len: 211  Check:  7004  Weight: 0.0105675
+ Name: R0EIT0-1      Len: 211  Check:  4588  Weight: 0.0089886
+ Name: A3X329-1      Len: 211  Check:  3535  Weight: 0.00535013
+ Name: R0FAW9-1      Len: 211  Check:  3236  Weight: 0.00758556
+ Name: S6HRG8-1      Len: 211  Check:  7103  Weight: 0.00478649
+ Name: G9ZWD1-1      Len: 211  Check:  7233  Weight: 0.00266107
+ Name: N6YXP3-1      Len: 211  Check:   968  Weight: 0.00822259
+ Name: A0A031JCW8-1  Len: 211  Check:  6249  Weight: 0.0104376
+ Name: J2KWT9-1      Len: 211  Check:  4960  Weight: 0.00354803
+ Name: N1MW42-1      Len: 211  Check:  5015  Weight: 0.00763313
+ Name: T0HQU4-1      Len: 211  Check:  7830  Weight: 0.00575284
+ Name: W1RQ61-1      Len: 211  Check:  6829  Weight: 0.00806821
+ Name: G9SHP9-1      Len: 211  Check:  2482  Weight: 0.00348019
+ Name: J1JX34-1      Len: 211  Check:  2880  Weight: 0.00451478
+ Name: A0A067U4S3-1  Len: 211  Check:   986  Weight: 0.00636751
+ Name: A0A024IU24-1  Len: 211  Check:  2619  Weight: 0.00810899
+ Name: F7UFZ8-1      Len: 211  Check:  1230  Weight: 0.00575076
+ Name: A0A014MJJ8-1  Len: 211  Check:  6981  Weight: 0.0141127
+ Name: P04171-1      Len: 211  Check:  6055  Weight: 0.00507013
+ Name: A0A061MX34-1  Len: 211  Check:  4667  Weight: 0.0084107
+ Name: B6AZ56-1      Len: 211  Check:  8367  Weight: 0.00838985
+ Name: K2IV58-1      Len: 211  Check:  8133  Weight: 0.007124
+ Name: A3W7P7-1      Len: 211  Check:  8863  Weight: 0.00647516
+ Name: K2I739-1      Len: 211  Check:  5223  Weight: 0.007124
+ Name: V4RLR3-1      Len: 211  Check:  4171  Weight: 0.005893
+ Name: G1Y2H8-1      Len: 211  Check:  4037  Weight: 0.00575076
+ Name: B8R959-1      Len: 211  Check:  2366  Weight: 0.00980873
+ Name: I4Z386-1      Len: 211  Check:  3727  Weight: 0.00464011
+ Name: D6V3D9-1      Len: 211  Check:  6313  Weight: 0.00285254
+ Name: A0A017HSV2-1  Len: 211  Check:  7164  Weight: 0.0170079
+ Name: K2NMW2-1      Len: 211  Check:  5422  Weight: 0.00748414
+ Name: K2NXR1-1      Len: 211  Check:  2163  Weight: 0.0155387
+ Name: S9QEB7-1      Len: 211  Check:  9857  Weight: 0.00552977
+ Name: R0F967-1      Len: 211  Check:  1389  Weight: 0.0089886
+ Name: I5C6D7-1      Len: 211  Check:  3796  Weight: 0.0052376
+ Name: X6D6Q7-1      Len: 211  Check:  2028  Weight: 0.00518279
+ Name: I5BSZ5-1      Len: 211  Check:  2619  Weight: 0.0050749
+ Name: X6GIN4-1      Len: 211  Check:  1881  Weight: 0.00589037
+ Name: D1F4L1-1      Len: 211  Check:  2556  Weight: 0.00542502
+ Name: P04377-1      Len: 211  Check:  2963  Weight: 0.00464049
+ Name: A0A024IT99-1  Len: 211  Check:  4019  Weight: 0.00810899
+ Name: F7U7D1-1      Len: 211  Check:  4534  Weight: 0.0055694
+ Name: B8R8W9-1      Len: 211  Check:  3761  Weight: 0.00830586
+ Name: W6RI48-1      Len: 211  Check:  3493  Weight: 0.00817855
+ Name: Q52825-1      Len: 211  Check:  5316  Weight: 0.00693588
+ Name: J0VQU5-1      Len: 211  Check:  6184  Weight: 0.00479423
+ Name: J1SM64-1      Len: 211  Check:  3689  Weight: 0.00354803
+ Name: K0Q3L9-1      Len: 211  Check:  4263  Weight: 0.0090295
+ Name: P80649-1      Len: 211  Check:  2336  Weight: 0.00438975
+ Name: Q5SF01-1      Len: 211  Check:   310  Weight: 0.00679662
+ Name: query_1bqkA   Len: 211  Check:  3979  Weight: 0.00589037
+ Name: K2Q5K3-1      Len: 211  Check:  8215  Weight: 0.00388273
+
+//
+
+S4NG31-1        ...AGQASAA SYS..VTMKG ........YA FSPAS...LS VPAGSTVTWT
+D9V0V0-1        ...AQASAGS AKS..VEMSG ........YK FSPAS...LT ITAGDTVTWT
+K0SZ08-1        ...AAQTVEV KMG..ADS.G ......L.LV FEPAK...VT VCKGDTVKWI
+L9WHW1-1        ...PDHEVDL LMD..QPE.Q ...GP.PVFY FEPVG...LA VESGDVVQFN
+R4VZY1-1        .......LDT IER..EQP.G ...VPIPEFV FDPVG...LA VDPGDTVQFS
+I7CMU9-1        .......TDM PAD..PED.P D..RP.PFFH FEPSG...IH VDPGDVVQFT
+L9YTZ1-1        .......TDM PAD..PAN.P D..RP.PFFH FEPSG...MH VDPGDVVQFT
+M0A068-1        .......SDM PAD..PAN.P D..RP.PFFH FEPSG...IH VAPGDVVQFT
+D2RTN5-1        ...PQYEVDL ITR..PPD.A ESERPLPEFF FQPTG...LA VEPGDVVRFN
+F8D913-1        ........DL ETR..PPS.G D..RPLPEFV FEPTG...LH VEPGDVVRFD
+M0D6M2-1        ...PDHVVEL LVR..PVE.G ...REIPEFF YDPCG...LY VDPGDTVKFS
+L9VGT2-1        .......VDA MIQ..PRE.D ...REIPEFF FEPTG...LY VEPGDTVQFR
+L9X2U1-1        .......VDA MIQ..PRE.D ...REIPEFF FEPTG...LY VEPGDTVQFR
+R4W3Q4-1        ...DVEAQEQ TVI..DMT.D ......D.LV FAPDS...VT VAPGTTVVWE
+M0LS65-1        ...HPCVDET VAV..APD.G ......D.LT FDPET...LE VGLGDTVEWE
+A0A017HIQ4-1    ...GTEVLGM RGS..ARG.E ......R.VW FAPQG...LA VAPGTTLRWT
+I4Z0S5-1        ...EAVEIQM QGN..ADG.S ......Q.VW FNPIG...LR IKPGQTIRWV
+B9LQ11-1        .....ETAQV NMI..TTD.G ......T.YH FDPHV...AR VEVGGTVTFH
+W0K436-1        .....ETAQV NMI..TTD.G ......T.YH FDPHV...AR VEVGGTVTFH
+M0DW05-1        .....DTAEV AMV..TED.G ......G.YH FEPHV...VR VNVGGTVTWT
+E7QW72-1        ...EGGTTTV EMK..TDG.N ......G.SY FDPIG...LY LKPGDSVTFV
+D4GV20-1        .....TTYTI QMV..TED.G ......E.YY FDPVG...LH VDPGDTVEWV
+G2MM55-1        .....ATNTV LMV..TEG.S ......D.YY FDPIG...LY VESGETITFE
+M0M5X4-1        ...GGGTETV GMY..TDG.S ......T.YY FDPIG...LF VEPGTTVSFE
+M0G9L8-1        ...QTAAAQQ TPV..VKM.E ......N.NY FDPIG...LY IDPGTTVRFE
+A0A063ZIL0-1    ...QSANAQE TPI..VEM.G ......N.NY FDPIG...LR VDPGTTVQFE
+Q5V701-1        ...QPVAAQE TPV..VKM.G ......N.NY FDPIG...LH VEPGTTVRFE
+W0K7H6-1        ...QPVSAQE TPV..VKM.G ......N.NY FEPIG...LH IEPGTTVRFE
+I3R225-1        ...SVRAATL DAD..QGA.G ......Q.FV FTPAV...VW VESGTTVSWS
+G0HTU9-1        ...DSVEISV GAQ..GNN.G ......A.FA FDPPA...VR VTPGTEVTWK
+R4VTW9-1        ...SEVSVTV GAD..GNG.G ......T.FA FDPPA...LR ISPGTTVTFE
+B0R525-1        ...SEVTVDV GVD..ANG.G ......A.YG FGPAA...VR VDPGTTVTFE
+B0R7A9-1        ...DEVTVEV GAD..ANG.G ......T.YG FGPAA...VR VDPGTTVTFK
+M0MVC2-1        ...KQTEVAV GAK..GNG.G ......N.FA FSPPA...IR VDPGTTITWK
+M0ML40-1        ...STVEITV GTK..GND.G ......N.FG FGPAA...VR VDAGATVVWK
+V4HAH4-1        ...SEVTVDV GAS..GNG.G ......S.YA FAPAV...VR VDPGTTVTWE
+C7NY85-1        ...DEVTISV GAD..ANG.G ......A.FG FDPAA...VE VSPGTTVVWE
+C7NY85-2        ...DEVTVSV GAD..ANG.G ......A.FG FDPAA...VE VSPGTTVVWE
+I3R6L9-1        ...KRVTVEV GTQ..AND.G ......A.FG FGPAA...IR VSKGTTVVWK
+I3R6L9-2        ...SSVTVTV GSQ..ANN.G ......A.FG FGPAA...VR VDPGTTVVWE
+M0JIJ9-1        ...STVTVTV GAQ..ANG.G ......A.FG FGPAA...VR VDPGTTVVWE
+V4YEZ2-1        ...GQDEVTV IVG..AGE.Q ......G.LA FSPTK...LW IDPGTTVTFE
+V4XS10-1        ...GEDAVTV AVG..AGE.G ......G.LA FDPTQ...LW VDPGTTITFE
+D4GUI7-1        ...SEVTIEV GAS..GNG.G ......N.LA FAPAG...IW IDPGTTVTWE
+U1Q544-1        ...SEVTVEV GAS..GNG.G ......N.VA FKPAG...IW IDPGTTVKWK
+U1NS14-1        ...SEVTVEV GAS..GNG.G ......N.LA FSPAG...IW IDPGTTVIWE
+Q9HRS0-1        ...DGGGEKV VKV..GPN.G ......S.NV FKPAE...MY VKPGTKVRFV
+W0K2L1-1        ...GAAQTKE VAV..GPN.G ......Q.NV FEPAE...VY VKPGDTVKWV
+R4W7Q1-1        ....AAQSQE IMA..GTG.D ......APLA FSPDS...VT VEPGTTVTWS
+R4W3M0-1        ...GAGQTQT ITA..GPG.G ......E.LV FDPAD...VE ILPGTQVVWE
+W0JXL0-1        ...GGGGGTE VIV..GPG.G ......S.NV FDPET...AY VKPGGTVTWV
+J3A511-1        ...SGGMSKT VIV..GPG.N ......E.LV FDPAE...VE VTPGSTITWV
+E7QVP9-1        ...GGGPTQT VQV..GPG.G ......D.LI FDPDS...MT ISPGTTLEFV
+E7QSC9-1        .......... MKV..GPG.G ......D.LV FDPDK...LT ITPGTTVKFV
+E7QSG3-1        ...GGGATKT VKV..GPG.G ......D.LV FDPDK...LT VTPGTTVKFV
+E4NRB0-1        ...GGGATKT VTV..GPD.G ......D.LV FSPGTNEALQ VTPGTTVKFV
+U1PZL4-1        ...ASTETER VTV..GPG.G ......S.LV FEPGTDSTMQ ITPGTTIEFV
+Q18JW9-1        ...ADGSSTT VTV..GPG.G ......S.LV FEPGTAESLQ ITPGTTVEFV
+U1PS04-1        ...EGGNSTT VTV..GPG.G ......S.FV FEPGTNEALE ITPGTTVEFV
+G2MJ69-1        ...GGMSTQE VTV..GPG.G ......S.LV FEPAE...LT ITPGTTVRWV
+G2MI99-1        ...GSGPTKE VSV..GPG.G ......S.LV FDPET...LE VTPGTTVTWV
+J3JGW8-1        ...GGGGTQT VAV..GPG.N ......S.LV FEPAE...LA IAPGTTVEFV
+U1NPP6-1        ...SDGPTQT VSV..GPG.G ......A.LV FAPGTDEPMQ ITPGTTVTFV
+G0LGN8-1        ...AGGPTKT VTV..GPD.G ......S.LV YEPGTSDPLK IAPGTTVEFV
+R1GSG0-1        ....VSNAFA EEY..EVR.A ......VGVK FDPMF...VI LQPGDRVSWT
+F5SYC6-1        ....SSLVFA KDV..TVQ.A ......EGTK FDPLI...VN VDPGDTVYWT
+M7P299-1        ....AAVMAS ENH..TVT.A ......TLTT FEPTV...IN IAVGDSVTWT
+F5SX72-1        ...TMNVFAA E.H..TVT.T ......QGLK FSPLV...VK IAPGDSVSWT
+M7P407-1        ....LSIMAS ETH..VVH.A ......NMMD FDPVV...VK INPGDSVQWT
+F5SZ92-1        ....STSVMA ENH..TVT.A ......QVTS FKPMV...IQ IQPGDTVSFE
+F5SZ01-1        ....QASAEA KTH..IVT.A ......VGLK YEPLV...IQ IQPGDKVAWE
+M7P3Z4-1        ....ATTAQA QTH..VVT.A ......EALV FNPVV...VT IQPGDTVSWV
+A4EZW6-1        VWAEVHEVDQ VIDLAAMTPE ......EVYR FEPNY...LW IEPGDSINFL
+T0RML8-1        ...KEYQIQM LN...SDN.G ......QSMT FSPSY...LE LKVGDKVKFI
+U4EC91-1        ...QEHKIKM LDF..GKD.G .......GMV FEPGF...IA AEPGDKITFI
+G9E9M9-1        ...AEHEIQM LNY..ADA.G .......GMV FEPGY...LQ VAPGDTVTFV
+A0A067UBB7-1    ...AEHNILM LNY..GKD.G .......GMV FEPSY...VK AEPGDTITFV
+G9ZCF1-1        ...AEHEVKM LDI..GADKE .......TMV FEPAV...LK IAPGDTVTFL
+F5S8H2-1        ...ANYDIKM LNT..GKD.G .......SMV FEPAF...VK AKVGDTVTFK
+E8KKG4-1        ...ADHEVKM LDN..GKG.G .......GMV FEPGF...LK AEVGDTVTFV
+F9Q5R0-1        ...AQYEIQM LNS..GAD.G .......SMV FEPGY...LK VQPGDTVTFR
+F2BBF5-1        ...ANHEVKM LDT..GKD.G .......GMV FEPGY...VK AQPGDTVTFK
+G2DQ81-1        ...ANHEVKM LDN..GAD.G .......SMV FEPGF...LK VQPGDTVTFK
+E0XXI4-1        ...ANYQVIM NDI..DSA.G ......NRLA FEKEI...LS ISSGDSVTWL
+K2IZG9-1        .......MEM RNQ..SGS.E .......RFV YEPDF...IR VSPGDTVVFV
+E0XQZ5-1        ...ADLTIEM LNK..DAH.G ......NKMV YSEEI...AS IEVGDTVTWV
+S6HN18-1        ...AEHTVQM LNG..NAT.G .......AMV FEPAL...LN VEVGDTVTFI
+W9UYY5-1        ...TLHEVKM LNM..NAT.G .......PMP FEPDF...LA INPGDSIRFI
+A0A037XTB4-1    ...ADHQVEM TNK..AAD.G ......TVMA FEPRV...LH VQPGDTVTFI
+A3X3Q8-1        ......SVLM LNAACGDS.N ......NPNV FEPAI...SH VEIGDSITFI
+B6AY87-1        ...EEHRILM LNAAADDA.Q ......HTNV FAPDI...LH IALGDTVTFI
+B4W968-1        ...RVHRVQM LNR..GPG.G .......AMV FDPAF...LR AEIGDLVRFV
+A0A060QGF8-1    ...ATVDVRM LSH..APD.G .......GRG FDPAI...VH IHAGDTVHFI
+A0A060QA84-1    ...ATVDVQM LSH..GSH.. .......GFS FEPAV...VY IHSGDSVHFI
+R0EIT0-1        ...TELQVKM RNQ..GAE.G .......PMV FEPST...AK LKVGDTIRFT
+A3X329-1        ...ETYEVQM LNR..NAN.G .......SMV YDPPY...LN IQAGDRVKFV
+R0FAW9-1        ...ETHEVQM FNR..NEQ.G .......AMI YQPEY...LQ IAPGDSVRFI
+S6HRG8-1        ...QTHEVKM LTR..SAT.A .......GMV YEPDY...LQ IAPGDTVKFI
+G9ZWD1-1        ...ELYEVRM LNR..NES.G .......GMV YEPDF...LR LRLGDWVRFL
+N6YXP3-1        ...EVHEVRM LNR..GAA.G .......AMI YEPDF...LR VAPGDTVKFI
+A0A031JCW8-1    ...KTIVIHM KNK..GAE.G .......SMV FEPAF...VK AAPGDVIRFV
+J2KWT9-1        ...KDITVHM KNK..GAD.G .......AMV FEPSF...VK AAPGDVIHFK
+N1MW42-1        ...KDIVIHM KNQ..GAD.G .......AMV FEPSF...VK AAPGDTIRFK
+T0HQU4-1        ...KDIVVQM KNQ..GAE.G .......SMV FEPSF...IK AAPGDTIRFV
+W1RQ61-1        ...KDIVVHM KNQ..GAE.G .......AMV FEPSF...VK AAPGDTIRFL
+G9SHP9-1        ...QTHEVLM KNR..GTG.G .......PMV YEPDY...LE IQPGDTVKFI
+J1JX34-1        ...ETFEVKM LNR..GEK.G .......SMV FEPDY...LE IKPGDKIHFI
+A0A067U4S3-1    ...ETFEVKM LNR..GEK.G .......PMV FEPDF...LE IAPGDRVRFV
+A0A024IU24-1    ...ETFEVKM LNR..GEK.G .......PMV FEPDF...LE IAPGDRVRFV
+F7UFZ8-1        ...ETFEVKM LNR..GEK.G .......PMV FEPDF...LE IAPGDRVRFV
+A0A014MJJ8-1    ...ETWEVRM LNR..GPH.G .......PMA YEPEF...VR AAPGDTIRFV
+P04171-1        ...DEVAVKM LNS..GPG.G .......MMV FDPAL...VR LKPGDSIKFL
+A0A061MX34-1    ...ETHEVRM LNR..GET.G .......AMV FEPAF...LQ IAPGDSVRFV
+B6AZ56-1        .........M LNR..TDD.A ......R.MA FEPAF...LE IAAGDTVRFL
+K2IV58-1        ...EVFEVHM LNK..SDN.G ......T.MV FEPDL...VQ IAPGDTVKFI
+A3W7P7-1        ...ETFEVRM LNK..GSN.G ......ERMV FEPAF...VH AAPGDTIRFL
+K2I739-1        ...ETVEVKM LNK..GEK.G ......A.MV FEPDF...VR VQPGDTVKFV
+V4RLR3-1        ...AEHEVRM LNK..AER.G .......VMV FEPPF...LR VAPGDTVKFI
+G1Y2H8-1        ...AEHVVKM LNK..GAD.G .......MFV FEPAL...VK VAPGDKVTFQ
+B8R959-1        ...ADVQVKM LNK..GAE.G .......AMV FEPAL...IQ VEPGDTVTFL
+I4Z386-1        ...AEVEVKM LNK..GTE.G .......VMV FEPAL...VK INPGDTVKFV
+D6V3D9-1        ...AEFEVKM LNK..GSD.G ......QVMM FEPAF...LR VQPGDTVRFI
+A0A017HSV2-1    ...ATIEVQM LNK..GEQ.G .......VMV FEPAF...VQ AQPGDTIHFV
+K2NMW2-1        ...AEFEVKM LNK..GEK.G .......AMV FEPEI...VR AAPGDTVKFV
+K2NXR1-1        ...TNHEVQM LNK..GTK.G .......VMV YEPDF...VT AAIGDTVTFI
+S9QEB7-1        ...AVHEVKM LNK..GEA.G .......VMV FEPAY...VK AEPGDVIQFV
+R0F967-1        ...ETFEVKM LNK..GEA.G .......AMV FEPAY...IK AMPGDVIHFI
+I5C6D7-1        ...AEFEIRM LNK..GEK.G .......VMV FEPDF...VR AQPGDTIKFV
+X6D6Q7-1        ...EEHVVQM LNK..GEK.G .......SMV FQPAF...IR AVPGDTIKFV
+I5BSZ5-1        ...AEFEVMM LNK..GEK.G .......TMV FQPDH...IK AAPGDTIRFL
+X6GIN4-1        ...AEIEVTM LNK..GEK.G .......AMV FQPDF...VS AAPGDTIRFV
+D1F4L1-1        ...ENIEVHM LNK..GAE.G .......AMV FEPSY...IK ANAGDTITFI
+P04377-1        ...ENIEVHM LNK..GAE.G .......AMV FEPAY...IK ANPGDTVTFI
+A0A024IT99-1    ...ADIEVKM LNK..GSD.G ......QAMV FEPAS...IK AAVGDTITFV
+F7U7D1-1        ...AEIEVKM LNK..GSD.G ......QAMV FEPAT...VK AAIGDVITFV
+B8R8W9-1        ...ANFEVHM LNK..GVD.G .......AMV FEPAL...TQ VAVGDTVTFI
+W6RI48-1        ...ADHLVQM LNK..GAT.G .......AMV FEPSF...TK IVPGDTITFV
+Q52825-1        ...ADHQVQM LNK..GTD.G .......AMV FEPGF...LK IAPGDTVTFI
+J0VQU5-1        ...ADHQVQM LNK..GTN.G .......AMV FEPSF...LK IAPGDTVTFI
+J1SM64-1        ...ADHQIQM LNK..GAD.G .......AMV FEPGF...VK IAPGDTVTFV
+K0Q3L9-1        ...ADHQVQM LNK..GAD.G .......AMV FEPGF...IK VAPGDTVTFV
+P80649-1        ...ATHEVHM LNK..GES.G .......AMV FEPAF...IR AEPGDVINFI
+Q5SF01-1        ...ADFEVRM LNK..GSE.G .......VMV FEPAF...VK VNPGDSVTFV
+query_1bqkA     ...ADFEVHM LNK..GKD.G .......AMV FEPAS...LK VAPGDTVTFI
+K2Q5K3-1        ...ADFEVKM LNK..GAE.G .......AMV FEPAG...LK IAPGDTVTFI
+
+S4NG31-1        NQDT..APH. .DV....... .......... KTTSGPVPI. ..........
+D9V0V0-1        NHDT..APH. .NV....... .......... VVTDGPEKF. ..........
+K0SZ08-1        NNKA..GPH. .NVV...... .FDED..... NIPDGVDQE. ..........
+L9WHW1-1        FNSP...DH. .AVTTFHEAF GR.SH..... RAPEGAEAL. ..........
+R4VZY1-1        LASP...HH. .TISSYHPEL GY.TQ..... RVPDGVGPI. ..........
+I7CMU9-1        AMAP...DH. .TITAYHPAQ GF.QR..... RVPDGVPPF. ..........
+L9YTZ1-1        ATAP...DH. .TITAYHPAQ GF.QR..... RVPDGVPPF. ..........
+M0A068-1        ATAP...DH. .TITAYHPAQ GF.QR..... RVPDGVPPF. ..........
+D2RTN5-1        LETP...DH. .TVTAYHPQL GR.QR..... RVPEGVPAF. ..........
+F8D913-1        LVAP...DH. .TVTAYHPSL GR.QR..... RVPEGVPAF. ..........
+M0D6M2-1        YTTP...HH. .TITAYHPAR GE.MR..... RVPEGVPPF. ..........
+L9VGT2-1        LVTP...HH. .SVTAYHPAQ GQ.LP..... RVPDDVPPF. ..........
+L9X2U1-1        LVTP...HH. .SVTAYHPAQ GQ.LP..... RVPDDVPPF. ..........
+R4W3Q4-1        NVGQIPHSV. .TAY...... ...ED..... EIPEEAEYF. ..........
+M0LS65-1        FEDD.GHNV. .STY....DV ASDAV..... SIPDGAEPFA SYNEYDVDPE
+A0A017HIQ4-1    NRDP.GNSH. .TTTAYHPDL YGRPL..... RIPEGATPW. ..........
+I4Z0S5-1        NLDP.GNSH. .TATAYHPKN FERPL..... RIPEGAEPW. ..........
+B9LQ11-1        NESG.SHSA. .TAYHPD.ND Q..PQ..... LVPDGAASW. ..........
+W0K436-1        NESG.SHSA. .TAYHPD.ND Q..PQ..... LVPDGAASW. ..........
+M0DW05-1        NESG.SHSA. .TAYHPD.ND Q..PQ..... LVPDGAAAW. ..........
+E7QW72-1        VKSG.NHSA. .SAYHPD.NI YAETT..... RIPEDAPAW. ..........
+D4GV20-1        LESG.DHSA. .TAYAES.NQ A..EQ..... RIPADASGF. ..........
+G2MM55-1        NDSG.SHSA. .TAYKKG.TG GASVT..... RIPNGANAW. ..........
+M0M5X4-1        IESG.AHSA. .TSYTTD.NP SVSER..... RIPEGAESW. ..........
+M0G9L8-1        IAAG.AHST. .TTY...... ...DG..... RIPSGGSPF. ..........
+A0A063ZIL0-1    LAAG.AHSA. .TAY...... ...AD..... RIPEGASAF. ..........
+Q5V701-1        IAAG.AHSA. .TAY...... ...PD..... RVPADATAF. ..........
+W0K7H6-1        IAAG.THSA. .TAY...... ...EN..... RIPSDASAF. ..........
+I3R225-1        IEGM...AH. .SVTAYH.ED NDKPH..... RVPEGAAAF. ..........
+G0HTU9-1        WTGE.GGGH. .NVV...... ...SD..... GD....GPL. ..........
+R4VTW9-1        WVSD...TH. .NVI...... ...VE..... SQPEGAGWE. ..........
+B0R525-1        WVSN...TH. .NVA...... ...VE..... SQPDSADWG. ..........
+B0R7A9-1        WTSN...TH. .NVL...... ...VQ..... SQPDGADWG. ..........
+M0MVC2-1        WTGE.GGGH. .NVV...... ...AE..... S.....GAF. ..........
+M0ML40-1        WNGK.GGSH. .NVV...... ...AQ..... E.....GGF. ..........
+V4HAH4-1        WTGD.GGSH. .NVV...... ...AE..... N.....GAF. ..........
+C7NY85-1        WTGS.GGSH. .NVV...... ...AE..... D.....GTF. ..........
+C7NY85-2        WTGS.GGSH. .NVV...... ...AE..... D.....GTF. ..........
+I3R6L9-1        WTGN.GGSH. .NVA...... ...AT..... D.....GSF. ..........
+I3R6L9-2        WTGK.GGVH. .DVT...... ...AD..... D.....GSF. ..........
+M0JIJ9-1        WSGK.GGSH. .NVA...... ...AE..... D.....GSF. ..........
+V4YEZ2-1        WAGQ.GGSH. .NVE...... ...TI..... EG...PSQM. ..........
+V4XS10-1        WTGN.GGAH. .NVQ...... ...TV..... DGGGPASLD. ..........
+D4GUI7-1        WTGE.GGGH. .NVV...... ...AS..... EG...ASLD. ..........
+U1Q544-1        WTGK.GGQH. .NVK...... ...SA..... DG...PASL. ..........
+U1NS14-1        WTGE.GGGH. .NVQ...... ...NV..... DG...PAGL. ..........
+Q9HRS0-1        WESG...GH. .NVH...... ...AT..... EVPGDADWG. ..........
+W0K2L1-1        WEGP...GH. .NVH...... ...AT..... EVPEEGGWD. ..........
+R4W7Q1-1        WGTD...GH. .NIV...... ...VD..... SQPDGANWE. ..........
+R4W3M0-1        WDSD...TH. .NVV...... ...PD..... GQPEGANWE. ..........
+W0JXL0-1        WDSG...GH. .NVV...... ...PE..... SQPSGASWE. ..........
+J3A511-1        WESD...NH. .NVV...... ...PE..... SVPEGASWE. ..........
+E7QVP9-1        WDSD...NH. .NIF...... ...VE..... SQPDGGNWD. ..........
+E7QSC9-1        WESD...GH. .NVV...... ...PE..... SQPEGAGWE. ..........
+E7QSG3-1        WESD...GH. .NVV...... ...PE..... SQPEGAGWE. ..........
+E4NRB0-1        WESD...NH. .NIV...... ...VD..... SQPDGASWK. ..........
+U1PZL4-1        WDSD...NH. .NIV...... ...VD..... TQPDDASWD. ..........
+Q18JW9-1        WDSD...NH. .NIV...... ...VE..... SQPDSANWE. ..........
+U1PS04-1        WDSD...NH. .NIV...... ...VE..... SQPDGENWE. ..........
+G2MJ69-1        WDSN...NH. .NVA...... ...PE..... STPEGANWG. ..........
+G2MI99-1        WESD...NH. .NVA...... ...PE..... STPEGANWS. ..........
+J3JGW8-1        WESD...GH. .NVV...... ...PE..... SVPEGASWE. ..........
+U1NPP6-1        WESN...NH. .NIV...... ...VD..... TQPTDASWS. ..........
+G0LGN8-1        WDSD...NH. .NIA...... ...VE..... SQPDAADWQ. ..........
+R1GSG0-1        NMP....AH. .LIETI.... ...DA..... MVPEGTEKI. ..........
+F5SYC6-1        NMD....IH. .NVHFM.... .......... FQPDGAKDF. ..........
+M7P299-1        QMN....GH. .DTQSL.... ...EG..... YIPEGAKTW. ..........
+F5SX72-1        NMS....TH. .NVEMI.... ...EG..... LVPEGAELF. ..........
+M7P407-1        NMS....TH. .NVEMM.... ...EG..... LIPEGQEAF. ..........
+F5SZ92-1        NMN....GHI TNTKFV.... ...EADGEHE YIPEGATGW. ..........
+F5SZ01-1        NMP....TH. .DTQSL.... ...EG..... LIPEGAEAW. ..........
+M7P3Z4-1        NMP....TH. .DTQSL.... ...EG..... LIPEGAAHW. ..........
+A4EZW6-1        NSTG...NH. .TVTAI.... ...EG..... MWPEGADFV. ..........
+T0RML8-1        AKAK...GH. .ITHSV.... ...YS..... ..GDKVTKW. ..........
+U4EC91-1        PTTS...GH. .FVRS..... ....S..... LVPNGATEW. ..........
+G9E9M9-1        PTNT...GH. .HVRS..... ....H..... IVPESVEGW. ..........
+A0A067UBB7-1    PQNS...SH. .YVHS..... ....Y..... AVPEGVSPW. ..........
+G9ZCF1-1        PATR...GH. .NVES..... ....K..... LIPDGAEAF. ..........
+F5S8H2-1        ASTT...GH. .SVKS..... ....Q..... AVPKGAESF. ..........
+E8KKG4-1        PTNK...GH. .WVQS..... ....K..... TVPEGAEKF. ..........
+F9Q5R0-1        ATNK...SH. .FVHS..... ....K..... AIPEGAQKF. ..........
+F2BBF5-1        AVNS...GH. .WVQS..... ....K..... ALPDGAADF. ..........
+G2DQ81-1        PTNK...GH. .WVQS..... ....K..... ALPKGAKEF. ..........
+E0XXI4-1        PVDK...GH. .NIEMV.... ...AS..... ..PNNLK.F. ..........
+K2IZG9-1        PIDK...GH. .NAVSI.... ...GG..... FGAGGDQPI. ..........
+E0XQZ5-1        PTDK...GH. .NVEMI.... ...SS..... ..PNDLK.F. ..........
+S6HN18-1        PKDM...GH. .NAETV.... ...TG..... LAPEGAVDF. ..........
+W9UYY5-1        PEHR...GH. .NVGTI.... ...KN..... FIPEGAATF. ..........
+A0A037XTB4-1    LKDK...GH. .NSASI.... ...KN..... AIPDGAMPW. ..........
+A3X3Q8-1        PTDS...GH. .NAASK.... ...RG..... MIPAGAMPW. ..........
+B6AY87-1        PRDE...GH. .NTASK.... ...RG..... MIPEGAEPW. ..........
+B4W968-1        PTDP...GH. .NAEVI.... ...VG..... LAPTGTPPT. ..........
+A0A060QGF8-1    AADP...GH. .NVQSI.... ...PG..... MLPEGTAPF. ..........
+A0A060QA84-1    PTDK...GH. .NAQSI.... ...PG..... MTPDGAQPI. ..........
+R0EIT0-1        PADP...GH. .NVESI.... ...PG..... LAPAGVAPV. ..........
+A3X329-1        ATRP...GH. .NAVSI.... ...QG..... MIPDGAMAI. ..........
+R0FAW9-1        PTQP...SH. .NAATI.... ...DG..... MIPEGATPF. ..........
+S6HRG8-1        PTQS...GH. .NAATL.... ...PE..... LLPEGAQPF. ..........
+G9ZWD1-1        ATHV...TH. .NAASM.... ...PE..... MLPAGARSF. ..........
+N6YXP3-1        ATHR...TH. .NAASL.... ...PG..... LLPEGAKPF. ..........
+A0A031JCW8-1    PTDP...SH. .NAETI.... ...AG..... LWPARVKPA. ..........
+J2KWT9-1        PTDP...SH. .NAETI.... ...ST..... MLPAGATPM. ..........
+N1MW42-1        PSDP...SH. .NAETM.... ...AN..... MLPAGATPV. ..........
+T0HQU4-1        PTNP...SH. .NAETM.... ...AN..... MLPNGAKPM. ..........
+W1RQ61-1        PTNP...SH. .NAETM.... ...AN..... MLPAGATPM. ..........
+G9SHP9-1        RKHK...SH. .NAASI.... ...AE..... LSPAGYPGF. ..........
+J1JX34-1        ATQK...SH. .NAATI.... ...DH..... MIPQGASPF. ..........
+A0A067U4S3-1    PTHK...SH. .NAATI.... ...DG..... MIPEGAEGF. ..........
+A0A024IU24-1    PTHK...SH. .NAATI.... ...EG..... MVPEGVEGF. ..........
+F7UFZ8-1        PTHK...SH. .NAATI.... ...DG..... MLPEGVEGF. ..........
+A0A014MJJ8-1    AASS...GH. .DAVSI.... ...DG..... MAPAGATPF. ..........
+P04171-1        PTDK...GH. .NVETI.... ...KG..... MAPDGADYV. ..........
+A0A061MX34-1    AAEP...GH. .NAESI.... ...KD..... LIPEGAKPF. ..........
+B6AZ56-1        ASDR...GH. .NAETI.... ...DG..... MFPDAASAF. ..........
+K2IV58-1        PTDK...AH. .NAESV.... ...DG..... MIPAGAEAF. ..........
+A3W7P7-1        VADK...GH. .NAEIN.... ...AG..... MLPDGADPF. ..........
+K2I739-1        ATDK...GH. .NAESI.... ...LD..... MIPDGADTF. ..........
+V4RLR3-1        ASDK...GH. .NAESI.... ...PG..... MVPEGGQTW. ..........
+G1Y2H8-1        SVDA...GH. .NVESI.... ...PG..... MLPDGAQAF. ..........
+B8R959-1        ATDK...GH. .NAETI.... ...EG..... MLPDGAKAF. ..........
+I4Z386-1        AADK...GH. .NVETI.... ...DT..... MVPEGGRTF. ..........
+D6V3D9-1        PTDK...GH. .DAETI.... ...PG..... MLPDGAQPF. ..........
+A0A017HSV2-1    PTNP...GH. .NAESI.... ...EG..... MLPEGAEPF. ..........
+K2NMW2-1        PTDK...GH. .NAESV.... ...EG..... MYPDGATPF. ..........
+K2NXR1-1        PTDK...SH. .NAESI.... ...KG..... MLPEGAEPF. ..........
+S9QEB7-1        PTDK...GH. .NVESI.... ...DG..... MLPEGVEAF. ..........
+R0F967-1        ATDK...GH. .NVESI.... ...KG..... MLPEGVERF. ..........
+I5C6D7-1        SVDP...GH. .NAETI.... ...KG..... MLPEGAAAF. ..........
+X6D6Q7-1        PTDK...SH. .NAEII.... ...KG..... MIPDGAEPF. ..........
+I5BSZ5-1        PTDK...GH. .NVETI.... ...KG..... MLPEGAEAF. ..........
+X6GIN4-1        PTDK...GH. .NVETI.... ...KG..... MLPEGAEAF. ..........
+D1F4L1-1        PMDK...GH. .NVETV.... ...KD..... MIPDGAEKF. ..........
+P04377-1        PVDK...GH. .NVESI.... ...KD..... MIPEGAEKF. ..........
+A0A024IT99-1    PVDK...GH. .DAAAV.... ...KE..... MIPEGAADF. ..........
+F7U7D1-1        PVDK...GH. .DAAAV.... ...KE..... MIPEGVADF. ..........
+B8R8W9-1        PTDK...GH. .NAEAI.... ...KD..... LLPAGAELF. ..........
+W6RI48-1        PTDK...SH. .NVESV.... ...KG..... LIPESAAAF. ..........
+Q52825-1        PTDK...SH. .NVETF.... ...KG..... LIPDGVPDF. ..........
+J0VQU5-1        PTDK...SH. .NVETF.... ...NG..... LIPDGAPEF. ..........
+J1SM64-1        PTDK...SH. .NAETY.... ...KG..... LIPDGAAEF. ..........
+K0Q3L9-1        PTDK...TH. .NVETF.... ...KG..... LIPDGAAEF. ..........
+P80649-1        PTDK...SH. .NVEAI.... ...KE..... ILPEGVETF. ..........
+Q5SF01-1        PTDK...GH. .NVETI.... ...KD..... MIPDGASAF. ..........
+query_1bqkA     PTDK...GH. .NVETI.... ...KG..... MIPDGAEAF. ..........
+K2Q5K3-1        PTDK...GH. .NAEAI.... ...KG..... MIPEGAAEF. ..........
+
+S4NG31-1        .......HS. PMLDK..... .........G QSWS.LTF.. T.TAGSYGYV
+D9V0V0-1        .......TS. PTLQT..... .........G GTFS.HTF.. T.KAGTYSYY
+K0SZ08-1        ...KISMDD. QLGEP..... .........G DTFE.MKF.. D.TAGTYGYY
+L9WHW1-1        .......SS. PMMAV..... .........G TNWL.AEF.. E.AEGIWDLY
+R4VZY1-1        .......SS. PVLWT..... .........D SYFL.YTF.. E.EPGVYDLF
+I7CMU9-1        .......SS. PVLNV..... .........G GAWL.YAF.. P.KPGIYDVY
+L9YTZ1-1        .......SS. PVLNV..... .........G GAWL.YEF.. S.NRGVYDVY
+M0A068-1        .......SS. PVLNV..... .........G GAWL.YEF.. A.NPGVYDVY
+D2RTN5-1        .......SS. PVLGT..... .........G TFWL.YRF.. D.QPGVYDVL
+F8D913-1        .......SS. PVLGQ..... .........G TFWL.YRF.. D.QPGVYDVL
+M0D6M2-1        .......SS. PVLNA..... .........E AYWL.YTF.. E.IPGVYDLY
+L9VGT2-1        .......SS. PVLPV..... .........N AYWL.YTF.. E.QPGVYDMH
+L9X2U1-1        .......SS. PVLPV..... .........N AYWL.YTF.. E.QPGVYDMH
+R4W3Q4-1        ..A....SG. GFENEQDARS SYPDGEIVGG DSYE.RTF.. D.VEGEYGYF
+M0LS65-1        DLD....HD. AVLEE..... .........G ETFA.QTF.. T.VAGEYEYV
+A0A017HIQ4-1    ..D....SGL LLPDE..... .......... .SFE.VTL.. E.RPGVYDYY
+I4Z0S5-1        ..N....SDY LLPNE..... .......... .SFS.VTL.. K.DEGVYDFF
+B9LQ11-1        ..D....SS. LLSEA..... .........G ATFE.HTF.. E.TEGVYHYY
+W0K436-1        ..D....SS. LLSEA..... .........G ATFE.HTF.. E.TEGVYHYY
+M0DW05-1        ..D....SG. LRSEE..... .........G ATFE.HTF.. E.TEGVYHYY
+E7QW72-1        ..G....SK. VLQ.K..... .........G ESYE.HTF.. N.AVGTHDYY
+D4GV20-1        ..D....SG. LLEET..... .........G ASFS.YTF.. E.AEGTYDYF
+G2MM55-1        ..D....SG. ILSEQ..... .........G ATFE.HTF.. E.TTGTFDYF
+M0M5X4-1        ..D....SG. TISGS..... .........D .SYE.YTF.. E.TEGTYDYY
+M0G9L8-1        ..D....SG. VIS.E..... .........G .SYE.YTF.. E.TTGTYDYY
+A0A063ZIL0-1    ..D....SG. TIS.D..... .........G .SFE.YTF.. E.TPGTYDYY
+Q5V701-1        ..D....SG. TIS.Q..... .........G .SFE.HTF.. E.VPGTYDYY
+W0K7H6-1        ..D....SE. VIS.S..... .........G .GFE.YTF.. E.KPGTYDYY
+I3R225-1        ..D....SG. .TLEA..... .........G KTFE.HTF.. E.TPGVHNYY
+G0HTU9-1        ..D....SGG AVSEA..... .........G TTYS.HTF.. E.EMGVYKYV
+R4VTW9-1        ..G....HE. PIEDT..... .........G FSFT.HTF.. E.TEGTYTYF
+B0R525-1        ..G....VE. EINNE..... .........G YTDS.HTF.. E.TAGVYTYF
+B0R7A9-1        ..G....HE. PIENE..... .........G FTHT.HTF.. E.TAGVYTYY
+M0MVC2-1        ..E....SE. IASEA..... .........G HTFE.HTF.. E.EKGAVNYA
+M0ML40-1        ..E....SE. MHSEQ..... .........G TTFE.HSF.. D.SSGMYRYY
+V4HAH4-1        ..E....SD. LHDGA..... .........G ATYS.YTP.. D.EPGVVRYA
+C7NY85-1        ..E....SE. LTKES..... .........G HTFE.YTF.. E.ETGTYEYA
+C7NY85-2        ..E....SE. LTKES..... .........G FTFE.YTF.. E.EAGTYEYA
+I3R6L9-1        ..K....SE. LVSDS..... .........G HTFE.HTF.. D.ETGTYRYA
+I3R6L9-2        ..G....SE. LVGDA..... .........G HTFE.HTF.. D.SEGVYKYV
+M0JIJ9-1        ..E....SE. LVGDA..... .........G HTFE.QTF.. D.STGVYTYV
+V4YEZ2-1        ..E....AD. LASEE..... .........G HTYE.YEFTE A.EAGITAYQ
+V4XS10-1        ..S....GN. PVGEE..... .........G ATYE.YEVAE E.DAGITHYH
+D4GUI7-1        ..S....GA. AVSEA..... .........G STYE.YTF.. E.SGGITKYH
+U1Q544-1        ..G....SE. KYKAS..... .........G VHYE.HTFTE D.ETGVTNYF
+U1NS14-1        ..G....SE. TMSEA..... .........G FTYE.FTFTE D.HTGITNYE
+Q9HRS0-1        ..V....ST. DIAGP..... .........P KEYT.HTF.. DGPTGEYNYV
+W0K2L1-1        ..V....QT. EVTGP..... .........P FDYS.HTF.. EGPTGEYNYV
+R4W7Q1-1        ..G....HT. TVENT..... .........G FEYQ.HTF.. E.VEGTYEYY
+R4W3M0-1        ..G....HT. PVENT..... .........G FTYS.HTF.. T.VEGTYDYY
+W0JXL0-1        ..G....HE. PIEDA..... .........G FEYS.HTF.. E.TEGTYEYV
+J3A511-1        ..GT.GGDS. EVFNT..... .........G HEYS.HTF.. E.TEGTYEYY
+E7QVP9-1        ..GTPGGQS. KVYNT..... .........G YTYS.HTF.. N.TAGDYEYY
+E7QSC9-1        ..GS.GSAS. ELFDT..... .........G HTYS.HTF.. S.TPGEYAYV
+E7QSG3-1        ..GS.GSAS. ELFDT..... .........G HTYS.HTF.. S.TAGEYAYV
+E4NRB0-1        ..G....HE. SIENS..... .........G FTYK.HTF.. E.TLGEYEYF
+U1PZL4-1        ..G....HE. TIENE..... .........G FSYS.HTF.. E.TLGTYEYY
+Q18JW9-1        ..G....HE. PIENA..... .........G FSYT.HTF.. E.TLGAYEYF
+U1PS04-1        ..G....HD. TLENA..... .........G FSYT.HTF.. E.TLGTYEYF
+G2MJ69-1        ..GE.GSSG. TTFDS..... .........G HEYS.HTF.. D.TLGTYEYV
+G2MI99-1        ..GSDGAPN. TTYNT..... .........G HEYS.HTF.. E.TLGTYEYV
+J3JGW8-1        ..GT.GPES. ELFDT..... .........G HTYT.HTF.. S.TLGDYEYV
+U1NPP6-1        ..G....HN. TLENE..... .........G FTYS.YTF.. E.TLGTYDYY
+G0LGN8-1        ..G....HE. TLENA..... .........G FTYS.HTF.. E.TLGTYEYF
+R1GSG0-1        .......QT. ELGVD..... .......... ..VS.FVF.. D.NEGVYVYK
+F5SYC6-1        .......KS. EIGQN..... .......... ..TS.REF.. T.KEGIYVYQ
+M7P299-1        .......HS. QMGAN..... .......... ..HT.QTF.. D.QEGIYFYI
+F5SX72-1        .......KS. EMSQD..... .......... ..VT.HTF.. D.KEGVYIYK
+M7P407-1        .......TS. PMSQN..... .......... ..FS.HTF.. E.QEGIYIYQ
+F5SZ92-1        .......TS. QMGEN..... .......... ..FTTQPL.. T.VEGVYLYK
+F5SZ01-1        .......HS. QMGEN..... .......... ..YQ.RTF.. T.VEGIYVYK
+M7P3Z4-1        .......HS. EMSQN..... .......... ..YS.RTF.. T.QEGIYVYK
+A4EZW6-1        .......NI. EHQPL..... .......... ..AE.VTF.. D.VPGVYGFR
+T0RML8-1        .......SG. KTNEE..... .......... ..IS.VQF.. D.NPGYYIYE
+U4EC91-1        .......LS. TMDEE..... .......... ..YS.ITV.. E.KEGVYVYY
+G9E9M9-1        .......ES. EMDER..... .......... ..FS.VTL.. E.EQGVYVYY
+A0A067UBB7-1    .......KS. KLDEA..... .......... ..FT.VTV.. E.KEGVYLYY
+G9ZCF1-1        .......KS. EPDEK..... .......... ..YS.VKL.. D.KEGVYIYV
+F5S8H2-1        .......VS. GEDEE..... .......... ..LV.VKL.. T.HEGVYVYN
+E8KKG4-1        .......LS. KEDEK..... .......... ..FS.LTL.. T.HEGVYVYV
+F9Q5R0-1        .......QS. EEDQD..... .......... ..LT.ITL.. D.KAGVYVYT
+F2BBF5-1        .......LS. EDGKD..... .......... ..FT.LKL.. D.KEGVYVYV
+G2DQ81-1        .......LS. AEDKE..... .......... ..FT.VKL.. D.KEGVYVYT
+E0XXI4-1        .......SS. SAGEE..... .......... ..AT.LKF.. E.DPGIYYYR
+K2IZG9-1        .......NV. GFNKE..... .......... ..VS.VTF.. D.KPGIYGVK
+E0XQZ5-1        .......KS. KNNKE..... .......... ..AK.ITF.. E.VPGLYLYW
+S6HN18-1        .......KG. DMSKP..... .......... ..VS.YTI.. D.KEGVYVVQ
+W9UYY5-1        .......MS. KIDED..... .......... ..FT.TQF.. T.LEGWYGLR
+A0A037XTB4-1    .......NG. KINDQ..... .......... ..IS.VKI.. D.VPGVYVYQ
+A3X3Q8-1        .......NG. AIDEE..... .......... ..IT.VEF.. R.VPGIYGYI
+B6AY87-1        .......NS. PMDEE..... .......... ..FS.VTL.. T.VPGIYGYL
+B4W968-1        .......RG. AMGAV..... .......... ..FD.LRL.. E.RPGLYGVK
+A0A060QGF8-1    .......TG. PMGHD..... .......... ..LN.VTF.. S.KPGLYGYK
+A0A060QA84-1    .......NV. PFSQE..... .......... ..KT.VQF.. T.KPGLYGYK
+R0EIT0-1        .......KG. VIGKE..... .......... ..VV.VKV.. A.KPGVYGFK
+A3X329-1        .......KG. RLNEE..... .......... ..LT.VTL.. D.VEGLYGIK
+R0FAW9-1        .......KS. KINED..... .......... ..FT.VIL.. T.ESGRYGIK
+S6HRG8-1        .......KG. KINQE..... .......... ..IE.QTF.. T.IPGLYGIQ
+G9ZWD1-1        .......KG. GINEE..... .......... ..IE.VTF.. T.EPGLYGIK
+N6YXP3-1        .......KG. KIDEE..... .......... ..IE.VGF.. D.VPGYYGVQ
+A0A031JCW8-1    .......KG. MINKE..... .......... ..LA.VPV.. S.TPGLYGFK
+J2KWT9-1        .......KG. AMNKE..... .......... ..AV.LTV.. S.KPGLYGIK
+N1MW42-1        .......KG. AMNKE..... .......... ..MV.LTV.. A.KPGLYGIK
+T0HQU4-1        .......KG. AMNKE..... .......... ..VT.MTV.. T.KPGLYGIK
+W1RQ61-1        .......KG. AMNKE..... .......... ..VA.MTV.. T.KPGLYGIK
+G9SHP9-1        .......MG. KIDEE..... .......... ..IE.VTY.. D.NAGFYGIK
+J1JX34-1        .......KS. KIDEE..... .......... ..LV.VTF.. D.KSGFYGIK
+A0A067U4S3-1    .......KG. RINDE..... .......... ..FE.TGF.. E.KPGFYGIK
+A0A024IU24-1    .......KS. RINEE..... .......... ..FE.TGF.. E.QPGFYGIK
+F7UFZ8-1        .......KS. RINEE..... .......... ..FE.TGF.. E.QPGFYGIK
+A0A014MJJ8-1    .......RG. KVNQE..... .......... ..IA.VTL.. T.EPGLYGVK
+P04171-1        .......KT. TVGQE..... .......... ..AV.VKF.. D.KEGVYGFK
+A0A061MX34-1    .......KG. RVNEE..... .......... ..IE.VTF.. E.IEGAYAYK
+B6AZ56-1        .......KG. DINEE..... .......... ..IE.VTF.. D.VSGIYGIK
+K2IV58-1        .......KG. KINQE..... .......... ..LD.VTF.. D.AEGVYAVK
+A3W7P7-1        .......AG. KINEE..... .......... ..IE.VVL.. D.VEGVYGVI
+K2I739-1        .......KG. KINEE..... .......... ..IE.VTL.. D.QPGLYGVK
+V4RLR3-1        .......KG. KINEE..... .......... ..VD.VTF.. E.TPGIYGYK
+G1Y2H8-1        .......TG. KPNET..... .......... ..LT.VTF.. D.KPGVYGYR
+B8R959-1        .......TG. KINEE..... .......... ..FQ.IAF.. D.KPGVYGIK
+I4Z386-1        .......VG. KTNEE..... .......... ..LA.ITF.. D.KAGVYGYK
+D6V3D9-1        .......KG. KLSEE..... .......... ..LK.VTF.. Q.TPGLYGYR
+A0A017HSV2-1    .......VG. EAGQE..... .......... ..IS.VTL.. T.EEGLYGVE
+K2NMW2-1        .......KG. VLNKE..... .......... ..IT.VTF.. D.KEGVYGIR
+K2NXR1-1        .......KG. KLNEE..... .......... ..IT.ITI.. E.KEGVYGVK
+S9QEB7-1        .......KT. AFNEP..... .......... ..FE.LTV.. D.EEGVYGVK
+R0F967-1        .......KS. KFNVD..... .......... ..YE.LTV.. N.AEGLYGLK
+I5C6D7-1        .......RS. KVSKD..... .......... ..FS.VTL.. T.EEGVYGVK
+X6D6Q7-1        .......KG. KASEE..... .......... ..IT.VTL.. T.KEGVYGVK
+I5BSZ5-1        .......KS. KFNET..... .......... ..FE.VTL.. T.AEGVYGVK
+X6GIN4-1        .......KS. KFNEV..... .......... ..FT.VTL.. D.KEGVYGVK
+D1F4L1-1        .......KS. TINEH..... .......... ..YT.VTV.. N.QPGAYLIK
+P04377-1        .......KS. KINEN..... .......... ..YV.LTV.. T.QPGAYLVK
+A0A024IT99-1    .......KG. KMNEA..... .......... ..VK.VTV.. E.KEGAYVIK
+F7U7D1-1        .......KG. KMNET..... .......... ..VK.VSV.. D.KEGAYVIK
+B8R8W9-1        .......KG. GMGKE..... .......... ..IV.VTF.. T.APGAYGVK
+W6RI48-1        .......KS. KPSEQ..... .......... ..VQ.IKF.. D.APGAYVIK
+Q52825-1        .......KS. KPNEQ..... .......... ..YQ.VKF.. D.IPGAYVLK
+J0VQU5-1        .......KS. KPSEQ..... .......... ..YQ.AKF.. D.VPGAYVLK
+J1SM64-1        .......KS. KPSEQ..... .......... ..YQ.AKF.. D.VPGAYVIK
+K0Q3L9-1        .......KS. KASEQ..... .......... ..YQ.AKF.. D.VPGAYVVK
+P80649-1        .......KS. KINEA..... .......... ..YA.LTV.. T.EPGLYGVK
+Q5SF01-1        .......KS. KMNET..... .......... ..YK.VTF.. D.VPGVYGVK
+query_1bqkA     .......KS. KINEN..... .......... ..YK.VTF.. T.APGVYGVK
+K2Q5K3-1        .......KG. KMNEE..... .......... ..IK.VTF.. D.VPGLYGIK
+
+S4NG31-1        CTVHPNM... ......TPGS RSARRPRRRR GTDGA..... RAPHRLLLGT
+D9V0V0-1        CSIHPDMKAT VTVQGAAPPS SPTAPPSSSS TPTAP..... SSPTHTM...
+K0SZ08-1        CEPHRGAGMQ ATLLFSKLDS VVSFSIRYQG ALSDP....L HDSN......
+L9WHW1-1        CPPHESMGMG MRIVVDETTG PATEPAGEME YV........ .PGESLPPEE
+R4VZY1-1        CFPHEFAGMV IRIVVGEASG PATEAPPEAE WGEAI....P SPESPIPPQG
+I7CMU9-1        CASHHVFGMS MRLIVG...D LPAESVPDYE ETFEG....S DDPPLLPPFS
+L9YTZ1-1        CGSHHVFGMS MRLVVD...D LAAEHVPDYE ATFEG....S DDPPLLPPFS
+M0A068-1        CGSHHVFGMS MRLVVG...D LAAESVPDYE ETFEG....S DDPPLLPPFS
+D2RTN5-1        CAPHEIFGMV ARIVVG...D PPAEPAFGPS GPVEM....G GEEIELRPPA
+F8D913-1        CAPHEIFGMV GRIVVG...D PPAEPNFGPA GAIEV....D GEEVELRPPE
+M0D6M2-1        CGPHEAFGHV MRVVVG..TT EGYEPLPDP. CSAPP....E ETSTETATPA
+L9VGT2-1        CGPHEIFGHV MRIVAGEATG PGAEPVPEPE AMAEP....D GDDAEMPNDG
+L9X2U1-1        CGPHEIFGHV MRIVAGEATG PGAEPVPEPE TMAEP....N GDGGEMADEN
+R4W3Q4-1        CIPHEANGMV ATLTVA.... .AGGGGGDGG GAAGP....P EVTDDALSLA
+M0LS65-1        CTRHEP.EMA GTVEVSDEPD AEVIAGPDGA WRFEP....E TVRVTAGDVV
+A0A017HIQ4-1    CQPHEMAGMV GRIVVGQP.. .GDPGWEEAS ADPGD..... ..LPDMALMA
+I4Z0S5-1        CVPHEHAGMV GRIIVGEP.. .DRSSIDSGP AQAAG....G EPIPEIALRA
+B9LQ11-1        CTPHETVGMI GSIIVGEP.. .DAHGQPALE EPPQD....K PESVTKKISE
+W0K436-1        CTPHETVGMI GSIIVGEP.. .DAHGQPALE EPPQD....K PESVTKKISE
+M0DW05-1        CTPHETVGML GSVIVGDP.. .DPHEQIALE EPPEE....K PDTVREKLTE
+E7QW72-1        CIPHKPLGMV GRIIVGKP.. ....GGPADG SMPPD....G EVPKTKPILE
+D4GV20-1        CSPHKQLGMV GRVVCGDP.. ....GGPAEE GAIPNEPGSG LMPGSGDIVE
+G2MM55-1        CTPHKSLGMV ARIVVGEP.. ....GGPAEG SMPPD....G EVPESQTIVD
+M0M5X4-1        CIPHKTLGMV GRVVCGSP.. ....GGPAEG SMPPD....G DVPESSAIVE
+M0G9L8-1        CIPHKSLGMV GRIVVGQP.. ....AGPAEE TPIPD....G TVPDSEVIVQ
+A0A063ZIL0-1    CIPHKSIGMV GRIVVGSP.. ....GGPAEE DSIPD....G EVPSSEAIVD
+Q5V701-1        CIPHKTVGMV GRIVVGSP.. ....GGPAED SPIPD....G EVPDSETIVQ
+W0K7H6-1        CIPHKSVGMV GRIVVGSP.. ....GGPAED SPIPD....G DVPESEAIIE
+I3R225-1        CTPHVGLGMV GLVVVDAP.. .QGGPGTTDP ASDLS....G AAAEHLSMQL
+G0HTU9-1        CVPHESLGMK GAVVVGGPL. .DGSGGGSDG GSGQE....G SGIELSGPQW
+R4VTW9-1        CEPHLSLGMK GAIVVG.A.. .APAGNGGQP GATAG....G GGPPFWVTGL
+B0R525-1        CSPHRAMGMK GAVVVG.D.. .ADVGGAASG GIDWG....N LGVLGAGFAL
+B0R7A9-1        CNPHLTMGMK GAIVVG.A.. .PPSGTTSGG GGGAA....G SSVSPASTLW
+M0MVC2-1        CVPHRSMGMR GAVLVGAD.. .AAVGSGAEN GSEES....S SPYGGWLDDV
+M0ML40-1        CAPHKAMGMK GAVVVG.D.. .ATASLSGGA GADSD....G GGANASATGA
+V4HAH4-1        CVPHKPMGMK GALVVG.D.. .ASVSLGTEA ETETA....G RSFDGWLART
+C7NY85-1        CTPHRSMGMK GAVVVS.E.. .GGGSGTETA QSEES....G GSDPDFGSWF
+C7NY85-2        CTPHRSMGMK GAVVVS.E.. .AGSGASGDG GGGES....G GNSG..GDPF
+I3R6L9-1        CTPHETLGMK GAVVVS.D.. .DEGGSNAQV AEPFD....D PETERLGGLA
+I3R6L9-2        CSPHAALGMK GAIVVG.N.. .AAAGSAATT QSSEE....T EQEETEETAE
+M0JIJ9-1        CTPHKTLGMK GAIVVG.D.. .AGGATATEA ADSTD....S TGEGESEAST
+V4YEZ2-1        CNPHKSIGMF GGIAVGDDV. .PTAEEAVSS SAVFV....P D.....DAMA
+V4XS10-1        CVPHTAVGMH AGLAVGEGV. .ATVEAGGGG ATGWP....E DI....ADVG
+D4GUI7-1        CVPHEALGML GAVAVGDDV. .ATISTGGGG EKEL...... ......HELG
+U1Q544-1        CAPHKALGMK GAVAVGEDV. .ETITV..GG STAWP....T TIEGFAHNVG
+U1NS14-1        CVPHSSLGML GAVAVGEDV. .PTAEVGGGG GGGWP....T ELDAFAHDVG
+Q9HRS0-1        CTPHASLGMK GTIIVTDS.. ...PPENKGY QTIVP....D SA.KTMAVGA
+W0K2L1-1        CDPHASLGME GVVIVNESG. ..SAPAQEGE AELHP....E E....MGVPF
+R4W7Q1-1        CEPHLSAGME GTIEVAAGG. .GGGGGGSSG PPKVS....S SA.LNLSLGA
+R4W3M0-1        CEPHRSAGME GSITVTADA. ...GGGAGGG GYEPP....D PEHMGIPIQK
+W0JXL0-1        CVPHASLGME GVVEVTPNP. ....PENEGY QSILP....D SA.KTIGVAA
+J3A511-1        CAPHQSAGMT GSVSVSQDAG SSGGGGGGGG PPTVP....D SA.KSLGVAT
+E7QVP9-1        CVPHKSAGMT GSITV..... ...GAASGPS EPAIS....N DA.KTLGLAT
+E7QSC9-1        CAPHKSAGMT GSITV..... ...GSSGGGG AVA.E....A DP.EEMGVPF
+E7QSG3-1        CAPHKSAGMT GSITV..... ...GSSSGSS EPAIP....G NA.KTLGIAT
+E4NRB0-1        CQPHKSAGMV GTIEVVESI. ...STPEPAN VPSVP....D SA.KTLGIAT
+U1PZL4-1        CAPHQTAGMG ATIEIVESI. ...STPIPSN VPAVP....D SA.KTLGVAT
+Q18JW9-1        CQPHKTAGMG ASIEVVESI. ...STPAPSN VPTVP....S SA.KTLGVAT
+U1PS04-1        CQPHKTAGMG ASIDVVESI. ...STPVSSN VPTVP....D SA.KTLGVAT
+G2MJ69-1        CTPHASAGMA GSIEVVESI. ...ETPAPTG PAVPD..... GA.KSLIVAT
+G2MI99-1        CTPHASAGMV GSIEVVETL. ......SSGG GGEKE....L HD.LGVPIQA
+J3JGW8-1        CSPHATAGMV GTITVTENP. ......GSGG GGEKE....L HE.LGVPIQA
+U1NPP6-1        CEPHRTAGMG ATIEVVESI. ...ES.SGGA GGEKE....L HD.LGVPIQA
+G0LGN8-1        CQPHKTAGMV ASIEVVENP. ...NAGGGGG GGKKE....L HS.LGVPIQA
+R1GSG0-1        CTPHWGARMG GILLVGNP.. SDIEGTIEA. .YFAE....I E...KDKSLL
+F5SYC6-1        CDPHIGLGMG GAVVVGKP.. SNLD.TLKS. .TKLH....G G...LGMIAH
+M7P299-1        CTPHWGTAMG GVIIVGEP.. TNYE.AIAA. .NNPR....G A...TRRLMR
+F5SX72-1        CTPHIGAGMG GAVIVGNP.. VNLE.AIKA. .QDVS....G G...VGRIVK
+M7P407-1        CTPHIGAGMG GAVIVGEP.. TNLQ.VIKD. .AGVR....G G...LGRVVR
+F5SZ92-1        CDPHWGAGMG GVVIVGKP.. TNLE.AIEA. .TKPK....G A...LKRLVK
+F5SZ01-1        CTPHFGAGMG GAIIVGNP.. VNLD.QIKA. .ADAK....G A...AARLVK
+M7P3Z4-1        CTPHFGSAMG GAIIVGNP.. VNIE.EIRN. .AGAR....G A...AGRLVR
+A4EZW6-1        CKVHGRHGMY ALVVVGSPE. ANME.RLEL. .TKVS....A L...GKRIFA
+T0RML8-1        CKNHGVMGMA GVIKVGEA.. KDRT.DAINF AQEFE....K KFIMNKKRLT
+U4EC91-1        CPPHLSMAML GVIQVGKAS. .GKI.QVTEK MKSFN....R RQIMNKQRIW
+G9E9M9-1        CPPHLMMNMT GVIQVGSEA. GNRT.EVEEA ASALA....R RAFQNSGRLA
+A0A067UBB7-1    CPPHLMMAMI GIIQVGKPV. .NLE.AVRQK AEKLR....P KLVMKGERLE
+G9ZCF1-1        CPPHSMMNMV GVIQVGEAT. .NME.AVNSR VPKLE....K RAMSNKGRLT
+F5S8H2-1        CPPHRMMNMS GIIQVGKPT. .NLS.EVKPV VAELE....N RSMQNKGRLT
+E8KKG4-1        CPPHRMMNMS GIIQVGKPT. .NLK.NATKE VEKIE....K RTTEHKGRLF
+F9Q5R0-1        CPVHRTMNMN GIIQVGDEI. PNKE.DAAKV VKDLE....K KASMNKGRLA
+F2BBF5-1        CPPHRMMNMS GVIQVGKPV. .NKA.KAQAV ADELE....K RAMQNKGRLK
+G2DQ81-1        CPPHRTMNMN GIIQVGKAD. .NKA.EAQAM VDEME....R RSMQNKGRLK
+E0XXI4-1        CSPHKSAGMI GLIIVDNNY. SNIE.QIKS. .SNAP....G R...AKIKLN
+K2IZG9-1        CTPHVGLGMV GVIVVGEV.. ELPE.AARAS IAKLP....P K...ARQRLE
+E0XQZ5-1        CTPHKGMGMI GLVVVGGDT. SNAD.TVAK. .AKVR....G K...SKKKLK
+S6HN18-1        CNPHAIMAMV GVIVAGAP.. TNLA.DIQAK ATTYS....A KFVMNKQRLN
+W9UYY5-1        CPPHYTMGMV MLVKVGNP.. SIDQ.LVLP. .DDLP....A A...ALERFN
+A0A037XTB4-1    CTPHFAMGMI GAIVAGEP.. ANLE.EVKS. .LKFN....G K...AKKIVE
+A3X3Q8-1        CLPHYEMGMV GLVVVGGDL. SNLD.AVKK. .LRHP....G S...ARKAFR
+B6AY87-1        CLPHYEMGMV GLIIVGDGD. ANVQ.AARK. .VRHP....G A...ARSAFR
+B4W968-1        CAPHFGMGMV ALIAVGDVR. ASRS.GFEAG VARLP....G L...ARRRMI
+A0A060QGF8-1    CLPHYWMGMV GMVVVDKP.. DNEA.AAKA. .VSQP....G A...AAIRFR
+A0A060QA84-1    CLPHFALGMV GLVVVDNA.. NNEA.EARK. .APLY....G A...AKRRFN
+R0EIT0-1        CFPHWSMGMV FVAKVGDAK. LDPA.VANAT LASAP....P L...TKRRLT
+A3X329-1        CTPHFAMGMV MVIEVGAQ.. KAKV.DDIP. .VGLP....E R...AAARLQ
+R0FAW9-1        CSPHFAMGMV MVIDVG.D.. VAVA.QELP. .ENLP....K R...AMQRFH
+S6HRG8-1        CIPHLAMGMV MLIQVGEPS. .DQP.PQLP. .ATLP....K R...ALDRLN
+G9ZWD1-1        CIPHYAMGMV MLVQVGEET. FEPP.EVLP. .ASLP....S R...VRQRFT
+N6YXP3-1        CIPHIGMGMV MLIQVGEPA. .SPL.PVLP. .ETLP....Q R...AAERFG
+A0A031JCW8-1    CLPHYGMGMV ALVQVGNAPA ADVA.AARA. .VRLP....G L...AAKRMN
+J2KWT9-1        CMPHYSMGMV ALVQVGKPTA ADVT.AAKA. .VKLP....P F...AAKRMN
+N1MW42-1        CMPHYSMGMV ALVQVGKVSA AELT.AAKA. .AKLP....P F...AAKRMT
+T0HQU4-1        CLPHYSMGMV ALVQVGKVTP ADIA.AAKA. .VKLP....P F...AAKRMT
+W1RQ61-1        CMPHYSMGMV ALVQVGKVTP ADIA.AAKA. .VKLP....P F...AAKRMT
+G9SHP9-1        CTPHYAQGMV MLIKVGDA.. SLPE.SYRA. .FKAP....G I...ADKRFQ
+J1JX34-1        CTPHYAMGMV MLVKVGQA.. TFPQ.TYRD. .IKFP....G L...AKKRFQ
+A0A067U4S3-1    CSPHYGMGMV MLIKVGEA.. TLRQ.SYRT. .VDVP....G R...AKPRFE
+A0A024IU24-1    CSPHYGMGMV MLIKVGEA.. TLPQ.SYKT. .VDVP....G R...AKPRFE
+F7UFZ8-1        CSPHYGMGMV MLIKVGEA.. ALPD.SYKT. .VDVP....G R...AKPRFE
+A0A014MJJ8-1    CLPHYAMGMV MLIQVGEAPL SALA.VPEA. .V..P....P Q...AQQRFQ
+P04171-1        CAPHYMMGMV ALVVVGDKR. DNLE.AAKS. .VQHN....K L...TQKRLD
+A0A061MX34-1    CAPHYSMGMV GLIVVGRNP. ANLD.AFAK. .ARLP....P L...ALARYT
+B6AZ56-1        CKPHFTMGMV MTIAVGDVA. EVPA.SFLE. .GRLS....N K...ARNRFE
+K2IV58-1        CNPHFAMGMV MTIKVG.DA. AAPD.DFLA. .GRLP....K K...AKERFE
+A3W7P7-1        CKPHYAMGMV MTIAVG.DV. DAPD.SFLE. .GRVP....P K...AKQRFE
+K2I739-1        CLPHYAMGMV MTVAVGDDV. TIPD.DYME. .GRMP....A K...AKERFA
+V4RLR3-1        CLPHYAMGMV GVIQVGDDS. SNLS.EAAA. .VKHP....G K...AKAAFA
+G1Y2H8-1        CKPHYGMGMV GVVVVGTP.. TNLD.AAKA. .VPQT....G K...AKAAFE
+B8R959-1        CKPHYAMGMV AMIVVGKP.. ANEA.DAAK. .VTHP....G R...AKQVFT
+I4Z386-1        CKPHYSMGMV GLVVVGEP.. GNVD.QAKA. .AAHP....G K...AKQAFS
+D6V3D9-1        CLPHFGMGMV GLIAVGNAA. PNLD.AVRQ. .VKIP....P A...PAKRMA
+A0A017HSV2-1    CKPHAGMGMV ALIQVGQPTN QEAF.AAAV. .DAMR....G K...AKERMT
+K2NMW2-1        CKPHYGLGMV MLVEVGSP.. VNAE.AAKA. .AKAP....K K...AKIKFE
+K2NXR1-1        CTPHYGMGMV MLIAVGAP.. GNME.EARA. .VKHP....P K...AKKLFD
+S9QEB7-1        CTPHYAMGMV ALIQVGDA.. ANLD.AAAD. .VKQR....G K...ARGRMA
+R0F967-1        CTPHYGMGMV ALIQVGEA.. VNLE.EAQG. .VTQK....G K...SKGRFE
+I5C6D7-1        CTPHYGMGMI ALIAVGEP.. VNGE.AAAR. .VKHP....G K...AKKHFA
+X6D6Q7-1        CAPHYGMGMV ALIVVGKP.. INLE.AAEA. .VKQI....G K...AKPVFA
+I5BSZ5-1        CTPHYAMGMV ALIEVGTP.. VNVE.DAKA. .VKQT....G K...AKKVFA
+X6GIN4-1        CAPHYGMGMV ALIEVGQP.. VNLD.AAKA. .VKQT....G K...AKAVFA
+D1F4L1-1        CTPHYAMGMV ALIAVGDKP. ENLE.KIVS. .AKKP....K V...VQERLD
+P04377-1        CTPHYAMGMI ALIAVGDSP. ANLD.QIVS. .AKKP....K I...VQERLE
+A0A024IT99-1    CTPHLGMGMV ALVVVGDAAP ANLD.ALKN. .GKLP....K K...ARDRLN
+F7U7D1-1        CTPHLGMGMV ALVVVGDAAP ANLD.AVRN. .GKLP....K K...ARDRLN
+B8R8W9-1        CAPHLGMGMV ALVVVGTDP. IDLE.AVKA. .VKLP....K K...AQERMT
+W6RI48-1        CTPHFGIGMV ALIQVGDAP. ANLE.AVRT. .ANLP....N I...ARKRLD
+Q52825-1        CTPHVGMGMV ALIQVGDNP. ANLE.PIKI. .AKVP....N M...VRKRLD
+J0VQU5-1        CTPHVGMGMV TLIEVGDSP. ANLD.AIKT. .AKVP....N M...VRKRLD
+J1SM64-1        CTPHAGMGMV ALIQVGDNP. ANLE.VIKT. .TKLP....N M...VRKRLD
+K0Q3L9-1        CTPHAGMGMV ALIQVGDNP. ANLD.AIKT. .AKVP....N M...VRKRLD
+P80649-1        CTPHFGMGMV GLVQVGDAP. ENLD.AAQT. .AKMP....K K...ARERMD
+Q5SF01-1        CTPHVGMGMV AAVVVGDAP. ANVE.KVKA. .VKLP....R R...RGSSTP
+query_1bqkA     CTPHYGMGMV GVVQVGDAP. ANLE.AVKG. .AKNP....K K...AQERLD
+K2Q5K3-1        CAPHVGMGMV AAILVGDAPA ANLD.AFNA. .AKLP....K K...ARERID
+
+S4NG31-1        PGDRAEPDHA E
+D9V0V0-1        ......PMPT D
+K0SZ08-1        .......... .
+L9WHW1-1        QLAKTY.... .
+R4VZY1-1        L......... .
+I7CMU9-1        PAFLEHELN. .
+L9YTZ1-1        PAFL...... .
+M0A068-1        PAFL...... .
+D2RTN5-1        LTAG...... .
+F8D913-1        LTAE...... .
+M0D6M2-1        TTDT...... .
+L9VGT2-1        N......... .
+L9X2U1-1        G......... .
+R4W3Q4-1        IGLMAA.... .
+M0LS65-1        RW........ .
+A0A017HIQ4-1    FPTVEAI... .
+I4Z0S5-1        FPSV...... .
+B9LQ11-1        LNTM...... .
+W0K436-1        LNTM...... .
+M0DW05-1        LNGM...... .
+E7QW72-1        EESVSYE... .
+D4GV20-1        AGS....... .
+G2MM55-1        QGAVSYS... .
+M0M5X4-1        QGSIAFS... .
+M0G9L8-1        QGSVPYE... .
+A0A063ZIL0-1    QGTVAYG... .
+Q5V701-1        NGAVAVG... .
+W0K7H6-1        QGAIAYG... .
+I3R225-1        NAAG...... .
+G0HTU9-1        LLS....... .
+R4VTW9-1        AGGIV..... .
+B0R525-1        GIGLL..... .
+B0R7A9-1        TAVFA..... .
+M0MVC2-1        DGFE...... .
+M0ML40-1        SDTPR..... .
+V4HAH4-1        DNYTE..... .
+C7NY85-1        DNVGN..... .
+C7NY85-2        SPGASAL... .
+I3R6L9-1        LAGTF..... .
+I3R6L9-2        QSSGE..... .
+M0JIJ9-1        ESAGE..... .
+V4YEZ2-1        LSIASFIA.. .
+V4XS10-1        MPIHAHW... .
+D4GUI7-1        VPIQAHWVGS A
+U1Q544-1        VPIQK..... .
+U1NS14-1        VPI....... .
+Q9HRS0-1        MGSMTSV... .
+W0K2L1-1        QAHFVGIA.. .
+R4W7Q1-1        MGTM...... .
+R4W3M0-1        HFVGA..... .
+W0JXL0-1        MGSLVSV... .
+J3A511-1        TF........ .
+E7QVP9-1        TGALAFTLGI .
+E7QSC9-1        QAHYVGIATI L
+E7QSG3-1        SGALAFTLSI .
+E4NRB0-1        TFAMVS.... .
+U1PZL4-1        TFALIA.... .
+Q18JW9-1        ALAMVA.... .
+U1PS04-1        TFAMVA.... .
+G2MJ69-1        TFAMIAT... .
+G2MI99-1        HWVGVATIL. .
+J3JGW8-1        HWVGASTIL. .
+U1NPP6-1        HWVGAAT... .
+G0LGN8-1        HWVGAA.... .
+R1GSG0-1        PAK..GLLKK .
+F5SYC6-1        KVI..KAESK .
+M7P299-1        QLD..AHLGN .
+F5SX72-1        KAI..KEAES .
+M7P407-1        QAI..AAAEE .
+F5SZ92-1        KAA..KAAK. .
+F5SZ01-1        KAI..AAAEK M
+M7P3Z4-1        QAL..AVADA .
+A4EZW6-1        GLI..ETMNE .
+T0RML8-1        QIL..S.... .
+U4EC91-1        SYL..E.... .
+G9E9M9-1        SYL....... .
+A0A067UBB7-1    AAL..GQVTL .
+G9ZCF1-1        KYI....... .
+F5S8H2-1        GYL....... .
+E8KKG4-1        EYL..E.... .
+F9Q5R0-1        KYF....... .
+F2BBF5-1        KYM..E.... .
+G2DQ81-1        KYM..Q.... .
+E0XXI4-1        SLL..ESLPK .
+K2IZG9-1        LLL..EQIGR .
+E0XQZ5-1        KLL..DEL.. .
+S6HN18-1        QIL..AQIK. .
+W9UYY5-1        TII..DQHVA V
+A0A037XTB4-1    QII..ASIEA .
+A3X3Q8-1        SLL..KQLQA .
+B6AY87-1        ALF..KEVDT .
+B4W968-1        EAL..TRLG. .
+A0A060QGF8-1    KLF..DTLDR .
+A0A060QA84-1    ELF..QDVDS K
+R0EIT0-1        AAF..NAIK. .
+A3X329-1        DYL..AHRN. .
+R0FAW9-1        DIL..AVDAQ .
+S6HRG8-1        ASL..QQQVT .
+G9ZWD1-1        EIL..SRAAQ .
+N6YXP3-1        EII..ARESL .
+A0A031JCW8-1    GYL..GRVK. .
+J2KWT9-1        AAL..AKVN. .
+N1MW42-1        AAL..AKVK. .
+T0HQU4-1        AAL..AKVK. .
+W1RQ61-1        AAL..AKVK. .
+G9SHP9-1        EIY..ARIDK .
+J1JX34-1        VIF..NDANL .
+A0A067U4S3-1    DLF..EQAEK .
+A0A024IU24-1    EFF..ERAEK .
+F7UFZ8-1        EFF..ERAEK .
+A0A014MJJ8-1    AIV..ARAQA .
+P04171-1        PLF..AQIQ. .
+A0A061MX34-1    DWL..AKLRQ .
+B6AZ56-1        EQIASGNL.. .
+K2IV58-1        TQL..GKL.. .
+A3W7P7-1        EQI..GNL.. .
+K2I739-1        EQL..EQLDS .
+V4RLR3-1        DAL..ARAGN .
+G1Y2H8-1        KLL..AAAK. .
+B8R959-1        NLF..VKAAP L
+I4Z386-1        SLF..DKLAA .
+D6V3D9-1        ALL..DQSQR .
+A0A017HSV2-1    ADL..GLVTE .
+K2NMW2-1        ELF..AELDN Q
+K2NXR1-1        ELL..DAVPA .
+S9QEB7-1        DLI..AQVE. .
+R0F967-1        DLF..AQVQ. .
+I5C6D7-1        TLF..EALPE .
+X6D6Q7-1        DLF..AEATK .
+I5BSZ5-1        ELF..GQVVA .
+X6GIN4-1        ELF..GQAVA .
+D1F4L1-1        KIL..AEVK. .
+P04377-1        KVI..ASAK. .
+A0A024IT99-1    AEI..ARLGL .
+F7U7D1-1        AEI..AKLGL .
+B8R8W9-1        AII..DQLAA .
+W6RI48-1        ADI..AKITQ .
+Q52825-1        ADL..AQITP .
+J0VQU5-1        ADL..AQITQ .
+J1SM64-1        ADL..AQIAQ .
+K0Q3L9-1        TDL..AQVGK .
+P80649-1        AEL..AQVN. .
+Q5SF01-1        RSP..WPSNR .
+query_1bqkA     AAL..AALGN .
+K2Q5K3-1        AAV..AAAQ. .

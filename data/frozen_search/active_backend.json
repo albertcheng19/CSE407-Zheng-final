@@ -1,0 +1,15 @@
+{
+  "backend": "analytic planar Procrustes for three-point seeds, SVD on degenerate seeds; SVD Kabsch augmentation unchanged",
+  "engine_keys": {
+    "ca": "e85ad7e5325f72fb19339092342e2bfb84f3535dd62f6977003e314d7e3acbb3",
+    "cb": "e85ad7e5325f72fb19339092342e2bfb84f3535dd62f6977003e314d7e3acbb3",
+    "sc": "e85ad7e5325f72fb19339092342e2bfb84f3535dd62f6977003e314d7e3acbb3",
+    "tip": "e85ad7e5325f72fb19339092342e2bfb84f3535dd62f6977003e314d7e3acbb3",
+    "dual": "9ca2dee754c7662b7958596cc64069695aa7a259255a3b356c9eb22e9589091c"
+  },
+  "models_sha256": "7a81b5747674f59fbe532d255c68a05d9f5a7cd3a5110bfe03eedf24720f9a2d",
+  "evaluation_results_sha256": "c2a67424df006583edbd001c5422860d876ac7e07abaf67933f3a98c0f20e148",
+  "numerical_validation_sha256": "56dbad3ec6051b3ac1795e45a177d6cf72da77a976b15610d56b10299a0f148d",
+  "geometry_cache_rows_imported": 4380,
+  "scope": "same labels, ET order, k30, epsilon3, vicinity6, first/retry budgets, complete-match validation, typed same-residue constraints; validated original geometries reused by content keys"
+}

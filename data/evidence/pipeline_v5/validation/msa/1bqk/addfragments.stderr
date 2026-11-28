@@ -1,0 +1,58 @@
+nadd =  5
+npair =  725
+nseq =  150
+nlen =  146
+use multipair, weighti=2.7!
+nadd = 5
+rescale = 1
+    0 / 145 (thread    1)  100 / 145 (thread    0)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 5
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 145
+njobc = 146
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 5 (thread 1)                    cSTEP 1 / 5 (thread 1)                    STEP 2 / 5 (thread 0)                    ccSTEP 3 / 5 (thread 1)                    cSTEP 4 / 5 (thread 1)                    c
+
+Combining ..
+0 / 5 0 / 5   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 6 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

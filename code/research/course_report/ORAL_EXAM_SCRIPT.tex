@@ -1,0 +1,273 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=23mm,headheight=15pt]{geometry}
+\usepackage{fontspec,amsmath,amssymb,fancyhdr}
+\setmainfont{Times New Roman}
+\setmonofont[Scale=.82]{Consolas}
+\usepackage[unicode,colorlinks=true,urlcolor=blue]{hyperref}
+\hypersetup{pdftitle={Dataset and Experimentation Review: Oral Exam Rehearsal},pdfauthor={Ruizhe Zheng}}
+\setlength{\parindent}{0pt}\setlength{\parskip}{6pt}
+\setlength{\emergencystretch}{3em}
+\clubpenalty=10000\widowpenalty=10000
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\small Dataset and Experimentation Review}
+\fancyhead[R]{\small Oral Exam Rehearsal}
+\fancyfoot[C]{\thepage}
+\title{Dataset and Experimentation Review\\\large Oral Examination Rehearsal Script}
+\author{Ruizhe Zheng\\CSE 407 Structural Bioinformatics}
+\date{10 November 2026}
+\begin{document}\maketitle
+
+
+This is a rehearsal document, not material to bring into the examination. The main script is an approximately 18–22 minute explanation at a deliberate technical pace, including whiteboard pauses. The examiner may interrupt; resume from the next experimental-design step rather than trying to finish every sentence. Board directions are not spoken. The subsequent implementation and question sections are preparation material, not a second presentation.\par
+
+\section*{Main spoken script}\addcontentsline{toc}{section}{Main spoken script}
+
+\subsection*{1. The question and the decision — about two minutes}
+
+{\small\itshape [Board: draw three boxes: correct residues → geometric separation → reference rarity.]}\par
+
+My project reproduces and extends Match Augmentation, or MA, for protein functional-site search. I want to begin by separating three questions, because they require different datasets and different measurements.\par
+
+First, does the software return the correct corresponding residues in a related protein? Second, does its geometric score distinguish related targets from a specified background? Third, how unusual is one returned score in a defined reference population?\par
+
+These are not interchangeable. A geometrically excellent match can involve the wrong residues. A rare structural arrangement does not establish that the protein performs the same biochemical function. The software can support a functional-site annotation decision, but its output is evidence for that decision, not a biochemical confirmation.\par
+
+The original paper asks whether evolutionary importance can guide an efficient local structural search, and whether a reference distribution can help interpret the resulting matches. My proposal asks an additional question: if I keep the motif residues and search rules fixed, does adding side-chain geometry improve discrimination over alpha carbons?\par
+
+The independent variable is therefore the residue representation. I apply the same representation to both motif and target. Otherwise, a representation comparison would confound a change of geometry with a mismatch between the two inputs.\par
+
+\subsection*{2. What the original datasets were designed to test — about two minutes}
+
+{\small\itshape [Board: 12 families; major → motif; minor → target. Write 12 × 73 = 876.]}\par
+
+The paper uses twelve families. Each has one major structure that supplies a motif, with four to nine selected residues, and minor structures used as targets. Across the families there are seventy-three motif–homolog pairs. The residues are ranked by Evolutionary Trace, and each motif position has a set of compatible amino-acid alternatives.\par
+
+For each motif, the same-family minor structures are positive targets. The paper uses family alignment correspondence to ask whether every returned residue is cognate to the corresponding motif residue. It also searches the minor structures of the other eleven families to examine accidental matches. Searching twelve motifs against seventy-three targets produces 876 comparisons for one representation, but only seventy-three are same-family positive comparisons.\par
+
+This construction can test correspondence recovery within known families and separation from those particular other-family targets. It cannot establish performance across arbitrary protein families, and the other-family targets are not experimentally verified negatives for every conceivable function. The twelve motifs also mean that 876 searches are not 876 independent biological replications.\par
+
+The paper uses a second dataset for reference statistics: a PDB snapshot from August seventeenth, 2003. Splitting multichain entries produced 55,305 structures before the reported cleanup. That is a chain-split count, not 55,305 unsplit PDB entry files. The original statistical experiment compares full-reference match distributions with repeated five-percent samples.\par
+
+\subsection*{3. What I recovered and what I changed — about three minutes}
+
+{\small\itshape [Board: original targets | modern reference | extended candidates.]}\par
+
+I recovered the authors' twelve motif definitions, including seventy-one selected residues, their original ET ranks, and alternate labels. I did not replace those ranks with a newly computed conservation score. I kept all seventy-three original homolog targets and searched the other-family targets as well.\par
+
+However, I did not recover the authors' original alignment and original cognate scoring records. I therefore built an operational correspondence independently of the structural search score. I add sequences to fixed, later family alignments using two MAFFT modes, preserve the alignment columns, and accept a correspondence only when the two modes agree without a gap and the required coordinates are available. Copper-site ambiguities also use independent coordination-role evidence. Seventy original pairs are scoreable; three remain uncertain. Agreement between two modes using one alignment does not make this the original gold standard.\par
+
+My modern reference is every protein chain and coordinate model in the selected local library: 27,636 distinct PDB entries and 64,602 chain/\allowbreak{}model records. The selection used X-ray structures, resolution at most two angstroms, and R-free at most 0.25. It combines entity representatives from thirty-percent and ninety-percent sequence groupings, with duplicate entry IDs removed. After selecting entries, I retain all their protein chains and models. I therefore do not describe the resulting chains as ninety-percent nonredundant.\par
+
+The quality restriction is defensible because side-chain representations require experimentally supported side-chain coordinates. Nevertheless, high resolution does not guarantee complete side chains. I record missing atoms and representation fallbacks. The restriction also limits generalization: the experiment does not represent low-resolution structures, all cryo-EM complexes, predicted structures, or the complete PDB.\par
+
+This differs from the proposal's X-ray-or-cryo-EM, 2.5-angstrom definition. It also retains a legacy-PDB-format availability bias. I did not reconstruct historical coordinates. My early-versus-late analysis uses release dates with current coordinates, so it is a reference-composition comparison, not a historical database reconstruction.\par
+
+For the extended positives, I search canonical sequences using MMseqs2, requiring at least thirty-percent identity, seventy-percent query coverage, and an E-value at most ten to the minus five. I remove original-cohort entries and near-identical original sequences from this extension to avoid making an extension out of near-copies of the original targets. These thresholds define a reproducible candidate screen; they do not prove functional equivalence.\par
+
+There are 224 unique sequence–family candidates. Independent annotation review gives 125 strictly function-supported positives, twenty-five broader-family positives, seventy-three functional conflicts, and one unresolved annotation. The main positive cohort has 150 candidates; a strict sensitivity uses 125. I keep conflicts as difficult negatives rather than silently calling every sequence homolog functionally positive.\par
+
+I select a representative chain by annotation support and deterministic rules before inspecting geometric scores. All 389 associated chains/\allowbreak{}models are still searched. Sequences are also clustered at seventy-percent identity with eighty-percent coverage in both directions. Within a family, clusters receive equal weight and sequences share their cluster's weight. This reduces duplication without pretending that related observations become perfectly independent.\par
+
+\subsection*{4. Exactly what is excluded, and at which stage — about one minute}
+
+{\small\itshape [Board: acquisition exclusion ≠ search exclusion ≠ statistical exclusion.]}\par
+
+It is important to distinguish three kinds of exclusion. Acquisition filters restrict which PDB entries enter the local reference. Search input includes every protein chain/\allowbreak{}model from those selected entries, without a length cap. Water, ions, free ligands and nucleic acids are not amino-acid match points because they have no compatible amino-acid residue label in this model; they may still matter biologically.\par
+
+Then statistical masks define the question being measured. The main reference removes detected motif sequence homologs. It excludes the source entry and, for each query, the whole target entry. This reduces family contamination and direct self-comparison. It does not undo the full search: the computed results remain available for inclusive-reference sensitivity analyses.\par
+
+Finally, uncertain correspondence is not guessed and is not silently counted as an incorrect cognate. It remains in the accuracy denominator and expands the possible accuracy range. Functional conflicts are excluded from the positive cohort, but retained for the separate specificity experiment.\par
+
+\subsection*{5. The computation, step by step — about four minutes}
+
+{\small\itshape [Board: motif record = residue ID, label set, rank, coordinates; target = residue IDs, labels, coordinates.]}\par
+
+First, I parse protein residues while preserving chain, model, author residue number and insertion code. For the original evaluation, I use model one and the explicitly named chain when a suffix is supplied; otherwise I use the first parsed protein chain. I do not choose the chain with the best search result. The full reference, in contrast, retains every protein chain/\allowbreak{}model. I resolve alternate conformations coherently within a residue. I maintain the mapping between canonical sequence positions and observed coordinate residues. Missing residues are not repaired by renumbering the remaining coordinates.\par
+
+Second, I generate five coordinate representations: alpha carbon; beta carbon, with a virtual beta carbon for glycine; a heavy-side-chain centroid; a fixed representative atom; and alpha carbon plus centroid. My main centroid includes beta carbon. Excluding beta carbon is a separate sensitivity. Missing side-chain information falls back to alpha carbon and is flagged. The representative-atom condition is an approximation to the proposal's curated functional-atom condition, not a completed catalytic-role annotation.\par
+
+For the dual condition, point types must agree, and both points of one motif residue must map to the same target residue. Two different motif residues cannot reuse one target residue. Without those constraints, an apparently good result could splice together chemically unrelated points.\par
+
+Third, I order motif positions by functional importance, retaining the author's ordering for ties. The first three positions form the seed. I enumerate label-compatible target triples with distinct residues. For every pair, the target distance must differ from the source distance by at most twice epsilon. Epsilon is three angstroms, so the pair-distance window is six angstroms. This is a necessary screen from the triangle inequality, not a sufficient test of a valid match.\par
+
+For each surviving triple, I compute a least-squares rigid alignment using a proper rotation, not a reflection. Every seed residual must be below three angstroms. I retain the thirty seeds with lowest seed LRMSD, using deterministic tie handling.\par
+
+Fourth, I extend each seed with depth-first search. I transform the next ranked motif point using the current fit and enumerate compatible, unused target residues within a six-angstrom vicinity. After adding a candidate, I recompute the fit. The new point must satisfy the residual tolerance before I push the extension onto the stack. At a complete match, I check all point residuals again, not just the newest point, and keep the lowest-LRMSD complete mapping among explored candidates. For Dual, I seed on the first three ranked alpha carbons and then enforce the frozen typed-residue layout.\par
+
+The LRMSD is the square root of the mean squared point displacement after the fitted rigid transformation. A low average alone is insufficient: every final point must satisfy the tolerance, all labels must be compatible, and the mapping must be injective at the residue level.\par
+
+Searches initially have fifty thousand nodes and five seconds. If unresolved, I retry with two million nodes and thirty seconds. I distinguish complete match, resolved no-match, unresolved search, and unusable coordinates. A resolved no-match is conditional on the top-thirty-seed heuristic; it is not proof that exhaustive search would find no feasible mapping.\par
+
+For reproducibility, each cached result is tied to the model, represented coordinates and engine configuration. I independently validate returned matches. I also compared the accelerated seed computation with an SVD-based version across 12,060 searches, finding no differences in resolved outputs. That is numerical implementation validation, not evidence that a returned site is biologically correct.\par
+
+\subsection*{6. How results are measured and calibrated — about three minutes}
+
+{\small\itshape [Board: exact correspondence | AUC | p(r). Write the formula below.]}\par
+
+For exact correspondence, success requires all motif residues to match their operational cognates. For separation, I compute AUC from negative LRMSD, with half credit for ties. Known no-matches have a score at positive infinity. In the original cohort, negatives come from the other eleven families. In the extension, the main negative population is the specified reference background. Because the negatives differ, a cross-cohort AUC difference is not a before-and-after improvement.\par
+
+Each motif and representation gets its own reference distribution. Twelve motifs times five representations times 64,602 records produces 3,876,120 comparisons. I do not evaluate a side-chain score against an alpha-carbon reference distribution.\par
+
+In the main reference, each entry contributes total weight one, divided equally among its retained chains. After exclusions, for a finite query score r I calculate one plus the weighted reference mass at or below r, divided by one plus total reference weight. The less-than-or-equal comparison includes ties. A no-match query gets one. Unknown reference results give a lower and upper bound, and an unresolved query gets the interval zero to one.\par
+
+This is a geometric rarity score under a defined reference population. It is not the probability that the target has the function, and I do not claim exact conformal calibration. Unknown-mass bounds are also not sampling confidence intervals.\par
+
+I additionally reproduce Gaussian kernel estimation with a Sheather–Jones direct plug-in bandwidth. I report the finite-match conditional density separately from its weight in the full population. Otherwise, discarding no-matches would change the question without saying so.\par
+
+Calibration uses two disjoint entry folds: one supplies reference scores, the other supplies queries, and then I reverse them. I measure entry-balanced threshold-event rates, not chain-independent functional false positives. For sampling, I take five-percent and ten-percent entry samples, five thousand times per condition, and calculate maximum CDF error at all actual score jumps. A separate random entry partition is compared with its complement. I do not use an ordinary independent-sample K–S test on a sample versus the full dataset that contains it.\par
+
+For representation inference, the unit is the motif family. The primary comparison is the paired centroid-minus-alpha-carbon AUC difference across twelve families. I use an exact signed-rank test and report a mean-effect bootstrap interval. These are different statistics. Holm correction covers the two declared extension primary tests; three secondary representation contrasts form a separate correction family. Millions of searches do not create millions of independent biological observations.\par
+
+\subsection*{7. Results, interpretation and the next experiment — about two minutes}
+
+{\small\itshape [Board: 61/\allowbreak{}73; AUC .9082; extended delta-AUC −.0372; adjusted p .3125.]}\par
+
+On the original targets, alpha carbon confirms sixty-one exact correspondences out of seventy-three, with three uncertain pairs, and macro-AUC approximately 0.908. I therefore do not claim to have recovered the published sixty-nine-out-of-seventy-three correspondence result. The V68N anchor rejects the specified cognate mapping, although an alternative complete site elsewhere is still allowed.\par
+
+In the extension, the centroid-minus-alpha-carbon mean AUC difference is approximately minus 0.0372. The exact signed-rank p-value is approximately 0.2334 and the Holm-adjusted value is 0.3125. I have no evidence of the predicted general improvement. This does not establish that alpha carbons are universally sufficient.\par
+
+The difficult motifs also do not show the proposed uniform rescue. The broader CDK extension does not isolate same-protein CDK2 conformational flexibility, so it cannot by itself establish the control hypothesis. For runtime, I select forty-eight motif–target pairs by identity and chain-length strata before timing, warm the implementation, and interleave five representations over three repeats in one process. That gives 720 fresh searches without geometry-cache reads. The constrained dual implementation has a median paired runtime about 1.13 times alpha carbon; that observation does not establish a worst-case complexity bound.\par
+
+Both sampling fractions approximate the overall CDF well, but the least stable individual threshold decisions agree with the full reference only about sixty-seven to sixty-eight percent of the time. Global distribution stability is not individual decision stability.\par
+
+Finally, I can distinguish failure mechanisms. Among 150 main-positive CA representatives, twenty-eight have uncertain truth, eleven have incompatible labels, twenty have geometrically infeasible cognates, eighteen return a lower-LRMSD alternative, and one misses a feasible cognate under the heuristic. The remaining seventy-two return the exact cognate.\par
+
+That decomposition determines my next experiment. I would improve independent correspondence and chemical-role curation first, then compare search settings on a fixed complete cohort. Adding more background structures can improve reference estimation, but cannot change an incompatible label, an infeasible cognate, or the biological inadequacy of minimizing LRMSD alone.\par
+
+My conclusion is that the project reproduces the computational workflow and provides a controlled extension, with explicit limits on biological and historical fidelity. Its value is not that every predicted improvement occurred. Its value is that the dataset and measurements allow me to explain which questions were answered, which were not, and why.\par
+
+\clearpage
+
+\section*{Whiteboard implementation supplement}\addcontentsline{toc}{section}{Whiteboard implementation supplement}
+
+These are the details to practice reconstructing without a document. They are not additional lines to read aloud.\par
+
+\subsection*{A. Minimal data records}
+
+Motif: source entry and chain, ordered source residue IDs, one allowed amino-acid set per residue, ET ranks, representation coordinates, and typed-point-to-residue indices for Dual. Keep original list order for equal ranks.\par
+
+Target: entry, chain, model, author residue number plus insertion code, canonical sequence index where known, amino-acid identity, atom coordinates, representation coordinates, and missing-atom/\allowbreak{}fallback flags. Coordinate-array index and biological residue number are different identifiers.\par
+
+Result: motif/\allowbreak{}representation identity, target identity, status, LRMSD if available, mapped residue IDs, nodes, seeds, timing and configuration fingerprint. Keep operational cognate truth in a separate record so it cannot be chosen by the returned score.\par
+
+\subsection*{B. Equations to derive, not just memorize}
+
+Rigid fit: minimize the sum of squared distances between transformed source points and their proposed target partners. Subtract centroids, form the cross-covariance, use SVD, correct the determinant to prevent reflection, and recover translation from the centroids.\par
+
+\[\operatorname{LRMSD}=\sqrt{\frac{1}{m}\sum_{i=1}^{m}\|Q s_i+t-y_{M(i)}\|^2}.\]
+
+Every final residual is below epsilon, every target label belongs to its source allowed set, and the residue mapping is injective. For Dual, m in this equation counts represented points; cognate success still concerns residues.\par
+
+For a finite query, let W be total retained reference weight, K(r) known weight at or below r, and U unknown weight:\par
+
+\[p_{\mathrm{lower}}(r)=\frac{1+K(r)}{1+W},\qquad p_{\mathrm{upper}}(r)=\frac{1+K(r)+U}{1+W}.\]
+
+Known no-matches contribute to W but not K(r) for a finite r. A no-match query has p=1; an unresolved query has [0,1]. If an entry contains four retained chains, each has weight one quarter; removing the whole query entry removes its full weight, not just one quarter.\par
+
+\[\operatorname{AUC}=P(R_{+}<R_{-})+\tfrac12 P(R_{+}=R_{-}).\]
+
+Smaller LRMSD is better. When both positive and negative have no-match scores, the infinity tie receives half credit. Operational-truth uncertainty affects cognate accuracy; unresolved geometry affects score-based quantities. Do not conflate the two.\par
+
+\subsection*{C. A reproducible execution order}
+
+1. Load and freeze the twelve author motifs, ranks and label sets; record source hashes.\par
+
+2. Acquire selected entries, remove duplicate entry IDs, parse every protein chain/\allowbreak{}model, and save residue-number/\allowbreak{}sequence maps and missingness flags.\par
+
+3. Construct the five representations on both sides, with fixed fallback and Dual-binding rules.\par
+
+4. Build independent original and extended operational correspondence; validate candidate function, select representatives and freeze the cohort and statistical plan before outcome comparisons.\par
+
+5. Run 12 × 73 × 5 original comparisons and 12 × 64,602 × 5 reference comparisons, reusing only fingerprint-compatible cached geometry.\par
+
+6. Verify complete coverage, mapping constraints and numerical consistency. Extract the 389 × 5 extended own-family results from the complete searches.\par
+
+7. Define the reference views, remove whole source/\allowbreak{}query entries, calculate empirical/\allowbreak{}KDE scores and unknown bounds, and perform entry-disjoint diagnostics.\par
+
+8. Compute cognate counts, family AUCs, paired tests, cluster-aware uncertainty, repeated sampling, composition analyses and fresh timing.\par
+
+9. Save raw outcomes, provenance and figure inputs. Confirm that a full cache replay performs zero new geometry computations.\par
+
+\clearpage
+
+\section*{Likely examiner questions and defensible answers}\addcontentsline{toc}{section}{Likely examiner questions and defensible answers}
+
+\subsection*{Why is your dataset able to answer the representation question?}
+
+Because each representation is applied to the same motif residues and targets with the same labels, ranks and main search settings. The comparisons are paired within families. The extension adds annotation-reviewed sequence variation and cluster weighting. This supports inference about these frozen representations in these selected families and reference populations; it does not isolate every possible chemical representation or every protein family.\par
+
+\subsection*{Does sequence homology mean the target performs the same function?}
+
+No. It is a candidate-generation signal. That is why I independently review annotations and distinguish strict functional support, broader-family support, functional conflict and unresolved annotation. Even annotation support is not a new experimental activity assay.\par
+
+\subsection*{What did you leave out that could change your conclusion?}
+
+The acquisition leaves out structures failing the X-ray, resolution or R-free criteria, and structures unavailable in the chosen legacy format. The motif set leaves out other families. The extension excludes original and near-identical original sequences. The main reference excludes detected motif homologs and source/\allowbreak{}query entries. These exclusions answer different design questions and limit different claims. Importantly, no chain-length cap was applied, and unknown truth was not silently removed from accuracy denominators.\par
+
+\subsection*{Why not remove every chain with incomplete side chains?}
+
+That would change cohort composition and might select an easier subset. The main comparison retains the targets using fixed flagged fallbacks. I report missingness and include an original-cohort complete-side-chain sensitivity, while acknowledging that fallback dilutes the side-chain contrast. A strict complete-case cohort and a fallback cohort answer different questions.\par
+
+\subsection*{Are the 64,602 records independent examples?}
+
+No. Chains and models can share entries, sequences and conformations. Entry-balanced reference weights prevent one multichain entry from dominating. Sequence clusters reduce replication among positives. Family-paired inference avoids using the number of searches as the test sample size. Dependence across different entries or families remains a limitation.\par
+
+\subsection*{Is your no-match an exhaustive negative?}
+
+No. It is a resolved outcome under the fixed top-k seed and vicinity heuristic. An unresolved budget outcome is different again. I can independently fit a known cognate to identify feasible correspondences that the heuristic failed to return.\par
+
+\subsection*{Why can a small LRMSD be wrong?}
+
+LRMSD optimizes geometry subject to the allowed labels, not the identity of the biologically cognate site. A different compatible arrangement can have a lower deviation. That is why ground truth is established independently and correspondence accuracy is separate from AUC and rarity.\par
+
+\subsection*{Why retain no-match mass in the reference distribution?}
+
+Removing it conditions on successful matching and changes the reference question. A motif that matches only a small fraction of the reference differs from one that matches almost everything, even if their conditional finite-score densities look similar. I explicitly distinguish the conditional KDE from the full-reference mixture.\par
+
+\subsection*{What does p=0.01 mean here?}
+
+It is a conservative empirical geometric-rarity rank under the specified weighted and filtered reference, with a plus-one adjustment. It does not mean a ninety-nine-percent chance of correct function. A small value can still accompany a wrong residue correspondence. I also report unknown-mass bounds and held-out calibration diagnostics.\par
+
+\subsection*{Does excluding the target chain prevent leakage?}
+
+Not sufficiently. The same entry can contain another nearly identical chain or model. I exclude the whole entry. Homolog removal and positive sequence clustering address additional forms of overlap, but do not guarantee complete independence or remove every remotely related protein.\par
+
+\subsection*{Why is an ordinary K–S test inappropriate for a sample versus the full reference?}
+
+They overlap, so the ordinary independent-two-sample assumption is violated; related chains introduce further dependence. I measure an exact finite-population CDF error and use entry-level random partitions versus their complements for the randomization diagnostic. Nonsignificance is not proof of equivalence.\par
+
+\subsection*{Your mean bootstrap interval excludes zero, but the signed-rank test is not significant. Is that an error?}
+
+Not necessarily. The percentile bootstrap describes the mean effect across resampled motifs, whereas the signed-rank procedure uses signs and ranks and has different assumptions. With twelve heterogeneous families, their decisions can differ. I disclose both, follow the declared rank-based test for its stated hypothesis, and do not switch to whichever analysis gives the preferred significance label.\par
+
+\subsection*{Did your modern library reproduce the original historical experiment?}
+
+It reproduces the method on a defined modern population. It does not recover the 2003 coordinates or the original 55,305-chain composition. Release-date stratification with current coordinates is only a composition analysis, and a larger library does not necessarily increase a CDF proportion.\par
+
+\subsection*{Did you demonstrate that side chains are useless?}
+
+No. I did not find the predicted general improvement for these fixed representations, tolerance and twelve motifs. Site-specific atom curation, different conformational models, missingness handling or a broader motif set could change the result. An insignificant test is not an equivalence test.\par
+
+\subsection*{Did Dual verify the proposal's exponential-cost argument?}
+
+No. Its practical median time ratio was about 1.13 in the selected benchmark. Typed-point binding and CA seeding constrain the search, so treating every doubled point as an independent branch does not describe this implementation. The selected length strata are 80–149, 150–299, 300–599 and 600–999 residues. The full reference includes longer chains, but this benchmark does not, which further limits the runtime claim. I report median and 95th-percentile times, paired ratios and unresolved outcomes; I do not time cache retrieval or infer a general asymptotic bound.\par
+
+\subsection*{What is the most important unfinished work?}
+
+Independent correspondence and catalytic-role curation. The representative-atom condition is not yet the manually audited functional-atom condition, the original cognate gold standard is missing, and the extended CDK cohort does not isolate the intended CDK2 conformational control. Larger-k, vicinity and tolerance sensitivities should then use fixed complete cohorts, not just selected failures.\par
+
+\clearpage
+
+\section*{Rehearsal checkpoints}\addcontentsline{toc}{section}{Rehearsal checkpoints}
+
+Practice answering the four grading questions for each dataset independently: original targets, modern reference, and extended candidates. For each, state the question, construction, inclusions/\allowbreak{}exclusions, measurement and limitation before the examiner has to ask.\par
+
+Reconstruct the three equations and the seed-to-augmentation loop from a blank board. Be able to explain the six-angstrom pair-distance window from two three-angstrom residuals. Be able to calculate that twelve motifs times seventy-three targets is 876, not 876 homolog pairs.\par
+
+Remember the high-value counts: 12 motifs, 71 source residues, 73 original homolog pairs; 27,636 entries, 64,602 chain/\allowbreak{}model records; 224 candidates, 150 main positives and 125 strict positives. The configuration values to volunteer are epsilon 3 Å, k=30 and vicinity 6 Å. Explain what each controls before reciting more decimals.\par
+
+If a peripheral number is forgotten, give the construction rule and distinguish a remembered approximate value from an exact one. Do not invent an answer. Never substitute “all PDB,” “true functional negative,” “historical reconstruction,” “exhaustive no-match,” or “CA is sufficient” for the narrower claims the design supports.\par
+
+The main script intentionally omits most secondary decimals. Complete result tables and original family identifiers are in the English course report and frozen configuration files for preparation. They are not notes to bring to the oral exam.\par
+
+\end{document}

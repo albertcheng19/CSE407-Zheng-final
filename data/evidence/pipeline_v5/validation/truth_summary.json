@@ -1,0 +1,19 @@
+{
+  "candidates": 224,
+  "chain_models": 389,
+  "sequence_truth_states": {
+    "unique": 181,
+    "msa_disagreement": 26,
+    "sequence_gap": 17
+  },
+  "chain_truth_states": {
+    "unique": 292,
+    "msa_disagreement": 44,
+    "coordinate_unavailable": 13,
+    "sequence_gap": 40
+  },
+  "canonical_mapping_match_chains": 389,
+  "MAFFT": "v7.505 (2022/Apr/10)",
+  "truth_policy": "two fixed family-MSA additions must agree; native CIF canonical index linked to frozen coordinate author residue identity; no structural-search fit used",
+  "representative_policy": "annotation quality, model1 first, entry ID and author chain; fixed before viewing search scores"
+}

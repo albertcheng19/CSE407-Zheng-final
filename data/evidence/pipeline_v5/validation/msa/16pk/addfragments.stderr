@@ -1,0 +1,64 @@
+nadd =  9
+npair =  3978
+nseq =  451
+nlen =  427
+use multipair, weighti=2.7!
+nadd = 9
+rescale = 1
+    0 / 442 (thread    0)  100 / 442 (thread    0)  200 / 442 (thread    1)  300 / 442 (thread    1)  400 / 442 (thread    0)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 9
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 442
+njobc = 443
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 9 (thread 1)                    STEP 1 / 9 (thread 0)                    cWARNING: negative branch length -0.164474, step 327-1
+cSTEP 2 / 9 (thread 1)                    WARNING: negative branch length -0.171340, step 272-0
+cSTEP 3 / 9 (thread 0)                    cSTEP 4 / 9 (thread 1)                    STEP 5 / 9 (thread 0)                    WARNING: negative branch length -0.102964, step 430-1
+cWARNING: negative branch length -0.169871, step 359-1
+cSTEP 6 / 9 (thread 1)                    STEP 7 / 9 (thread 0)                    cWARNING: negative branch length -0.125317, step 433-0
+cSTEP 8 / 9 (thread 0)                    WARNING: negative branch length -0.096329, step 435-0
+c
+
+Combining ..
+0 / 9 0 / 9   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 18 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,69 @@
+nadd =  13
+npair =  3783
+nseq =  304
+nlen =  555
+use multipair, weighti=2.7!
+nadd = 13
+rescale = 1
+    0 / 291 (thread    0)  100 / 291 (thread    0)  200 / 291 (thread    1)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+  290 / 291 (by thread   1) 
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 13
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 291
+njobc = 292
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 13 (thread 1)                    STEP 1 / 13 (thread 0)                    WARNING: negative branch length -0.153843, step 232-0
+cWARNING: negative branch length -0.280201, step 232-0
+cSTEP 2 / 13 (thread 0)                    WARNING: negative branch length -0.201713, step 271-1
+cSTEP 3 / 13 (thread 1)                    WARNING: negative branch length -0.297657, step 271-1
+cSTEP 4 / 13 (thread 0)                    WARNING: negative branch length -0.003327, step 271-1
+cSTEP 5 / 13 (thread 1)                    cSTEP 6 / 13 (thread 0)                    WARNING: negative branch length -0.447430, step 277-0
+cSTEP 7 / 13 (thread 1)                    WARNING: negative branch length -0.094281, step 214-0
+cSTEP 8 / 13 (thread 1)                    WARNING: negative branch length -0.211655, step 204-0
+cSTEP 9 / 13 (thread 0)                    WARNING: negative branch length -0.430031, step 290-0
+cSTEP 10 / 13 (thread 1)                    WARNING: negative branch length -0.006762, step 246-0
+cSTEP 11 / 13 (thread 1)                    cSTEP 12 / 13 (thread 1)                    WARNING: negative branch length -0.268335, step 208-0
+c
+
+Combining ..
+0 / 13 0 / 13   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 278 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

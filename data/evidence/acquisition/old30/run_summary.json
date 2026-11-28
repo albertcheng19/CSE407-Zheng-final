@@ -1,0 +1,18 @@
+{
+  "state": "complete",
+  "pid": 83572,
+  "selected_entries": 17553,
+  "processed": 17553,
+  "counts": {
+    "cached": 388,
+    "no_pdb_format": 432,
+    "ok": 16733
+  },
+  "bytes_on_disk": 2306247541,
+  "max_bytes": 10000000000.0,
+  "elapsed_seconds": 2070.3,
+  "resolution": 2.0,
+  "rfree": 0.25,
+  "identity": 30,
+  "seed": 0
+}

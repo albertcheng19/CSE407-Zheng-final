@@ -1,0 +1,83 @@
+{
+  "searches": 876,
+  "computed": 876,
+  "cache_hits": 0,
+  "metrics": [
+    {
+      "motif": "16pk",
+      "auc_lower": 1.0,
+      "auc_upper": 1.0,
+      "cognate": 1
+    },
+    {
+      "motif": "1bqk",
+      "auc_lower": 1.0,
+      "auc_upper": 1.0,
+      "cognate": 18
+    },
+    {
+      "motif": "1amk",
+      "auc_lower": 0.5555555555555556,
+      "auc_upper": 0.5555555555555556,
+      "cognate": 1
+    },
+    {
+      "motif": "1aky",
+      "auc_lower": 0.9882697947214076,
+      "auc_upper": 0.9882697947214076,
+      "cognate": 9
+    },
+    {
+      "motif": "1a6m",
+      "auc_lower": 0.8987179487179487,
+      "auc_upper": 0.8987179487179487,
+      "cognate": 10
+    },
+    {
+      "motif": "1a3k",
+      "auc_lower": 1.0,
+      "auc_upper": 1.0,
+      "cognate": 4
+    },
+    {
+      "motif": "1finA",
+      "auc_lower": 0.37142857142857144,
+      "auc_upper": 0.37142857142857144,
+      "cognate": 0
+    },
+    {
+      "motif": "1ukrA",
+      "auc_lower": 0.830952380952381,
+      "auc_upper": 0.830952380952381,
+      "cognate": 0
+    },
+    {
+      "motif": "3lzt",
+      "auc_lower": 1.0,
+      "auc_upper": 1.0,
+      "cognate": 9
+    },
+    {
+      "motif": "7a3hA",
+      "auc_lower": 0.7359154929577465,
+      "auc_upper": 0.7359154929577465,
+      "cognate": 0
+    },
+    {
+      "motif": "1juk",
+      "auc_lower": 0.971830985915493,
+      "auc_upper": 0.971830985915493,
+      "cognate": 1
+    },
+    {
+      "motif": "1f8eA",
+      "auc_lower": 0.4859154929577465,
+      "auc_upper": 0.4859154929577465,
+      "cognate": 0
+    }
+  ],
+  "macro_auc_lower": 0.8198821852672373,
+  "cognate": 53,
+  "mean_delta_auc_vs_CA": -0.08833639258162201,
+  "scope": "exploratory centroid-definition sensitivity; Gly/Ala with no beyond-CB atom and incomplete sidechains -> flagged CA; main SC condition remains including CB"
+}

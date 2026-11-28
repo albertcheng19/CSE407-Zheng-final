@@ -1,0 +1,17 @@
+{
+  "download_state": "complete",
+  "new_files": 10515,
+  "compressed_bytes": 1785841439,
+  "new_protein_chain_records": 25981,
+  "parse_errors": [],
+  "duplicate_existing_entry_ids": 0,
+  "duplicate_new_file_sha256": 0,
+  "download_counts": {
+    "ok": 10515,
+    "no_pdb_format": 676
+  },
+  "old_library_unchanged": true,
+  "combined_entry_files_if_integrated": 27636,
+  "combined_protein_chain_records_if_integrated": 64602,
+  "integration_status": "inventoried separately; not yet added to frozen experimental distributions"
+}

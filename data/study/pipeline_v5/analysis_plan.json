@@ -1,0 +1,45 @@
+{
+  "reference": "all 27636 files / 64602 chain-model records, all five frozen k30 models per motif; unknown mass retained",
+  "primary_extended_positive_status": [
+    "function_supported_EC",
+    "function_supported_name",
+    "broader_family_supported"
+  ],
+  "strict_function_positive_sensitivity": [
+    "function_supported_EC",
+    "function_supported_name"
+  ],
+  "hard_negative_status": [
+    "function_conflict"
+  ],
+  "uncertain_status": [
+    "sequence_homolog_function_unresolved",
+    "entity_sequence_mismatch",
+    "metadata_error"
+  ],
+  "primary_targets": "one annotation-first, model1-first, lexicographic entry/chain representative per unique sequence-family candidate; all candidate chains scored as reference units",
+  "positive_weights": "inverse count of accepted candidate sequences within each 70%-identity,80%-both-coverage cluster, normalized within family",
+  "primary_null": "motif sequence-homologs excluded, target and source entire entries excluded, remaining entries equal weight with chains equal within entry",
+  "inclusive_reference_sensitivity": "all chain-models equal; no files or chains discarded",
+  "primary_tests": [
+    "external motif-paired SC minus CA weighted AUC",
+    "release-date-stratum CA mean difference across motifs in entry-balanced CDF at 1.0 A"
+  ],
+  "primary_multiplicity": "Holm across the two primary new extension hypotheses; report raw and adjusted p",
+  "secondary_representations": [
+    "cb-ca",
+    "tip-ca",
+    "dual-ca"
+  ],
+  "secondary_multiplicity": "Holm across three comparisons, separate from primary tests",
+  "inference": "paired exact signed-rank over eligible motifs, zero/ties explicit; motif bootstrap 10000; no chain-level pseudo-replication",
+  "calibration": "two entry-disjoint deterministic folds, homolog exclusion; entry-balanced empirical rank upper p, no-match p=1; unknown p intervals; 5000 entry-cluster bootstrap intervals",
+  "calibration_alpha": [
+    0.01,
+    0.05,
+    0.001
+  ],
+  "rare_tail": "empirical resolution/uncertainty reported; smoothing does not manufacture tail information",
+  "date_split": "initial release <=2003-08-17 vs later, current frozen coordinates; retrospective composition contrast, not a recovered historical snapshot",
+  "KDE": "Gaussian SJ-DPI supplementary finite-match conditional density; ECDF and no-match/unknown masses primary"
+}

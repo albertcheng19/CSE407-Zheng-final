@@ -1,0 +1,15 @@
+name: cse407-match-augmentation
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - pip
+  - pip:
+      - numpy==2.4.6
+      - scipy==1.17.1
+      - gemmi==0.7.5
+      - biopython==1.88
+      - numba==0.65.1
+      - llvmlite==0.47.0
+      - matplotlib==3.9.4
+      - requests==2.33.1

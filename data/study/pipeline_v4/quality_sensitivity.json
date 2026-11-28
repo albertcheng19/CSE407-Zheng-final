@@ -1,0 +1,511 @@
+{
+  "cohort": "source motif nongly sidechains complete AND entire target chain nongly sidechains complete; eligibility independent of search results",
+  "eligible_selected_targets": 58,
+  "selected_targets_total": 73,
+  "metrics": [
+    {
+      "motif": "16pk",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "16pk",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "16pk",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "16pk",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "16pk",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "1bqk",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 15,
+      "NHP_n": 43,
+      "auc": 1.0
+    },
+    {
+      "motif": "1bqk",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 15,
+      "NHP_n": 43,
+      "auc": 1.0
+    },
+    {
+      "motif": "1bqk",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 15,
+      "NHP_n": 43,
+      "auc": 1.0
+    },
+    {
+      "motif": "1bqk",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 15,
+      "NHP_n": 43,
+      "auc": 1.0
+    },
+    {
+      "motif": "1bqk",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 15,
+      "NHP_n": 43,
+      "auc": 1.0
+    },
+    {
+      "motif": "1amk",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.9298245614035088
+    },
+    {
+      "motif": "1amk",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.8245614035087719
+    },
+    {
+      "motif": "1amk",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.8596491228070176
+    },
+    {
+      "motif": "1amk",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.6491228070175439
+    },
+    {
+      "motif": "1amk",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.9473684210526315
+    },
+    {
+      "motif": "1aky",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 9,
+      "NHP_n": 49,
+      "auc": 1.0
+    },
+    {
+      "motif": "1aky",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 9,
+      "NHP_n": 49,
+      "auc": 1.0
+    },
+    {
+      "motif": "1aky",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 9,
+      "NHP_n": 49,
+      "auc": 0.9909297052154195
+    },
+    {
+      "motif": "1aky",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 9,
+      "NHP_n": 49,
+      "auc": 0.9886621315192744
+    },
+    {
+      "motif": "1aky",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 9,
+      "NHP_n": 49,
+      "auc": 1.0
+    },
+    {
+      "motif": "1a6m",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 0.9791666666666666
+    },
+    {
+      "motif": "1a6m",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 0.925
+    },
+    {
+      "motif": "1a6m",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 0.9666666666666667
+    },
+    {
+      "motif": "1a6m",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 0.9104166666666667
+    },
+    {
+      "motif": "1a6m",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 1.0
+    },
+    {
+      "motif": "1a3k",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 1.0
+    },
+    {
+      "motif": "1a3k",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 1.0
+    },
+    {
+      "motif": "1a3k",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 1.0
+    },
+    {
+      "motif": "1a3k",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 1.0
+    },
+    {
+      "motif": "1a3k",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 1.0
+    },
+    {
+      "motif": "1finA",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 0.6848484848484848
+    },
+    {
+      "motif": "1finA",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 0.5818181818181818
+    },
+    {
+      "motif": "1finA",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 0.5575757575757576
+    },
+    {
+      "motif": "1finA",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 0.5515151515151515
+    },
+    {
+      "motif": "1finA",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 3,
+      "NHP_n": 55,
+      "auc": 1.0
+    },
+    {
+      "motif": "1ukrA",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 1.0
+    },
+    {
+      "motif": "1ukrA",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 1.0
+    },
+    {
+      "motif": "1ukrA",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 1.0
+    },
+    {
+      "motif": "1ukrA",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 0.48214285714285715
+    },
+    {
+      "motif": "1ukrA",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 0.5
+    },
+    {
+      "motif": "3lzt",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 1.0
+    },
+    {
+      "motif": "3lzt",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 1.0
+    },
+    {
+      "motif": "3lzt",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 1.0
+    },
+    {
+      "motif": "3lzt",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 0.9489583333333333
+    },
+    {
+      "motif": "3lzt",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 10,
+      "NHP_n": 48,
+      "auc": 0.95
+    },
+    {
+      "motif": "7a3hA",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 1.0
+    },
+    {
+      "motif": "7a3hA",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 1.0
+    },
+    {
+      "motif": "7a3hA",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 0.75
+    },
+    {
+      "motif": "7a3hA",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 0.75
+    },
+    {
+      "motif": "7a3hA",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 2,
+      "NHP_n": 56,
+      "auc": 0.5
+    },
+    {
+      "motif": "1juk",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "1juk",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "1juk",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "1juk",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "1juk",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 1.0
+    },
+    {
+      "motif": "1f8eA",
+      "representation": "ca",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.49122807017543857
+    },
+    {
+      "motif": "1f8eA",
+      "representation": "cb",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.4298245614035088
+    },
+    {
+      "motif": "1f8eA",
+      "representation": "sc",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.5
+    },
+    {
+      "motif": "1f8eA",
+      "representation": "tip",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.47368421052631576
+    },
+    {
+      "motif": "1f8eA",
+      "representation": "dual",
+      "source_complete_nongly": true,
+      "HP_n": 1,
+      "NHP_n": 57,
+      "auc": 0.5
+    }
+  ],
+  "paired_SC_CA": {
+    "motifs": [
+      "16pk",
+      "1bqk",
+      "1amk",
+      "1aky",
+      "1a6m",
+      "1a3k",
+      "1finA",
+      "1ukrA",
+      "3lzt",
+      "7a3hA",
+      "1juk",
+      "1f8eA"
+    ],
+    "n_motifs": 12,
+    "mean_delta_auc": -0.03835387756910313,
+    "bootstrap_95CI": [
+      -0.08646127940477093,
+      -0.002553382464096754
+    ],
+    "exact_signed_rank_p": 0.0625
+  },
+  "scope": "restricted complete-case sensitivity; changed family/target coverage, not a replacement for all-73 analysis; gly design fallback is not missing density"
+}

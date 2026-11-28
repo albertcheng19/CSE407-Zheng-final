@@ -1,0 +1,1247 @@
+[
+  {
+    "motif": "16pk",
+    "source": "eval:16pk/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "GLY",
+        "label": "G",
+        "number": 241,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "G"
+        ],
+        "source_index": 236
+      },
+      {
+        "author_order": 1,
+        "name": "ASP",
+        "label": "D",
+        "number": 316,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "D"
+        ],
+        "source_index": 311
+      },
+      {
+        "author_order": 2,
+        "name": "GLY",
+        "label": "G",
+        "number": 342,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "G"
+        ],
+        "source_index": 337
+      },
+      {
+        "author_order": 3,
+        "name": "GLU",
+        "label": "E",
+        "number": 345,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "E"
+        ],
+        "source_index": 340
+      },
+      {
+        "author_order": 4,
+        "name": "GLY",
+        "label": "G",
+        "number": 375,
+        "icode": "",
+        "rank": 4,
+        "allowed": [
+          "G",
+          "D"
+        ],
+        "source_index": 370
+      },
+      {
+        "author_order": 5,
+        "name": "GLY",
+        "label": "G",
+        "number": 376,
+        "icode": "",
+        "rank": 4,
+        "allowed": [
+          "G",
+          "I"
+        ],
+        "source_index": 371
+      }
+    ],
+    "minors": [
+      "1vpe",
+      "1php"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1bqk",
+    "source": "eval:1bqk/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "CYS",
+        "label": "C",
+        "number": 78,
+        "icode": "",
+        "rank": 8,
+        "allowed": [
+          "C",
+          "S"
+        ],
+        "source_index": 77
+      },
+      {
+        "author_order": 1,
+        "name": "PRO",
+        "label": "P",
+        "number": 80,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "P"
+        ],
+        "source_index": 79
+      },
+      {
+        "author_order": 2,
+        "name": "HIS",
+        "label": "H",
+        "number": 81,
+        "icode": "",
+        "rank": 8,
+        "allowed": [
+          "H",
+          "Y"
+        ],
+        "source_index": 80
+      },
+      {
+        "author_order": 3,
+        "name": "MET",
+        "label": "M",
+        "number": 86,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "M"
+        ],
+        "source_index": 85
+      }
+    ],
+    "minors": [
+      "8paz",
+      "1aaj",
+      "1aan",
+      "1ag6",
+      "1b3i",
+      "1baw",
+      "1bxa",
+      "1bxv",
+      "1paz",
+      "1pza",
+      "1pzb",
+      "1pzc",
+      "1zia",
+      "1zib",
+      "2plt",
+      "2rac",
+      "3paz",
+      "1aac"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1amk",
+    "source": "eval:1amk/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "GLU",
+        "label": "E",
+        "number": 167,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "E"
+        ],
+        "source_index": 166
+      },
+      {
+        "author_order": 1,
+        "name": "GLY",
+        "label": "G",
+        "number": 173,
+        "icode": "",
+        "rank": 3,
+        "allowed": [
+          "G",
+          "E"
+        ],
+        "source_index": 172
+      },
+      {
+        "author_order": 2,
+        "name": "GLY",
+        "label": "G",
+        "number": 211,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "G"
+        ],
+        "source_index": 210
+      },
+      {
+        "author_order": 3,
+        "name": "GLY",
+        "label": "G",
+        "number": 212,
+        "icode": "",
+        "rank": 2,
+        "allowed": [
+          "G",
+          "A"
+        ],
+        "source_index": 211
+      }
+    ],
+    "minors": [
+      "1tpe"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1aky",
+    "source": "eval:1aky/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "GLY",
+        "label": "G",
+        "number": 90,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "G"
+        ],
+        "source_index": 87
+      },
+      {
+        "author_order": 1,
+        "name": "PRO",
+        "label": "P",
+        "number": 92,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "P"
+        ],
+        "source_index": 89
+      },
+      {
+        "author_order": 2,
+        "name": "ARG",
+        "label": "R",
+        "number": 93,
+        "icode": "",
+        "rank": 4,
+        "allowed": [
+          "R",
+          "E"
+        ],
+        "source_index": 90
+      },
+      {
+        "author_order": 3,
+        "name": "GLN",
+        "label": "Q",
+        "number": 97,
+        "icode": "",
+        "rank": 35,
+        "allowed": [
+          "Q",
+          "N"
+        ],
+        "source_index": 94
+      }
+    ],
+    "minors": [
+      "5ukd",
+      "1qf9",
+      "1uke",
+      "1zin",
+      "1zio",
+      "1zip",
+      "2ak2",
+      "2ukd",
+      "3ukd",
+      "4ukd",
+      "1ak2"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1a6m",
+    "source": "eval:1a6m/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "THR",
+        "label": "T",
+        "number": 39,
+        "icode": "",
+        "rank": 73,
+        "allowed": [
+          "A",
+          "T",
+          "S",
+          "K",
+          "Y"
+        ],
+        "source_index": 38
+      },
+      {
+        "author_order": 1,
+        "name": "PHE",
+        "label": "F",
+        "number": 43,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "F"
+        ],
+        "source_index": 42
+      },
+      {
+        "author_order": 2,
+        "name": "VAL",
+        "label": "V",
+        "number": 68,
+        "icode": "",
+        "rank": 58,
+        "allowed": [
+          "V",
+          "I"
+        ],
+        "source_index": 67
+      },
+      {
+        "author_order": 3,
+        "name": "ALA",
+        "label": "A",
+        "number": 71,
+        "icode": "",
+        "rank": 91,
+        "allowed": [
+          "A",
+          "G",
+          "T",
+          "S",
+          "Q",
+          "K",
+          "R"
+        ],
+        "source_index": 70
+      }
+    ],
+    "minors": [
+      "1ymc",
+      "1dwr",
+      "1dws",
+      "1dwt",
+      "1m6c",
+      "1mbs",
+      "1mno",
+      "1mwd",
+      "1myg",
+      "1pmb",
+      "1wla",
+      "1ymb",
+      "1azi"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1a3k",
+    "source": "eval:1a3k/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "HIS",
+        "label": "H",
+        "number": 158,
+        "icode": "",
+        "rank": 68,
+        "allowed": [
+          "H",
+          "R",
+          "E",
+          "Q"
+        ],
+        "source_index": 44
+      },
+      {
+        "author_order": 1,
+        "name": "ASN",
+        "label": "N",
+        "number": 160,
+        "icode": "",
+        "rank": 68,
+        "allowed": [
+          "N",
+          "D",
+          "K",
+          "S",
+          "A",
+          "R",
+          "Q"
+        ],
+        "source_index": 46
+      },
+      {
+        "author_order": 2,
+        "name": "ARG",
+        "label": "R",
+        "number": 162,
+        "icode": "",
+        "rank": 44,
+        "allowed": [
+          "R",
+          "V",
+          "N",
+          "E",
+          "Y"
+        ],
+        "source_index": 48
+      },
+      {
+        "author_order": 3,
+        "name": "TRP",
+        "label": "W",
+        "number": 181,
+        "icode": "",
+        "rank": 21,
+        "allowed": [
+          "W",
+          "R"
+        ],
+        "source_index": 67
+      },
+      {
+        "author_order": 4,
+        "name": "GLU",
+        "label": "E",
+        "number": 184,
+        "icode": "",
+        "rank": 44,
+        "allowed": [
+          "E",
+          "S",
+          "Q",
+          "G"
+        ],
+        "source_index": 70
+      }
+    ],
+    "minors": [
+      "1slt",
+      "1sla",
+      "1slc",
+      "1qmj"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1finA",
+    "source": "eval:1fin/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "ASP",
+        "label": "D",
+        "number": 86,
+        "icode": "",
+        "rank": 196,
+        "allowed": [
+          "G",
+          "K",
+          "N",
+          "D",
+          "E",
+          "T",
+          "S",
+          "R",
+          "M",
+          "C"
+        ],
+        "source_index": 85
+      },
+      {
+        "author_order": 1,
+        "name": "LYS",
+        "label": "K",
+        "number": 129,
+        "icode": "",
+        "rank": 88,
+        "allowed": [
+          "K",
+          "S",
+          "R",
+          "A"
+        ],
+        "source_index": 128
+      },
+      {
+        "author_order": 2,
+        "name": "LEU",
+        "label": "L",
+        "number": 134,
+        "icode": "",
+        "rank": 146,
+        "allowed": [
+          "L",
+          "F",
+          "M",
+          "Y",
+          "A",
+          "V"
+        ],
+        "source_index": 133
+      },
+      {
+        "author_order": 3,
+        "name": "ASP",
+        "label": "D",
+        "number": 145,
+        "icode": "",
+        "rank": 84,
+        "allowed": [
+          "D",
+          "E",
+          "N"
+        ],
+        "source_index": 144
+      }
+    ],
+    "minors": [
+      "1hcl",
+      "1hck",
+      "1b38"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1ukrA",
+    "source": "eval:1ukr/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "ASP",
+        "label": "D",
+        "number": 37,
+        "icode": "",
+        "rank": 35,
+        "allowed": [
+          "D",
+          "N",
+          "G",
+          "L",
+          "M"
+        ],
+        "source_index": 34
+      },
+      {
+        "author_order": 1,
+        "name": "ALA",
+        "label": "A",
+        "number": 56,
+        "icode": "",
+        "rank": 53,
+        "allowed": [
+          "A",
+          "S",
+          "G",
+          "C",
+          "V",
+          "L",
+          "W"
+        ],
+        "source_index": 53
+      },
+      {
+        "author_order": 2,
+        "name": "TYR",
+        "label": "Y",
+        "number": 86,
+        "icode": "",
+        "rank": 39,
+        "allowed": [
+          "Y",
+          "N",
+          "H",
+          "F",
+          "W",
+          "T"
+        ],
+        "source_index": 83
+      },
+      {
+        "author_order": 3,
+        "name": "GLY",
+        "label": "G",
+        "number": 87,
+        "icode": "",
+        "rank": 28,
+        "allowed": [
+          "G",
+          "H",
+          "D",
+          "A",
+          "S",
+          "L",
+          "F",
+          "V",
+          "K"
+        ],
+        "source_index": 84
+      },
+      {
+        "author_order": 4,
+        "name": "TYR",
+        "label": "Y",
+        "number": 89,
+        "icode": "",
+        "rank": 66,
+        "allowed": [
+          "Y",
+          "L",
+          "W",
+          "G",
+          "Q",
+          "P"
+        ],
+        "source_index": 86
+      },
+      {
+        "author_order": 5,
+        "name": "SER",
+        "label": "S",
+        "number": 93,
+        "icode": "",
+        "rank": 44,
+        "allowed": [
+          "S",
+          "G",
+          "T",
+          "N",
+          "D",
+          "A"
+        ],
+        "source_index": 90
+      },
+      {
+        "author_order": 6,
+        "name": "SER",
+        "label": "S",
+        "number": 94,
+        "icode": "",
+        "rank": 47,
+        "allowed": [
+          "S",
+          "A",
+          "G",
+          "T",
+          "C",
+          "N",
+          "D",
+          "Q"
+        ],
+        "source_index": 91
+      },
+      {
+        "author_order": 7,
+        "name": "ARG",
+        "label": "R",
+        "number": 134,
+        "icode": "",
+        "rank": 19,
+        "allowed": [
+          "R",
+          "C"
+        ],
+        "source_index": 131
+      },
+      {
+        "author_order": 8,
+        "name": "TRP",
+        "label": "W",
+        "number": 172,
+        "icode": "",
+        "rank": 44,
+        "allowed": [
+          "W",
+          "F",
+          "Y",
+          "G"
+        ],
+        "source_index": 169
+      }
+    ],
+    "minors": [
+      "1xyn",
+      "1xnb",
+      "1yna"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "3lzt",
+    "source": "eval:3lzt/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "CYS",
+        "label": "C",
+        "number": 6,
+        "icode": "",
+        "rank": 42,
+        "allowed": [
+          "C",
+          "Q",
+          "Y"
+        ],
+        "source_index": 5
+      },
+      {
+        "author_order": 1,
+        "name": "GLU",
+        "label": "E",
+        "number": 35,
+        "icode": "",
+        "rank": 23,
+        "allowed": [
+          "T",
+          "I",
+          "S",
+          "E"
+        ],
+        "source_index": 34
+      },
+      {
+        "author_order": 2,
+        "name": "SER",
+        "label": "S",
+        "number": 36,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "S"
+        ],
+        "source_index": 35
+      },
+      {
+        "author_order": 3,
+        "name": "ALA",
+        "label": "A",
+        "number": 42,
+        "icode": "",
+        "rank": 31,
+        "allowed": [
+          "A",
+          "I",
+          "T",
+          "F",
+          "K",
+          "V"
+        ],
+        "source_index": 41
+      },
+      {
+        "author_order": 4,
+        "name": "ASP",
+        "label": "D",
+        "number": 52,
+        "icode": "",
+        "rank": 10,
+        "allowed": [
+          "E",
+          "D",
+          "N",
+          "G"
+        ],
+        "source_index": 51
+      },
+      {
+        "author_order": 5,
+        "name": "TYR",
+        "label": "Y",
+        "number": 53,
+        "icode": "",
+        "rank": 15,
+        "allowed": [
+          "Y",
+          "N",
+          "F",
+          "H",
+          "W"
+        ],
+        "source_index": 52
+      },
+      {
+        "author_order": 6,
+        "name": "ASN",
+        "label": "N",
+        "number": 59,
+        "icode": "",
+        "rank": 44,
+        "allowed": [
+          "N",
+          "S",
+          "R"
+        ],
+        "source_index": 58
+      },
+      {
+        "author_order": 7,
+        "name": "TRP",
+        "label": "W",
+        "number": 123,
+        "icode": "",
+        "rank": 42,
+        "allowed": [
+          "W",
+          "Y",
+          "F",
+          "K",
+          "G",
+          "L",
+          "R"
+        ],
+        "source_index": 122
+      }
+    ],
+    "minors": [
+      "2ihl",
+      "2lz2",
+      "1jhlA",
+      "1ghlA",
+      "1fbiX",
+      "1lz3",
+      "1hhl",
+      "1jug",
+      "2eql",
+      "1gd6A",
+      "1f6rA",
+      "1hfx"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "7a3hA",
+    "source": "eval:7a3h/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "ARG",
+        "label": "R",
+        "number": 163,
+        "icode": "",
+        "rank": 3,
+        "allowed": [
+          "R",
+          "Q"
+        ],
+        "source_index": 159
+      },
+      {
+        "author_order": 1,
+        "name": "LEU",
+        "label": "L",
+        "number": 190,
+        "icode": "",
+        "rank": 16,
+        "allowed": [
+          "I",
+          "V",
+          "L",
+          "A"
+        ],
+        "source_index": 186
+      },
+      {
+        "author_order": 2,
+        "name": "TYR",
+        "label": "Y",
+        "number": 202,
+        "icode": "",
+        "rank": 1,
+        "allowed": [
+          "Y"
+        ],
+        "source_index": 198
+      },
+      {
+        "author_order": 3,
+        "name": "HIS",
+        "label": "H",
+        "number": 206,
+        "icode": "",
+        "rank": 18,
+        "allowed": [
+          "H",
+          "D",
+          "N",
+          "V",
+          "G"
+        ],
+        "source_index": 202
+      },
+      {
+        "author_order": 4,
+        "name": "ARG",
+        "label": "R",
+        "number": 211,
+        "icode": "",
+        "rank": 31,
+        "allowed": [
+          "G",
+          "R",
+          "Q",
+          "K",
+          "M",
+          "F",
+          "L",
+          "N"
+        ],
+        "source_index": 207
+      },
+      {
+        "author_order": 5,
+        "name": "ALA",
+        "label": "A",
+        "number": 234,
+        "icode": "",
+        "rank": 30,
+        "allowed": [
+          "A",
+          "E",
+          "V",
+          "C",
+          "Y",
+          "T"
+        ],
+        "source_index": 230
+      },
+      {
+        "author_order": 6,
+        "name": "GLU",
+        "label": "E",
+        "number": 244,
+        "icode": "",
+        "rank": 31,
+        "allowed": [
+          "S",
+          "E",
+          "N",
+          "Q",
+          "K",
+          "M"
+        ],
+        "source_index": 240
+      },
+      {
+        "author_order": 7,
+        "name": "ARG",
+        "label": "R",
+        "number": 255,
+        "icode": "",
+        "rank": 33,
+        "allowed": [
+          "L",
+          "N",
+          "H",
+          "Y",
+          "E",
+          "K",
+          "R"
+        ],
+        "source_index": 251
+      }
+    ],
+    "minors": [
+      "1g01A",
+      "1egzA"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1juk",
+    "source": "eval:1juk/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "LYS",
+        "label": "K",
+        "number": 53,
+        "icode": "",
+        "rank": 74,
+        "allowed": [
+          "K",
+          "E",
+          "Q",
+          "Y",
+          "V"
+        ],
+        "source_index": 51
+      },
+      {
+        "author_order": 1,
+        "name": "ARG",
+        "label": "R",
+        "number": 54,
+        "icode": "",
+        "rank": 50,
+        "allowed": [
+          "R",
+          "K",
+          "S",
+          "N",
+          "G",
+          "P",
+          "Q",
+          "V"
+        ],
+        "source_index": 52
+      },
+      {
+        "author_order": 2,
+        "name": "SER",
+        "label": "S",
+        "number": 56,
+        "icode": "",
+        "rank": 25,
+        "allowed": [
+          "S",
+          "F",
+          "K"
+        ],
+        "source_index": 54
+      },
+      {
+        "author_order": 3,
+        "name": "PRO",
+        "label": "P",
+        "number": 57,
+        "icode": "",
+        "rank": 28,
+        "allowed": [
+          "P",
+          "D",
+          "Y"
+        ],
+        "source_index": 55
+      },
+      {
+        "author_order": 4,
+        "name": "PHE",
+        "label": "F",
+        "number": 89,
+        "icode": "",
+        "rank": 2,
+        "allowed": [
+          "F",
+          "T"
+        ],
+        "source_index": 87
+      },
+      {
+        "author_order": 5,
+        "name": "LEU",
+        "label": "L",
+        "number": 184,
+        "icode": "",
+        "rank": 30,
+        "allowed": [
+          "L",
+          "I",
+          "F",
+          "Y"
+        ],
+        "source_index": 182
+      }
+    ],
+    "minors": [
+      "1j5tA",
+      "1i4nA"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  },
+  {
+    "motif": "1f8eA",
+    "source": "eval:1f8e/model1/chain1:A",
+    "residues": [
+      {
+        "author_order": 0,
+        "name": "ILE",
+        "label": "I",
+        "number": 108,
+        "icode": "",
+        "rank": 7,
+        "allowed": [
+          "I",
+          "L",
+          "F"
+        ],
+        "source_index": 26
+      },
+      {
+        "author_order": 1,
+        "name": "GLU",
+        "label": "E",
+        "number": 110,
+        "icode": "",
+        "rank": 5,
+        "allowed": [
+          "S",
+          "A",
+          "E"
+        ],
+        "source_index": 28
+      },
+      {
+        "author_order": 2,
+        "name": "SER",
+        "label": "S",
+        "number": 112,
+        "icode": "",
+        "rank": 8,
+        "allowed": [
+          "G",
+          "K",
+          "S",
+          "A",
+          "E"
+        ],
+        "source_index": 30
+      },
+      {
+        "author_order": 3,
+        "name": "GLY",
+        "label": "G",
+        "number": 137,
+        "icode": "",
+        "rank": 56,
+        "allowed": [
+          "G",
+          "E",
+          "Y"
+        ],
+        "source_index": 55
+      },
+      {
+        "author_order": 4,
+        "name": "THR",
+        "label": "T",
+        "number": 139,
+        "icode": "",
+        "rank": 5,
+        "allowed": [
+          "L",
+          "T",
+          "A"
+        ],
+        "source_index": 57
+      },
+      {
+        "author_order": 5,
+        "name": "SER",
+        "label": "S",
+        "number": 145,
+        "icode": "",
+        "rank": 8,
+        "allowed": [
+          "S",
+          "A",
+          "Y"
+        ],
+        "source_index": 63
+      },
+      {
+        "author_order": 6,
+        "name": "GLY",
+        "label": "G",
+        "number": 147,
+        "icode": "",
+        "rank": 64,
+        "allowed": [
+          "G",
+          "N",
+          "D",
+          "S"
+        ],
+        "source_index": 65
+      },
+      {
+        "author_order": 7,
+        "name": "THR",
+        "label": "T",
+        "number": 168,
+        "icode": "",
+        "rank": 9,
+        "allowed": [
+          "P",
+          "V",
+          "A",
+          "L",
+          "T"
+        ],
+        "source_index": 86
+      },
+      {
+        "author_order": 8,
+        "name": "VAL",
+        "label": "V",
+        "number": 169,
+        "icode": "",
+        "rank": 30,
+        "allowed": [
+          "Y",
+          "G",
+          "A",
+          "V",
+          "S",
+          "E"
+        ],
+        "source_index": 87
+      }
+    ],
+    "minors": [
+      "1nn2",
+      "1nsbA"
+    ],
+    "source_url": "https://www.cse.lehigh.edu/~chen/papers/PSB2005/",
+    "source_sha256": "882e5ea890f81b8aaa9520265edb8deab3e7ca52c3d3d6f0f8629da7a3fd5f0e"
+  }
+]

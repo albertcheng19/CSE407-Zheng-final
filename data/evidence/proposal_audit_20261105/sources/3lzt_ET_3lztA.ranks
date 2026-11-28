@@ -1,0 +1,149 @@
+
+% Note: in this file % is a comment sign.% etc version Jan2010.
+% File produced on Tue Oct  6 21:07:53 2015
+% The command line was: wetc -p 3lztA.msf -x query_3lztA query_3lztA.pdb -c -realval -o ET_3lztA -m blosum62 
+
+
+%
+%
+%	 Column details:
+%
+% alignment# is the alignment position in the MSA. 
+% residue# is the residue position in the query protein. 
+% type is the one letter amino acid name in the query protein. 
+% coverage is the relative importance position for each residue. Low coverage implies evolutionary importance.
+% variability shows the residue variation in the column of the MSA. 
+% Evolutionary scores for residues are calculated with rvET method. Low score implies evolutionary importance.
+% Mihalek I, Res I, Lichtarge O. (2004). A Family of Evolution-Entropy Hybrid Methods for Ranking of Protein Residues by Importance. J. Mol. Bio. 336(5): 1265-82.
+%
+%	 RESIDUE RANKS: 
+% alignment#  residue#   AA type  coverage              variability       Score(rvET)   
+        17        1          K   0.56589   18         TYRKLIEMASPFGN.VCQ     53.56
+        18        2          V   0.86822   18         DSETFIVQWLPRK.MHGY     77.31
+        19        3          F   0.55039   14             QSMFYALIWN.VKR     53.03
+        20        4          G   0.93798   17          KSNTYERGDAHQP.MLI     84.15
+        21        5          R   0.30233   15            RYKPWCQSH.EIFDN     30.88
+        22        6          C   0.06977    7                    VCTYGQ.      6.92
+        23        7          E   0.68217   15            NDSEQAKVTR.GPFL     60.21
+        24        8          L   0.18605    9                  IVLAFTW.R     21.98
+        25        9          A   0.24031   15            AGSINTHYFPCV.LM     26.82
+        26       10          A   0.83721   17          SKQEPHRDNMAVTLI.G     72.29
+        27       11          A   0.66667   15            ASTEVMDIKRLQN.G     59.38
+        30       12          M   0.12403    8                   .LFIMPTK     16.50
+        31       13          K   0.67442   17          .YVIKRNEQHTSADLFM     59.41
+        32       14          R   0.96124   19        .TVSKNAEDRQLHMGIFYW     93.51
+        33       15          H   1.00000   16           .NHERDKAFVYGQSLM     96.76
+        34       16          G   1.00000    8                   .GAEDNSH     96.76
+        35       17          L   0.74419   19        CRSQKLMVI.FGNTAHEYD     65.58
+        36       18          D   0.47287   15            SYAHLFDENKGP.MQ     45.84
+        37       19          N   0.49612   16           QKGDRY.HNSAECVLT     48.70
+        38       20          Y   0.51163   12               YFVIQHLA.KMT     49.94
+        40       21          R   0.77519   18         GSANQE.RKLDWVHYPCT     67.14
+        41       22          G   0.48837   18         GKR.DNHQSLFEYAIPMT     48.11
+        42       23          Y   0.86047   18         WSGDTAIFVENYH.KRPQ     75.48
+        43       24          S   0.69767   18         SDIETHPAQNG.RKFYLV     61.93
+        44       25          L   0.46512   12               QIVALM.TFYHS     45.80
+        45       26          G   0.60465   15            RGPHYAENSLK.TDQ     56.54
+        46       27          N   0.38760   17          CSKDRNE.AHTLYMIQV     41.58
+        47       28          W   0.09302    7                    CLWMF.Y     11.09
+        48       29          V   0.37209    8                   QLVAIMT.     39.14
+        49       30          C   0.04651    6                     CSFTK.      4.02
+        50       31          A   0.13178    9                  ILMVTNAD.     16.85
+        51       32          A   0.31783    9                  VATMLISD.     31.93
+        52       33          K   0.63566   15            QNEFYKHRDSMI.AT     57.83
+        53       34          F   0.40310   16           HAYFQVWGKELSNTR.     42.07
+        54       35          E   0.16279   11                ESAITMVQLG.     20.66
+        55       36          S   0.05426    5                      SRI.A      4.09
+        56       37          N   0.75969   14             DGKSATNRHQLEY.     65.96
+        57       38          F   0.39535   10                 GFLYRKMA.S     41.69
+        59       39          N   0.41860   12               NDRESKTH.YFQ     43.68
+        60       40          T   0.14729    9                  SLATPI.YV     18.81
+        61       41          Q   0.94574   17          HNFTAQREKGSMVDCYW     88.22
+        62       42          A   0.24806    9                  AKITLFVDR     27.34
+        63       43          T   0.82171   15            IAHTLKEVMQFYRS.     71.82
+        70       44          N   0.43411   16           LN.GVAIDHYSKTRMQ     45.07
+        71       45          R   0.79845   20       .EYSNDQKHTVIGFRALPMW     67.51
+        75       46          N   0.65891   19        RQTVYNDKHELPSIFMGA.     58.74
+        76       47          T   0.54264   16           NEH.IASPLTVKDRGQ     52.82
+        78       48          D   0.53488   16           DRGNKHS.QEYPALMI     52.81
+        79       49          G   0.41085   16           GESNDKRHL.QYAFWT     43.56
+        80       50          S   0.25581   12               KSGNHFYQARVT     27.64
+        81       51          T   0.55814   17          VYRASDTQKIFN.GHLE     53.16
+        82       52          D   0.15504   13              DRSENGQAYFKT.     19.81
+        83       53          Y   0.21705    9                  VIYHFNSLW     25.02
+        84       54          G   0.03876    3                        GAE      2.91
+        85       55          I   0.13953    3                        LIM     18.47
+        86       56          L   0.07752    4                       WFYL      8.17
+        87       57          Q   0.03101    2                         QE      1.86
+        88       58          I   0.11628    6                     IVLMTF     12.06
+        89       59          N   0.17054    8                   DNSRPGQT     21.27
+        93       60          S   0.35659    9                  SDVRNGTEQ     36.15
+        94       61          R   0.62791   19        VQGYKNRTHPDSAFLE.MI     57.62
+        95       62          W   0.45736   18         NEWYGLHDFIVMKRTA.Q     45.70
+        96       63          W   0.08527    8                   WHN.FYTG      9.85
+        99       64          C   0.00775    1                          C      1.00
+       104       65          N   0.22481   15            .GDAVKERSNYQHLT     26.02
+       105       66          D   0.33333   13              .DPAESNLKRHTQ     33.79
+       106       67          G   0.31008   15            .NRQKESDTGHYALP     31.14
+       107       68          R   0.34884   16           .GNDSQETKRYFLHIV     34.58
+       108       69          T   0.57364   19        .PGRTENIFVKQDASLHYM     53.56
+       109       70          P   0.59690   18         .QREDPVLSKTHYWANGI     56.00
+       110       71          G   0.76744   18         .IKPGVQHENSYDRFAWT     66.17
+       111       72          S   0.73643   17          .DTSAEGHVQPKRYNIF     65.54
+       112       73          R   0.84496   17          .DKYVNRESAPTLQWIG     72.44
+       124       74          N   0.23256   14             NSTKDGEVYF.WAH     26.59
+       125       75          L   0.80620   18         GLSATVIERQMWPFNHKD     69.30
+       126       76          C   0.01550    2                         GC      1.03
+       127       77          N   0.81395   12               RNKGQDHSAPEF     70.91
+       128       78          I   0.50388   12               AVHITMLEKYDS     49.51
+       129       79          P   0.72093   17          PSLAHYQDENTMKRIVG     64.03
+       138       80          C   0.02326    3                        CH.      1.86
+       140       81          S   0.64341   15            .GTSDEIQNHRKALY     58.29
+       141       82          A   0.78295   15            .KDNEATGISVQHRL     67.26
+       142       83          L   0.29457   11                .MFYLKIRDVW     29.74
+       144       84          L   0.52713   15            .IELVRMQACGTHSK     51.38
+       145       85          S   0.61240   14             .DNSCAKRTLVGEQ     56.72
+       147       86          S   0.42636   15            .DSTNEPIRHAVYKG     44.50
+       150       87          D   0.37984   12               DQSNYERWGTHL     39.29
+       151       88          I   0.20930    9                  VFLIEWTPQ     24.04
+       152       89          T   0.87597   15            GNTSVEADRFKQLIY     77.45
+       153       90          A   0.44186   17          SDPTAENHKQRVMIGYL     45.37
+       154       91          S   0.28682   12               NDSAMLTHYIGW     29.27
+       160       92          V   0.44961   14             LVIAKMSDT.ECGF     45.47
+       161       93          N   1.00000   18         NRTQSKVAEMIHL.CDGY     96.76
+       162       94          C   0.06202    8                   CRTLP.IS      5.21
+       164       95          A   0.26357   11                AWMVITEL.GS     27.69
+       165       96          K   0.51938   16           KIRMQEWFDSHL.VYN     50.60
+       166       97          K   0.72868   15            QKTSAIRELHNYMFV     64.18
+       167       98          I   0.27907   10                 IVLGSPTFMR     28.24
+       168       99          V   0.70543   18         YWLIVRDSATCMGF.KQH     62.04
+       171      100          S   0.89922   16           QSA.RKEDNGTYILHM     80.73
+       172      101          D   0.58915   20       WK.EQLRINSDVYTGMACFH     55.65
+       173      102          G   1.00000   13              .HSPTRKDLGAEQ     96.76
+       174      103          N   0.65116   19        .YGSEQKVNHLRDCFAITM     58.47
+       182      104          G   0.19380   13              GRN.SVEDKFQTA     22.66
+       189      105          M   0.20155   11                GF.ILMYSVRW     22.72
+       190      106          N   0.89147   18         NS.ATDGKRLMQHECPFY     79.24
+       191      107          A   0.34109   17          NSY.HADTEIGVPQKRM     33.92
+       193      108          W   0.10853   11                WFRP.YSGIMC     11.83
+       203      109          V   0.62016   18         SRPYEKL.VGITADNQMH     57.46
+       204      110          A   0.36434   14             ALEG.PVRITSDMK     37.87
+       205      111          W   0.17829   11                WYH.FPESVML     21.72
+       206      112          R   0.95349   18         SVAGKQEN.TRLIDMYPH     88.85
+       208      113          N   0.92248   19        .NADPTRSELHGKQMICYV     81.90
+       221      114          R   0.79070   19        TNRQKFLMIAHYS.CDVGE     67.27
+       222      115          C   0.10078   13              CNTGSPLAM.VEY     11.39
+       223      116          K   0.93023   18         GSRKAILTHEQPVWY.DN     82.89
+       224      117          G   0.71318   18         AGSEKDN.PFLYHTVRQI     62.64
+       227      118          T   0.68992   19        CK.HDNQRAMSLYVFTPEG     60.28
+       228      119          D   0.88372   19        GY.DLNHVPAETQRKSWFI     78.68
+       229      120          V   0.32558   17          CL.VDERAFMISQNTGK     32.60
+       236      121          Q   1.00000   15            .VDGSTNEFRAHKQI     96.76
+       239      122          A   0.85271   20       .ASRQEFDPHGNYKILTMWV     73.08
+       240      123          W   0.48062   19        .YFWSLVHTPIAEDQNMRK     47.75
+       241      124          I   0.75194   20       .LIKRNVYQHMTSFPACEGD     65.88
+       242      125          R   0.58140   18         .QSDAEYTKRCGLVNPFH     53.97
+       243      126          G   0.90698   20       .GEKDRPSMQIVLNHWTAFY     81.07
+       248      127          C   0.27132   17          C.HRVQGITFNLPASYD     28.00
+       249      128          R   0.82946   20       G.PSTELKWNDRHAVFIMCY     72.09
+       250      129          L   0.91473   20       G.LYVNKDEACSTFMRIQPH     81.73

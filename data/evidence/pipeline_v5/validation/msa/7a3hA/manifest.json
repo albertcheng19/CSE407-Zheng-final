@@ -1,0 +1,10 @@
+{
+  "key": "dc3f96b5863a83483ce1103f7bbe5c64617ddf54bc0ab01e61413772b7d30896",
+  "version": "v7.505 (2022/Apr/10)",
+  "outputs": {
+    "add.fasta.map": "933ed291ab70e7b7e3d50c8e16294fd678ce6b7b3598bd45273ae77a10d85d2a",
+    "add_alignment.fasta": "e4ce9974b421ee6f9aee80e799d6356f5ac3b70a2488a623e97378c530a39ae9",
+    "addfragments.fasta.map": "ba843a1954c32e393b5cef9a4619bb12ed27daefbd62aa522f8d0cfd48a56caa",
+    "addfragments_alignment.fasta": "7e956493029149ab2933ecfd6624afcbbecabdf2c51b765748864138fca34e86"
+  }
+}

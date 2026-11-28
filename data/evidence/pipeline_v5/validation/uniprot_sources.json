@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/Q83467.json",
+    "path": "D:\\autobiobench\\mycourseproject\\pipeline_v5\\validation\\uniprot\\Q83467.json",
+    "sha256": "eabefbf7c5a6d0b6e9ffda550b13beff8cda29374db5c6421469b97c3bda5ef3",
+    "bytes": 10622
+  },
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/Q8TCE9.json",
+    "path": "D:\\autobiobench\\mycourseproject\\pipeline_v5\\validation\\uniprot\\Q8TCE9.json",
+    "sha256": "d6606d424f7cf46aec7a3359505e3e4b6a23f6e02e09ea03c512ec1c548a6fd5",
+    "bytes": 36187
+  },
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/A0A2P1GNT2.json",
+    "path": "D:\\autobiobench\\mycourseproject\\pipeline_v5\\validation\\uniprot\\A0A2P1GNT2.json",
+    "sha256": "094cd763d1500b0cb25d29d08e2e4c678a101de9bc1d1611ea423d0bcb3ca4c8",
+    "bytes": 16270
+  },
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/O62305.json",
+    "path": "D:\\autobiobench\\mycourseproject\\pipeline_v5\\validation\\uniprot\\O62305.json",
+    "sha256": "7065b9e677197a59d8a53171df342155abdcb98cfd3ed79b78a721f82023d857",
+    "bytes": 80313
+  },
+  {
+    "url": "https://rest.uniprot.org/uniprotkb/E9NSK2.json",
+    "path": "D:\\autobiobench\\mycourseproject\\pipeline_v5\\validation\\uniprot\\E9NSK2.json",
+    "sha256": "3145f2b62d18a360e7d2a0640fbe6bc6259b0f5e3ef6cb7238f31e59fb433dcd",
+    "bytes": 7856
+  }
+]

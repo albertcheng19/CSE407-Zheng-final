@@ -1,0 +1,60 @@
+nadd = 75
+nthread = 2
+nthreadpair = 2
+nthreadtb = 2
+ppenalty_ex = 0
+stacksize: 8192 kb
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+
+There are 1 ambiguous characters.
+    1 / 543 (thread    0)  101 / 543 (thread    0)  201 / 543 (thread    1)  301 / 543 (thread    0)  401 / 543 (thread    0)  501 / 543 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 543   10 / 543   20 / 543   30 / 543   40 / 543   50 / 543   60 / 543   70 / 543   80 / 543   90 / 543  100 / 543  110 / 543  120 / 543  130 / 543  140 / 543  150 / 543  160 / 543  170 / 543  180 / 543  190 / 543  200 / 543  210 / 543  220 / 543  230 / 543  240 / 543  250 / 543  260 / 543  270 / 543  280 / 543  290 / 543  300 / 543  310 / 543  320 / 543  330 / 543  340 / 543  350 / 543  360 / 543  370 / 543  380 / 543  390 / 543  400 / 543  410 / 543  420 / 543  430 / 543  440 / 543  450 / 543  460 / 543  470 / 543  480 / 543  490 / 543  500 / 543  510 / 543  520 / 543  530 / 543  540 / 543
+done.
+
+Progressive alignment 1/2... 
+STEP     1 / 542  fSTEP     4 / 542  fSTEP     5 / 542  fSTEP     7 / 542  fSTEP     8 / 542  fSTEP     9 / 542  fSTEP    10 / 542  fSTEP    11 / 542  fSTEP    12 / 542  fSTEP    13 / 542  fSTEP    14 / 542  fSTEP    15 / 542  fSTEP    16 / 542  fSTEP    17 / 542  fSTEP    18 / 542  fSTEP    20 / 542  fSTEP    21 / 542  fSTEP    23 / 542  fSTEP    25 / 542  fSTEP    26 / 542  fSTEP    27 / 542  fSTEP    28 / 542  fSTEP    29 / 542  fSTEP    41 / 542  fSTEP    43 / 542  fSTEP    47 / 542  fSTEP    53 / 542  fSTEP    54 / 542  fSTEP    89 / 542  fSTEP   158 / 542  fSTEP   254 / 542  fSTEP   274 / 542  fSTEP   289 / 542  fSTEP   361 / 542  fSTEP   370 / 542  fSTEP   375 / 542  fSTEP   425 / 542  fSTEP   470 / 542  f
+Reallocating..done. *alloclen = 2638
+
+done.
+
+Making a distance matrix from msa.. 
+    0 / 543 (thread    0)  100 / 543 (thread    1)  200 / 543 (thread    1)  300 / 543 (thread    1)  400 / 543 (thread    0)  500 / 543 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 543   10 / 543   20 / 543   30 / 543   40 / 543   50 / 543   60 / 543   70 / 543   80 / 543   90 / 543  100 / 543  110 / 543  120 / 543  130 / 543  140 / 543  150 / 543  160 / 543  170 / 543  180 / 543  190 / 543  200 / 543  210 / 543  220 / 543  230 / 543  240 / 543  250 / 543  260 / 543  270 / 543  280 / 543  290 / 543  300 / 543  310 / 543  320 / 543  330 / 543  340 / 543  350 / 543  360 / 543  370 / 543  380 / 543  390 / 543  400 / 543  410 / 543  420 / 543  430 / 543  440 / 543  450 / 543  460 / 543  470 / 543  480 / 543  490 / 543  500 / 543  510 / 543  520 / 543  530 / 543  540 / 543
+done.
+
+Progressive alignment 2/2... 
+STEP     3 / 542  fSTEP     4 / 542  fSTEP     5 / 542  fSTEP     6 / 542  fSTEP     7 / 542  fSTEP     9 / 542  fSTEP    10 / 542  fSTEP    11 / 542  fSTEP    12 / 542  fSTEP    13 / 542  fSTEP    14 / 542  fSTEP    16 / 542  fSTEP    18 / 542  fSTEP    19 / 542  fSTEP    20 / 542  fSTEP    21 / 542  fSTEP    23 / 542  fSTEP    25 / 542  fSTEP    26 / 542  fSTEP    28 / 542  fSTEP    29 / 542  fSTEP    31 / 542  fSTEP    32 / 542  fSTEP    42 / 542  fSTEP    45 / 542  fSTEP    52 / 542  fSTEP    65 / 542  fSTEP    87 / 542  fSTEP   170 / 542  fSTEP   215 / 542  fSTEP   248 / 542  fSTEP   257 / 542  fSTEP   302 / 542  fSTEP   324 / 542  fSTEP   350 / 542  fSTEP   379 / 542  fSTEP   384 / 542  fSTEP   471 / 542  fSTEP   485 / 542  f
+Reallocating..done. *alloclen = 2537
+
+done.
+
+disttbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 640 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,48 @@
+{
+  "representations": [
+    "ca",
+    "cb",
+    "sc",
+    "tip",
+    "dual"
+  ],
+  "parameters": {
+    "epsilon": 3.0,
+    "k": 30,
+    "vicinity": 6.0,
+    "first_nodes": 50000,
+    "retry_nodes": 2000000,
+    "first_seconds": 5.0,
+    "retry_seconds": 30.0
+  },
+  "primary": "sc-ca, same original author sites/allowed labels/ranks/targets",
+  "secondary": "cb-ca, tip-ca, dual-ca; Holm adjustment across three",
+  "tip_atoms": {
+    "A": "CB",
+    "R": "CZ",
+    "N": "OD1",
+    "D": "OD1",
+    "C": "SG",
+    "Q": "OE1",
+    "E": "OE1",
+    "G": "CA",
+    "H": "NE2",
+    "I": "CD1",
+    "L": "CD1",
+    "K": "NZ",
+    "M": "SD",
+    "F": "CZ",
+    "P": "CG",
+    "S": "OG",
+    "T": "OG1",
+    "W": "NE1",
+    "Y": "OH",
+    "V": "CG1"
+  },
+  "tip_scope": "fixed chemical representative atom approximation to functional-atom condition; not site-specific curated catalysis",
+  "dual": "first 3 distinct ranked residues use CA seeds; add their SC points then other CA/SC pairs in rank order; residue binding and typed points",
+  "truth": "scored separately; pairwise baseline and independent family-MSA consensus both saved",
+  "rank_ties": "preserve author supplemental list order",
+  "environment": "neuroai numerical versions guarded by v3_environment",
+  "scope": "same original 73 structures; exploratory revised analysis, not an independent validation set"
+}

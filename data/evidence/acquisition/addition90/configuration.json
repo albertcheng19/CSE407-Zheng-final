@@ -1,0 +1,10 @@
+{
+  "resolution": 2,
+  "rfree": 0.25,
+  "identity": 90,
+  "max_gb": 7.5,
+  "workers": 8,
+  "seed": 20261105,
+  "deduplication": "existing entry IDs across old PDB subset and project mmCIF; exact compressed file SHA256",
+  "source": "RCSB; legacy PDB only; missing legacy format logged; all-chain integration is a later separate stage"
+}

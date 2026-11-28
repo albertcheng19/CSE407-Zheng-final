@@ -1,0 +1,54 @@
+nadd = 13
+nthread = 2
+nthreadpair = 2
+nthreadtb = 2
+ppenalty_ex = 0
+stacksize: 8192 kb
+rescale = 1
+Gap Penalty = -1.53, +0.00, +0.00
+
+
+
+Making a distance matrix ..
+    1 / 304 (thread    0)  101 / 304 (thread    1)  201 / 304 (thread    1)  301 / 304 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=0) ... 
+    0 / 304   10 / 304   20 / 304   30 / 304   40 / 304   50 / 304   60 / 304   70 / 304   80 / 304   90 / 304  100 / 304  110 / 304  120 / 304  130 / 304  140 / 304  150 / 304  160 / 304  170 / 304  180 / 304  190 / 304  200 / 304  210 / 304  220 / 304  230 / 304  240 / 304  250 / 304  260 / 304  270 / 304  280 / 304  290 / 304  300 / 304
+done.
+
+Progressive alignment 1/2... 
+STEP    11 / 303  fSTEP    17 / 303  fSTEP    54 / 303  fSTEP    62 / 303  fSTEP    64 / 303  fSTEP    69 / 303  fSTEP   157 / 303  fSTEP   188 / 303  fSTEP   193 / 303  fSTEP   194 / 303  fSTEP   205 / 303  fSTEP   208 / 303  fSTEP   293 / 303  f
+done.
+
+Making a distance matrix from msa.. 
+    0 / 304 (thread    0)  100 / 304 (thread    1)  200 / 304 (thread    0)  300 / 304 (thread    0)
+done.
+
+Constructing a UPGMA tree (efffree=1) ... 
+    0 / 304   10 / 304   20 / 304   30 / 304   40 / 304   50 / 304   60 / 304   70 / 304   80 / 304   90 / 304  100 / 304  110 / 304  120 / 304  130 / 304  140 / 304  150 / 304  160 / 304  170 / 304  180 / 304  190 / 304  200 / 304  210 / 304  220 / 304  230 / 304  240 / 304  250 / 304  260 / 304  270 / 304  280 / 304  290 / 304  300 / 304
+done.
+
+Progressive alignment 2/2... 
+STEP    70 / 303  fSTEP    72 / 303  fSTEP    94 / 303  fSTEP   106 / 303  fSTEP   115 / 303  fSTEP   127 / 303  fSTEP   168 / 303  fSTEP   187 / 303  fSTEP   192 / 303  fSTEP   195 / 303  fSTEP   201 / 303  fSTEP   212 / 303  fSTEP   285 / 303  f
+done.
+
+disttbfast (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, -0.00, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 235 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ FFT-NS-2 (Fast but rough)
+ Progressive method (guide trees were built 2 times.)
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

@@ -1,0 +1,58 @@
+nadd =  11
+npair =  4741
+nseq =  442
+nlen =  136
+use multipair, weighti=2.7!
+nadd = 11
+rescale = 1
+    0 / 431 (thread    0)  100 / 431 (thread    0)  200 / 431 (thread    0)  300 / 431 (thread    0)  400 / 431 (thread    1)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+  430 / 431 (by thread   1) 
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 11
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 431
+njobc = 432
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 11 (thread 1)                    STEP 1 / 11 (thread 0)                    ccSTEP 2 / 11 (thread 0)                    WARNING: negative branch length -0.239154, step 312-0
+cSTEP 3 / 11 (thread 1)                    cSTEP 4 / 11 (thread 0)                    cSTEP 5 / 11 (thread 0)                    cSTEP 6 / 11 (thread 1)                    STEP 7 / 11 (thread 0)                    WARNING: negative branch length -0.356751, step 384-1
+cWARNING: negative branch length -0.317210, step 380-1
+cSTEP 8 / 11 (thread 0)                    cSTEP 9 / 11 (thread 0)                    cSTEP 10 / 11 (thread 0)                    c
+
+Combining ..
+0 / 11 0 / 11   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+

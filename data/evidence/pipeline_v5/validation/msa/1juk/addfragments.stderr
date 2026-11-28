@@ -1,0 +1,64 @@
+nadd =  8
+npair =  3504
+nseq =  446
+nlen =  272
+use multipair, weighti=2.7!
+nadd = 8
+rescale = 1
+    0 / 438 (thread    0)  100 / 438 (thread    1)  200 / 438 (thread    1)  300 / 438 (thread    1)  400 / 438 (thread    0)dndpre (aa) Version 7.505
+alg=X, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+rescale = 1
+All-to-all alignment.
+
+
+##### writing hat3
+pairlocalalign (aa) Version 7.505
+alg=Y, model=BLOSUM62, 2.00, -0.10, +0.10, noshift, amax=0.0
+2 thread(s)
+
+nadd = 8
+ppenalty_ex = -10
+nthread = 2
+blosum 62 / kimura 200
+sueff_global = 0.100000
+norg = 438
+njobc = 439
+Loading 'hat3' ... 
+done.
+rescale = 1
+Loading 'hat2n' (aligned sequences - new sequences) ... done.
+Loading 'hat2i' (aligned sequences) ... done.
+STEP 0 / 8 (thread 1)                    WARNING: negative branch length -0.289856, step 308-1
+cSTEP 1 / 8 (thread 0)                    WARNING: negative branch length -0.487065, step 431-0
+cSTEP 2 / 8 (thread 1)                    WARNING: negative branch length -0.484262, step 431-0
+cSTEP 3 / 8 (thread 1)                    WARNING: negative branch length -0.434310, step 431-0
+cSTEP 4 / 8 (thread 0)                    cSTEP 5 / 8 (thread 1)                    STEP 6 / 8 (thread 0)                    WARNING: negative branch length -0.494911, step 415-0
+ccSTEP 7 / 8 (thread 1)                    WARNING: negative branch length -0.223706, step 321-1
+c
+
+Combining ..
+0 / 8 0 / 8   done.                      
+
+   done.                      
+
+addsingle (aa) Version 7.505
+alg=A, model=BLOSUM62, 1.53, -0.00, +0.01, noshift, amax=0.0
+2 thread(s)
+
+
+To keep the alignment length, 45 letters were DELETED.
+The deleted letters are shown in the (filename).map file.
+
+Strategy:
+ Multi-INS-fragment (Not tested.)
+ ?
+
+If unsure which option to use, try 'mafft --auto input > output'.
+For more information, see 'mafft --help', 'mafft --man' and the mafft page.
+
+The default gap scoring scheme has been changed in version 7.110 (2013 Oct).
+It tends to insert more gaps into gap-rich regions than previous versions.
+To disable this change, add the --leavegappyregion option.
+
