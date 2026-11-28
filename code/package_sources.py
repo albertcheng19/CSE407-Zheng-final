@@ -37,8 +37,9 @@ def main():
         folders[:] = [d for d in folders if d not in {'tmp', '__pycache__', '.git', '.pytest_cache', 'qa'}]
         for name in files:
             path = Path(directory)/name
-            if path.suffix in {'.py', '.ps1', '.tex', '.bib'}:
-                copy(path, ROOT/'code/research'/path.relative_to(study))
+            destination = ROOT/'code/research'/path.relative_to(study)
+            if path.suffix in {'.py', '.ps1', '.tex', '.bib'} and not destination.exists():
+                copy(path, destination)
     for name in ('build_pdb_subset.py', 'download_pdb_additional.py', 'resume_pdb_download.ps1'):
         copy(study.parent/name, ROOT/'code/research/acquisition'/name)
     for path in sorted((study/'data').glob('*')):

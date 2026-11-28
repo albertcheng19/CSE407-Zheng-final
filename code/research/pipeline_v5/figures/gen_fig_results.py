@@ -1,7 +1,7 @@
 """Generate all current report figures directly from frozen numerical artifacts."""
 from pathlib import Path
 import sys,json,csv
-ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(ROOT))
+CODE_ROOT=Path(__file__).resolve().parents[2];sys.path.insert(0,str(CODE_ROOT))
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -9,6 +9,7 @@ import matplotlib.pyplot as plt
 from matplotlib.lines import Line2D
 from v5_features import OUT
 from v5_matrix import REPS,evaluation_path
+from run_pilot import ROOT
 
 F=OUT/'figures';F.mkdir(exist_ok=True)
 COLORS={'ca':'#222222','cb':'#0072B2','sc':'#D55E00','tip':'#009E73','dual':'#CC79A7'}
