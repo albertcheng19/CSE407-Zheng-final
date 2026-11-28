@@ -79,7 +79,59 @@
 
     \small $61/73$ confirmed\quad Family macro-AUC $0.9082$
   \end{columns}
-  \notefoot{Same 12 motifs and 73 target identifiers. Only finite LRMSDs are plotted here. V68N rejects the specified cognate mapping in both mutant targets.}
+  \notefoot{The 876 C$\alpha$ searches use the same 12 motifs and 73 target identifiers. Only finite LRMSDs are plotted. V68N remains label-incompatible in both mutant targets.}
+\end{frame}
+
+\begin{frame}{Five percent sampling recovered the reference shape}
+  \begin{columns}[T,onlytextwidth]
+    \column{.44\textwidth}
+    \kicker{Published Figure 3}
+    \includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{original-figure3.png}
+    \column{.52\textwidth}
+    \kicker{My 3lzt C$\alpha$ density}
+    \includegraphics[width=\linewidth,height=.43\textheight,keepaspectratio]{current-figure3.pdf}
+  \end{columns}
+  \medskip
+  \small I drew whole entries 5,000 times at each fraction. The largest across-model 95th-percentile CDF errors were $0.0330$ at 5\% and $0.0227$ at 10\%.
+  \notefoot{The shaded band is pointwise over 5,000 Gaussian/SJ-DPI refits at 5\%. Tail decisions near the 1\% cutoff can still change.}
+\end{frame}
+
+\begin{frame}{Homolog matches were generally rarer in the reference}
+  \begin{columns}[T,onlytextwidth]
+    \column{.47\textwidth}
+    \kicker{Published Figure 4}
+    \includegraphics[width=\linewidth,height=.42\textheight,keepaspectratio]{original-figure4.png}
+
+    \small Most homolog points: 0.01\%--1\%.
+    \column{.50\textwidth}
+    \kicker{My finite-match KDE comparison}
+    \includegraphics[width=\linewidth,height=.42\textheight,keepaspectratio]{current-figure4.pdf}
+
+    \small 57/71 homolog p values: 0.01\%--1\%.\par
+    352/365 other-family p values: $>$10\%.
+  \end{columns}
+  \notefoot{I removed the source and target PDB entries before estimating rarity. The two 1f8eA homologs returned no complete C$\alpha$ match.}
+\end{frame}
+
+\begin{frame}{ET ordering reduced search work in every family}
+  \small
+  \kicker{7,884 C$\alpha$ searches on the original targets}
+  I compared the author order with eight shuffled orders per motif. Coordinates, allowed labels, thresholds and the search engine were fixed.
+  \medskip
+
+  \begin{tabular}{@{}lrrr@{}}
+  \toprule
+  Endpoint & Original ET & Shuffle mean & Holm-adjusted $p$\\
+  \midrule
+  Counted search nodes & 2.74 million & 6.55 million & 0.0015\\
+  Family macro-AUC & 0.9082 & 0.8408 & 0.2188\\
+  Confirmed cognates & 61/73 & 57.625/73 & 0.2500\\
+  \bottomrule
+  \end{tabular}
+  \medskip
+
+  Giving each exact sequence equal reference weight shifted the C$\alpha$ CDF by at most $0.0237$.
+  \notefoot{Counted nodes measure work in the same engine. The historical comparison with Geometric Hashing remains outside scope.}
 \end{frame}
 
 \begin{frame}{Five residue representations on matched inputs}
@@ -111,21 +163,6 @@
   \notefoot{Paired inference uses families. The panels have different background cohorts and represent separate comparisons.}
 \end{frame}
 
-\begin{frame}{Reference sampling kept the overall distribution close}
-  \begin{columns}[T,onlytextwidth]
-    \column{.43\textwidth}
-    \kicker{Published analysis}
-    The authors compared full-reference and repeatedly sampled distributions using 5\% subsets (Fig. 3). They used the fitted density to interpret LRMSDs (Fig. 4).
-
-    \medskip
-    \kicker{My analysis}
-    Over 5,000 draws per condition, the largest across-model 95th-percentile CDF errors were $0.0330$ at 5\% and $0.0227$ at 10\%.
-    \column{.53\textwidth}
-    \includegraphics[width=\linewidth]{Fig10_sampling_cdf.pdf}
-  \end{columns}
-  \notefoot{A small overall CDF error can still change the classification of an individual score near its threshold.}
-\end{frame}
-
 \begin{frame}{Geometric fits and functional correspondence address different decisions}
   \begin{columns}[T,onlytextwidth]
     \column{.47\textwidth}
@@ -141,6 +178,21 @@
     \medskip
     My five-representation test provides no general separation advantage for the side-chain centroid.
   \end{columns}
+\end{frame}
+
+\begin{frame}{A later study tested ligand-space constraints}
+  \begin{columns}[T,onlytextwidth]
+    \column{.47\textwidth}
+    \kicker{Chen et al. (2006)}
+    Cavity-Aware Match Augmentation required free space for a ligand. Across 18 motifs, the paper reports 80\% false-positive removal and 87\% true-positive retention relative to their point motifs.
+    \column{.47\textwidth}
+    \kicker{What it suggests for this project}
+    Our five representations describe occupied residue positions. A cavity constraint adds a separate source of evidence.
+
+    \medskip
+    Test the constraint on the independently labeled positive and functional-conflict cohorts, holding the evaluation families out when choosing the rule.
+  \end{columns}
+  \notefoot{Chen et al., \emph{Cavity-Aware Motifs Reduce False Positives in Protein Function Prediction}, CSB 2006.}
 \end{frame}
 
 \begin{frame}{Reproduce the analysis}

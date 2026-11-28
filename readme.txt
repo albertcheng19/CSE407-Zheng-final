@@ -30,7 +30,8 @@ same command starts again from the packaged inputs. Git starts with only a
 placeholder in outputs; generated files will not be added to the repository.
 
 For a shorter review that still recomputes the 4,380 original-target searches,
-statistical analysis, figures and benchmark, run:
+the 7,884 motif-order comparisons, statistical analysis, figures and
+benchmark, run:
 
     python runProject.py --from-frozen-scores
 
@@ -113,6 +114,20 @@ representations in the slides and report. The paper prints 95.4 percent beside
   figures/Fig4c_original_KDE.pdf recreates the role of published Fig. 4 with
   Gaussian/SJ-DPI integration using our reference. kde_targets.json provides
   conditional integrals and their full-reference mixture counterparts.
+* paper_followup.json contains the finite-match comparison for Figures 2 and
+  4, the ranking experiment, and the exact-sequence weighting comparison.
+  figures/PaperStyle_Rarity.pdf plots the Figure 4 conditional counterpart.
+  Of the finite matches, 57 of 71 homolog p values fall between 0.01% and
+  1%, while 352 of 365 other-family p values exceed 10%. No-match cases
+  remain in the accompanying status totals.
+* rank_order_searches.json records the fixed ET order and eight shuffled
+  orders per motif, with all 73 targets scored under every order (7,884
+  searches). The node counts include retry work and quantify operations in
+  the same search engine. The independent Geometric Hashing comparison was
+  outside this submission's scope. The exact-sequence analysis retains all
+  chain scores and gives each canonical sequence equal total weight. The
+  greatest change in the finite CDF across the twelve C-alpha motifs is
+  approximately 0.0237.
 * reference_pvalues.npz contains leave-target-entry-out and held-out rarity
   arrays. calibration.json and figures/Fig9_calibration.pdf show the rate of
   geometric rarity events in two independent entry folds. Whole-entry weights
@@ -153,6 +168,29 @@ layout and their historical working inputs. The appendix distinguishes those
 scripts from the portable reproducibility path and gives import examples for
 library modules. The final presentation is the PDF at the repository root.
 
+MANUSCRIPT AND SLIDES
+
+The full English report is report/COURSE_REPORT.pdf. Section 4.7 compares
+Figures 1–4 and the secondary findings with this project. Section 4.8 gives
+the new order and sequence-weighting experiments. Section 5.4 discusses the
+two 2006 follow-up papers and how they inform the proposal extension.
+
+The slides compare published Figures 2, 3 and 4 side by side with results from
+this project. To refresh the slide inputs after a project run, install PyMuPDF
+in the project environment and run:
+
+    python code/presentation/prepare_assets.py outputs/quick
+    xelatex -jobname=CSE407-Zheng-finalPresentation code/presentation/finalPresentation.tex
+
+Use outputs/full instead of outputs/quick when working from a completed full
+run. To recreate the technical report PDF from the submitted manuscript and
+figures, install PyMuPDF and run:
+
+    python code/research/course_report/build_report.py --report-dir report
+    cd report
+    xelatex COURSE_REPORT.tex
+    xelatex COURSE_REPORT.tex
+
 APPENDIX: SOURCE FILE INDEX
 
 code/comparison_plot.py
@@ -167,13 +205,17 @@ code/package_sources.py
   Command: python code/package_sources.py PATH_TO_STUDY --archives
   Role and output: Maintainer command. Populates frozen study inputs and six local ZIP shards from the source workspace.
 
+code/paper_followup.py
+  Command: python runProject.py --from-frozen-scores
+  Role and output: Runs the matched-only comparisons, equal-sequence CDF sensitivity and within-MA rank perturbations. Writes paper_followup.json, rank_order_searches.json and figures/PaperStyle_Rarity.pdf. Also invoked by the no-argument entry point.
+
 code/presentation/finalPresentation.tex
   Command: xelatex -jobname=CSE407-Zheng-finalPresentation code/presentation/finalPresentation.tex
   Role and output: Compiles the final slides from the repository root with XeLaTeX, Beamer, Arial and the bundled assets.
 
 code/presentation/prepare_assets.py
-  Command: python code/presentation/prepare_assets.py PATH_TO_STUDY
-  Role and output: Maintainer command. Requires PyMuPDF. Regenerates the local presentation assets from the publication and frozen results.
+  Command: python code/presentation/prepare_assets.py outputs/quick
+  Role and output: Maintainer command. Requires PyMuPDF. Regenerates the local presentation assets from the publication and a completed project run.
 
 code/research/acquisition/build_pdb_subset.py
   Command: python build_pdb_subset.py (from the original study working directory)
@@ -212,12 +254,12 @@ code/research/course_report/build_oral_exam.py
   Role and output: Typeset the separate oral-exam practice script. Retained as research history for traceability.
 
 code/research/course_report/build_report.py
-  Command: python build_report.py (from the original study working directory)
-  Role and output: Generate the English technical report LaTeX from the Markdown manuscript. Retained as research history for traceability.
+  Command: python code/research/course_report/build_report.py --report-dir report
+  Role and output: Maintainer command. Requires PyMuPDF. Generates report/COURSE_REPORT.tex from the submitted manuscript and figures. Compile via XeLaTeX in report/.
 
 code/research/course_report/COURSE_REPORT.tex
-  Command: xelatex COURSE_REPORT.tex (from the original authoring directory)
-  Role and output: LaTeX source for COURSE REPORT. Section-only sources are included by the main document. Build the required slides via code/presentation/finalPresentation.tex. Retained as research history for traceability.
+  Command: python code/research/course_report/build_report.py --report-dir report
+  Role and output: Typeset source for the submitted English manuscript. The report build command stages current figures and writes a copy to report/.
 
 code/research/course_report/COURSE_REPORT_EN_ZH.tex
   Command: xelatex COURSE_REPORT_EN_ZH.tex (from the original authoring directory)

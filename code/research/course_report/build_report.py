@@ -1,4 +1,5 @@
-"""Typeset the English manuscript with unchanged empirical numeric content."""
+"""Typeset the English course report from its Markdown and figure files."""
+import argparse
 from pathlib import Path
 import re,json,hashlib,shutil
 import fitz
@@ -47,7 +48,7 @@ PREAMBLE=r'''\documentclass[11pt,a4paper]{article}
 \fancyfoot[C]{\thepage}
 \title{\LARGE\bfseries Does Side-Chain Geometry Improve Protein Motif Search?\\[5pt]\large Reproducing and Extending Match Augmentation}
 \author{Ruizhe Zheng\\Department of Computer Science and Engineering, Lehigh University\\CSE 407 Structural Bioinformatics --- Course Project Report}
-\date{5 November 2026}
+\date{28 November 2026}
 \begin{document}
 \maketitle
 \thispagestyle{empty}
@@ -81,11 +82,12 @@ TABLE_TITLES=[
 'Secondary extension comparisons, with a separate three-test Holm correction.',
 'Prespecified failure-case families. Original and extended AUCs use different negatives.',
 'Sampling accuracy and individual rarity-threshold stability.',
+'Comparison with the experiments reported by Chen et al. (2005).',
 'Reproducibility artifacts and their evidential roles.'
 ]
 
-def main():
-    lines=(HERE/'COURSE_REPORT.md').read_text(encoding='utf-8').splitlines();out=[PREAMBLE];i=0;table_i=0;images=[];appendix=False
+def main(here=HERE, study=ROOT):
+    lines=(here/'COURSE_REPORT.md').read_text(encoding='utf-8').splitlines();out=[PREAMBLE];i=0;table_i=0;images=[];appendix=False
     while i<len(lines) and lines[i]!='## Abstract':i+=1
     while i<len(lines):
         s=lines[i].strip()
@@ -115,16 +117,16 @@ def main():
             out.append(r'\['+s.strip('$')+r'\]');i+=1;continue
         m=re.fullmatch(r'!\[(.*)\]\((.*)\)',s)
         if m:
-            cap,path=m.groups();src=(HERE/path).resolve();assert src.exists(),src
-            lineage=ROOT/'pipeline_v5/figures'/src.name
-            if src.parent==HERE/'figures' and src.name.startswith('Fig') and lineage.exists():src=lineage
-            dest=HERE/'figures'/src.name
-            reflow=(HERE/'layout_manifest.json').exists() and src.parent==ROOT/'pipeline_v5/figures'
+            cap,path=m.groups();src=(here/path).resolve();assert src.exists(),src
+            lineage=study/'pipeline_v5/figures'/src.name
+            if src.parent==here/'figures' and src.name.startswith('Fig') and lineage.exists():src=lineage
+            dest=here/'figures'/src.name
+            reflow=(here/'layout_manifest.json').exists() and src.parent==study/'pipeline_v5/figures'
             if src!=dest and not reflow:shutil.copy2(src,dest)
             vector=src.with_suffix('.pdf');asset=dest
             if vector.exists():
                 target=dest.with_suffix('.pdf')
-                if not reflow:shutil.copy2(vector,target)
+                if vector!=target and not reflow:shutil.copy2(vector,target)
                 asset=target
             images.append({'source':str(src),'source_sha256':sha(src),'copied':str(dest),'sha256':sha(dest),'reflowed':reflow,'caption':cap,'typeset':str(asset),'typeset_sha256':sha(asset)})
             graphical=cap.startswith('Graphical abstract.')
@@ -145,8 +147,13 @@ def main():
         else:out.append(escape(s)+'\n')
         i+=1
     assert table_i==len(TABLE_TITLES),(table_i,len(TABLE_TITLES))
-    out.append(r'\end{document}');(HERE/'COURSE_REPORT.tex').write_text('\n\n'.join(out),encoding='utf-8')
-    (HERE/'figure_manifest.json').write_text(json.dumps(images,indent=2),encoding='utf-8')
+    out.append(r'\end{document}');(here/'COURSE_REPORT.tex').write_text('\n\n'.join(out),encoding='utf-8')
+    (here/'figure_manifest.json').write_text(json.dumps(images,indent=2),encoding='utf-8')
     print('Prepared',len(images),'figures and',table_i,'tables')
 
-if __name__=='__main__':main()
+if __name__=='__main__':
+    parser=argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--report-dir',type=Path,default=HERE)
+    parser.add_argument('--study-dir',type=Path,default=ROOT)
+    args=parser.parse_args()
+    main(args.report_dir.resolve(),args.study_dir.resolve())

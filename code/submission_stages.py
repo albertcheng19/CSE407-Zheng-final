@@ -243,14 +243,20 @@ def report():
     n=sum(r['cognate'] for r in ca)
     auc=np.mean([r['auc'] for r in ca])
     h=read(OUT/'primary_inference.json')['external_SC_CA']
+    followup=read(OUT/'paper_followup.json')
+    hp,nhp=(followup['matched_only_rarity'][group] for group in ('HP','NHP'))
+    rank=followup['rank_order']
+    redundancy=max(r['sup_finite_upper'] for r in followup['sequence_weighting'])
     result=f'''# Results alongside Chen et al. (2005)
 
 | Experiment | Published study | This run |
 |---|---|---|
 | Exact correspondence | 69/73 | {n}/73 confirmed with independent operational reference labels |
 | Geometry separation | Figure 2, motif-by-target LRMSD | `figures/Fig1_original_LRMSD.pdf`, CA macro-AUC {auc:.4f} |
-| Geometric rarity | Figure 4, density-based p values | `figures/Fig4c_original_KDE.pdf` uses the modern complete reference |
+| Geometric rarity | Figure 4, density-based p values | `figures/PaperStyle_Rarity.pdf`: {hp['0.0001_to_0.01']}/{hp['kde_evaluable']} finite homolog p values in 0.01%–1%, {nhp['above_0.10']}/{nhp['kde_evaluable']} finite other-family values above 10% |
 | Reduced reference | Figure 3, 5% sampling | `sampling_summary.json` and `figures/Fig10_sampling_cdf.pdf` compare 5% and 10% |
+| Redundancy | Comparison with historical nonredundant subsets | Modern exact-sequence weighting sensitivity, maximum upper CDF difference {redundancy:.4f} |
+| Search efficiency | MA versus Geometric Hashing | Within-MA ET versus shuffled orders, {rank['nodes_ranked']:,} versus {rank['mean_nodes_shuffled']:,.1f} mean counted nodes (adjusted p={rank['Holm_p_values']['nodes']:.4f}). The Geometric Hashing comparison was not repeated. |
 
 Modern extension: SC minus CA paired family mean AUC difference {h['mean_difference']:.6f}, Holm p {h['Holm_primary_p']:.6f}.
 Reference calibration measures rarity of structural match scores in the stated population.

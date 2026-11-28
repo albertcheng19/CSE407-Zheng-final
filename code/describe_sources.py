@@ -104,7 +104,10 @@ COMMANDS = {
     'package_sources':('python code/package_sources.py PATH_TO_STUDY --archives','Maintainer command. Populates frozen study inputs and six local ZIP shards from the source workspace.'),
     'submission_stages':('python runProject.py','Called by the entry point to regenerate original geometries, reference features and paper_comparison.md.'),
     'comparison_plot':('python code/comparison_plot.py outputs/full/pipeline_v5/evaluation_results.jsonl outputs/full/pipeline_v5/figures/PaperStyle_LRMSD.pdf','Renders the direct counterpart of published Fig. 2 from the run.'),
-    'prepare_assets':('python code/presentation/prepare_assets.py PATH_TO_STUDY','Maintainer command. Requires PyMuPDF. Regenerates the local presentation assets from the publication and frozen results.'),
+    'paper_followup':('python runProject.py --from-frozen-scores','Runs the matched-only comparisons, equal-sequence CDF sensitivity and within-MA rank perturbations. Writes paper_followup.json, rank_order_searches.json and figures/PaperStyle_Rarity.pdf. Also invoked by the no-argument entry point.'),
+    'prepare_assets':('python code/presentation/prepare_assets.py outputs/quick','Maintainer command. Requires PyMuPDF. Regenerates the local presentation assets from the publication and a completed project run.'),
+    'build_report':('python code/research/course_report/build_report.py --report-dir report','Maintainer command. Requires PyMuPDF. Generates report/COURSE_REPORT.tex from the submitted manuscript and figures. Compile via XeLaTeX in report/.'),
+    'COURSE_REPORT':('python code/research/course_report/build_report.py --report-dir report','Typeset source for the submitted English manuscript. The report build command stages current figures and writes a copy to report/.'),
     'finalPresentation':('xelatex -jobname=CSE407-Zheng-finalPresentation code/presentation/finalPresentation.tex','Compiles the final slides from the repository root with XeLaTeX, Beamer, Arial and the bundled assets.'),
 }
 

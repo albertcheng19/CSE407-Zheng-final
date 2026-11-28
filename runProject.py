@@ -89,6 +89,9 @@ def main():
     #    paper comparison table. No pre-rendered figures are copied to outputs.
     run(CODE/'research/pipeline_v5/figures/gen_fig_results.py')
     run(CODE/'comparison_plot.py', str(v5/'evaluation_results.jsonl'), str(v5/'figures/PaperStyle_LRMSD.pdf'))
+    # 6. Compare the paper's finite-match bands, exact-sequence weighting, and
+    #    ranked versus shuffled CA searches. Reuse the scored reference matrix.
+    run(CODE/'paper_followup.py', '--workers', str(args.workers))
     run(CODE/'submission_stages.py', 'report')
     summary = json.loads((v5/'matrix_manifest.json').read_text(encoding='utf-8'))
     print(f'\nCompleted {mode} analysis of {summary["logical_searches"]:,} reference comparisons.')
