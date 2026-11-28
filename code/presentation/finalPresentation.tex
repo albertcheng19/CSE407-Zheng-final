@@ -1,5 +1,5 @@
 \documentclass[aspectratio=169,11pt]{beamer}
-\usepackage{fontspec,booktabs,amsmath,graphicx}
+\usepackage{fontspec,booktabs,amsmath,graphicx,array}
 \setsansfont{Arial}
 \definecolor{navy}{HTML}{153149}
 \definecolor{teal}{HTML}{007C78}
@@ -55,7 +55,7 @@
 
 \begin{frame}{What changed in the dataset and why}
   \small\raggedright
-  \begin{tabular}{>{\raggedright\arraybackslash}p{.20\textwidth}>{\raggedright\arraybackslash}p{.28\textwidth}>{\raggedright\arraybackslash}p{.45\textwidth}}
+  \begin{tabular}{@{}>{\raggedright\arraybackslash}p{.20\textwidth}>{\raggedright\arraybackslash}p{.28\textwidth}>{\raggedright\arraybackslash}p{.45\textwidth}@{}}
     \toprule
     & Published study & My experiment\\\midrule
     Motifs and targets & 12 motifs, 73 homolog targets & Recovered the original residues, ranks and labels. Retained all 73 targets and cross-family comparisons.\\[.13cm]

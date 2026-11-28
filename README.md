@@ -7,4 +7,4 @@ Install the environment from `environment.yml`, then run `python runProject.py` 
 - [Final presentation](CSE407-Zheng-finalPresentation.pdf)
 - [Reproduced paper](OriginalPaper.pdf)
 - [Course report](report/COURSE_REPORT.pdf)
-- [Frozen coordinate dataset](../../releases/tag/dataset-v1)
+- [Frozen coordinate dataset](https://github.com/albertcheng19/CSE407-Zheng-final/releases/tag/dataset-v1)

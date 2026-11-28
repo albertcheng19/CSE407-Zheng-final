@@ -73,7 +73,8 @@ and SHA-256. data/release_archives.json lists the six release shards, their
 members and SHA-256. The coordinate bytes are distributed as GitHub Release
 assets because the frozen dataset is approximately 4.1 GB. runProject downloads
 them anonymously, validates checksums and unpacks them under outputs/full.
-data/benchmark_coordinates contains the 48 records used by the quick benchmark.
+data/benchmark_coordinates contains the coordinate files for the 48 selected
+motif/target pairs used by the quick benchmark.
 data/frozen_search contains optional measured score inputs and an archived
 primary effect for comparison. It is used only for explicit quick review and
 static presentation generation. The default path recomputes reference geometry.
