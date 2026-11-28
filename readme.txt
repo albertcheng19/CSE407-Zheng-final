@@ -69,10 +69,12 @@ MAFFT/MMseqs2 version drift cannot alter the evaluation cohort. The historical
 preparation scripts and their dependencies are described in the appendix.
 
 data/reference_files.json lists every selected coordinate file, its byte count
-and SHA-256. data/release_archives.json lists the six release shards, their
-members and SHA-256. The coordinate bytes are distributed as GitHub Release
-assets because the frozen dataset is approximately 4.1 GB. runProject downloads
-them anonymously, validates checksums and unpacks them under outputs/full.
+and SHA-256. data/release_archives.json lists the six coordinate ZIPs, their
+members and SHA-256, plus checksums for the smaller transport parts. The 4.1 GB
+of frozen coordinates is distributed as GitHub Release assets. runProject
+downloads the parts anonymously, checks every part, reassembles each ZIP and
+unpacks its validated entries under outputs/full/coordinates. For an offline
+run, place the six complete ZIPs in data/archives before running the script.
 data/benchmark_coordinates contains the coordinate files for the 48 selected
 motif/target pairs used by the quick benchmark.
 data/frozen_search contains optional measured score inputs and an archived

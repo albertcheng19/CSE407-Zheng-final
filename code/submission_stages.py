@@ -42,6 +42,26 @@ def sha(path):
         return hashlib.file_digest(stream, 'sha256').hexdigest()
 
 
+def download_asset(session, url, path, expected):
+    if path.exists() and path.stat().st_size == expected['size'] and sha(path) == expected['sha256']:
+        return
+    temp = path.with_suffix(path.suffix + '.tmp')
+    for attempt in range(3):
+        try:
+            with session.get(url, stream=True, timeout=(20,90)) as response:
+                response.raise_for_status()
+                with temp.open('wb') as stream:
+                    for chunk in response.iter_content(2**20):
+                        stream.write(chunk)
+            if temp.stat().st_size != expected['size'] or sha(temp) != expected['sha256']:
+                raise ValueError(f'Release checksum mismatch: {path.name}')
+            temp.replace(path)
+            return
+        except (requests.RequestException, ValueError) as error:
+            print(f'Download attempt {attempt+1}/3 for {path.name}: {error}', flush=True)
+    raise RuntimeError(f'Cannot download {path.name} from the frozen dataset release')
+
+
 def archive_path(asset, tag):
     path = DATA/'archives'/asset['name']
     if path.exists():
@@ -53,24 +73,26 @@ def archive_path(asset, tag):
     path = folder/asset['name']
     if path.exists() and sha(path) == asset['sha256']:
         return path
-    temp = path.with_suffix('.part')
-    for attempt in range(3):
-        try:
-            with requests.Session() as session:
-                session.trust_env = False
-                url = f'{RELEASE_URL}/{tag}/{path.name}'
-                with session.get(url, stream=True, timeout=(20,90)) as response:
-                    response.raise_for_status()
-                    with temp.open('wb') as stream:
-                        for chunk in response.iter_content(2**20):
-                            stream.write(chunk)
+    base = f'{RELEASE_URL}/{tag}'
+    with requests.Session() as session:
+        session.trust_env = False
+        parts = asset.get('parts')
+        if parts:
+            for part in parts:
+                download_asset(session, f'{base}/{part["name"]}', folder/part['name'], part)
+            temp = path.with_suffix('.assembling')
+            with temp.open('wb') as stream:
+                for part in parts:
+                    with (folder/part['name']).open('rb') as source:
+                        shutil.copyfileobj(source, stream)
             if temp.stat().st_size != asset['size'] or sha(temp) != asset['sha256']:
-                raise ValueError(f'Release archive checksum mismatch: {path.name}')
+                raise ValueError(f'Reassembled archive checksum mismatch: {path.name}')
             temp.replace(path)
-            return path
-        except (requests.RequestException, ValueError) as error:
-            print(f'Download attempt {attempt+1}/3 for {path.name}: {error}', flush=True)
-    raise RuntimeError(f'Cannot download {path.name} from the frozen dataset release')
+            for part in parts:
+                (folder/part['name']).unlink()
+        else:
+            download_asset(session, f'{base}/{path.name}', path, asset)
+    return path
 
 
 def coords(records):

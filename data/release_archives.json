@@ -4922,6 +4922,113 @@
         "addition90/4PC4.pdb.gz",
         "addition90/4PC9.pdb.gz",
         "addition90/4PCG.pdb.gz"
+      ],
+      "parts": [
+        {
+          "name": "coordinates-01.zip.part00",
+          "size": 33554432,
+          "sha256": "8c7ecef5eff289c004b8305f63be0f092d2caf9a4dbd392c9804da87e00d23d8"
+        },
+        {
+          "name": "coordinates-01.zip.part01",
+          "size": 33554432,
+          "sha256": "dffefb84e4f80ead9668cbd8657077c0ab83ca539e363016996aabb71f5ba7ea"
+        },
+        {
+          "name": "coordinates-01.zip.part02",
+          "size": 33554432,
+          "sha256": "6946e9b8b42e9c081dd2acf5a62f16ade21e45875e3b687c0d8b07b255674607"
+        },
+        {
+          "name": "coordinates-01.zip.part03",
+          "size": 33554432,
+          "sha256": "b1a08695e4a5dee7392f6a38a7c11a3c620ddc62f0a4f720c5c56f95657aedab"
+        },
+        {
+          "name": "coordinates-01.zip.part04",
+          "size": 33554432,
+          "sha256": "a7dee1296539393b9cfdb0c77e29070725c8c2a89ccf386a7e2cecc14c878e24"
+        },
+        {
+          "name": "coordinates-01.zip.part05",
+          "size": 33554432,
+          "sha256": "f4276677ce4e8c7c18568f271d97b2c9ac165790989d39a812b68b70b3b7c7e7"
+        },
+        {
+          "name": "coordinates-01.zip.part06",
+          "size": 33554432,
+          "sha256": "f5f54c4044b89fc9c96dbc7985242489c5a3fa06235d95e937b4fd30cb5d09ef"
+        },
+        {
+          "name": "coordinates-01.zip.part07",
+          "size": 33554432,
+          "sha256": "93f5107720ab2ce9d0d5c311d0b1f522193399554b414c4f1139f254fc8f5686"
+        },
+        {
+          "name": "coordinates-01.zip.part08",
+          "size": 33554432,
+          "sha256": "8fd586afaca13a93c122f678d816a2360ffd34142fabb3e4ac9e10b73d4ef153"
+        },
+        {
+          "name": "coordinates-01.zip.part09",
+          "size": 33554432,
+          "sha256": "38e0e0824153cc93001a4e126726f6d8d2488a1f1de7b63448610aa8da530f10"
+        },
+        {
+          "name": "coordinates-01.zip.part10",
+          "size": 33554432,
+          "sha256": "42fd9ca03b7c5da10907439667156f23d83c0a2964e7eaad0592a2578be2b125"
+        },
+        {
+          "name": "coordinates-01.zip.part11",
+          "size": 33554432,
+          "sha256": "ab50e9907ea8cf901997df6d158c0c8c0e2f8836d50e956052d5d801bca3e4cb"
+        },
+        {
+          "name": "coordinates-01.zip.part12",
+          "size": 33554432,
+          "sha256": "25cb965a789faf05d7e6505924cb8e7b22eafe9c577a67c7c67e406a2cd13c21"
+        },
+        {
+          "name": "coordinates-01.zip.part13",
+          "size": 33554432,
+          "sha256": "4bae2d8a1ccc383fd8dcc5b72647ff0472e0dcea7f5c196d75ab894ac912cbca"
+        },
+        {
+          "name": "coordinates-01.zip.part14",
+          "size": 33554432,
+          "sha256": "2b9447d21dc3634790e1e797f590699925ed7c8c1ef446d310080da7f7b1191e"
+        },
+        {
+          "name": "coordinates-01.zip.part15",
+          "size": 33554432,
+          "sha256": "22068e1eecb21db5fb2e0e996ca3215eab8b3cc73eace14114a158a9d4f2cce2"
+        },
+        {
+          "name": "coordinates-01.zip.part16",
+          "size": 33554432,
+          "sha256": "6f7aa9393f41d8fdc5853a4a7887b815231ba25c81addf9b25b8c01c1d4f48c4"
+        },
+        {
+          "name": "coordinates-01.zip.part17",
+          "size": 33554432,
+          "sha256": "44dfe388acaa48fc8725c8edd30fb4b65e0a271212df6e23aef1fcef51920da2"
+        },
+        {
+          "name": "coordinates-01.zip.part18",
+          "size": 33554432,
+          "sha256": "4b5004631188553604de21a6966d68c08969e7491bc2d5504fc95bc2122ec4e5"
+        },
+        {
+          "name": "coordinates-01.zip.part19",
+          "size": 33554432,
+          "sha256": "21bdd72ac9ce5b5e22ff839a56854765070ae0aa8a9117ac4047a02ab493404b"
+        },
+        {
+          "name": "coordinates-01.zip.part20",
+          "size": 29200889,
+          "sha256": "a84fa52a455b9d94b4e4e62ccd83dbf44260be41841415593672a072d31b8ed3"
+        }
       ]
     },
     {
@@ -8598,6 +8705,113 @@
         "addition90/7PLD.pdb.gz",
         "addition90/7PMU.pdb.gz",
         "addition90/7PN0.pdb.gz"
+      ],
+      "parts": [
+        {
+          "name": "coordinates-02.zip.part00",
+          "size": 33554432,
+          "sha256": "ddd1c1f23c4399936fab8dfb5270e4716ba620b561d81da078d6968b7357b818"
+        },
+        {
+          "name": "coordinates-02.zip.part01",
+          "size": 33554432,
+          "sha256": "08c926a3d5b85a28be43a96f388fe3cc88f98d8bdb1ce5ee2cb40814dbe98860"
+        },
+        {
+          "name": "coordinates-02.zip.part02",
+          "size": 33554432,
+          "sha256": "af4df5c6bde5fba5620fbd35ab2074ceaf64e38f8fef6d4369cac9bbf087e713"
+        },
+        {
+          "name": "coordinates-02.zip.part03",
+          "size": 33554432,
+          "sha256": "2b2bd368c7c8e2c83929abd3ef2d55faeea2f9d515e3fc05903638b955bed3fd"
+        },
+        {
+          "name": "coordinates-02.zip.part04",
+          "size": 33554432,
+          "sha256": "7061affe2114da4643ad8ce03e39615a45d7fe1aebba107eafa9c179d5c2cb86"
+        },
+        {
+          "name": "coordinates-02.zip.part05",
+          "size": 33554432,
+          "sha256": "781ddea2986e813a18762cbe3a497f94ceed0747b535212ecdbf203f006b5aa3"
+        },
+        {
+          "name": "coordinates-02.zip.part06",
+          "size": 33554432,
+          "sha256": "4e36f2b0406a6b1b75a2b5ea490cc6087208ca7150f973743ad0aec556347ce5"
+        },
+        {
+          "name": "coordinates-02.zip.part07",
+          "size": 33554432,
+          "sha256": "01580a8e8e8796004167a4e860297213337566a25b9fc6f4b876a39c6dd5fc27"
+        },
+        {
+          "name": "coordinates-02.zip.part08",
+          "size": 33554432,
+          "sha256": "0ffd97fbfbdca30f97b964171827b0d5e464c2c6db872e5f04c27b7b64f01c0f"
+        },
+        {
+          "name": "coordinates-02.zip.part09",
+          "size": 33554432,
+          "sha256": "cf5f24e0c515b3093cd5bcdd52076f5aedb3b46cb55b3bf3d155ff4118422782"
+        },
+        {
+          "name": "coordinates-02.zip.part10",
+          "size": 33554432,
+          "sha256": "dc60c8da68e1aa359452ce2d978e20f9ab8e544f1725424ce6afa8b679f41d46"
+        },
+        {
+          "name": "coordinates-02.zip.part11",
+          "size": 33554432,
+          "sha256": "36603c3dc3dccce1b7f2f20d32b366a960f4b8b0f251ca075d22d99f4a83f738"
+        },
+        {
+          "name": "coordinates-02.zip.part12",
+          "size": 33554432,
+          "sha256": "24467d4c362f5e2e8c6a33b900954ec572225db708adc2437ec56a9194069173"
+        },
+        {
+          "name": "coordinates-02.zip.part13",
+          "size": 33554432,
+          "sha256": "be7c3e00692988c210ccba746440ec07d55c5d6255f5fffca2b78baf4e4c79dc"
+        },
+        {
+          "name": "coordinates-02.zip.part14",
+          "size": 33554432,
+          "sha256": "e15638c3e29230d4dd58e5edd27b5e7afee7cc982861ca792718467c9dda1567"
+        },
+        {
+          "name": "coordinates-02.zip.part15",
+          "size": 33554432,
+          "sha256": "f440b9084d390f5c8baa9d5371c183f1fe5d74f7df48e52071301177745805f7"
+        },
+        {
+          "name": "coordinates-02.zip.part16",
+          "size": 33554432,
+          "sha256": "e5ba7964013218f4636f71ca4391321b427f1891b95d17b18bcac5582f97fef7"
+        },
+        {
+          "name": "coordinates-02.zip.part17",
+          "size": 33554432,
+          "sha256": "4981be40f5d11ed44657b33bd1f85f353622e596a9fc9bdd350d4864e3987531"
+        },
+        {
+          "name": "coordinates-02.zip.part18",
+          "size": 33554432,
+          "sha256": "b77471d99a100d6977671f3e70570ee3c1243083ddeda5bb930fd42984286801"
+        },
+        {
+          "name": "coordinates-02.zip.part19",
+          "size": 33554432,
+          "sha256": "61ea9324578b99a8fa32fffed8f2c653fe81be3c5e6d094ccd35caa4cc82c6a7"
+        },
+        {
+          "name": "coordinates-02.zip.part20",
+          "size": 29266181,
+          "sha256": "638dfea1a177b871ae5de1f0e1fe724bdc06f5d73da24bbd6a6ebf54e78a0a84"
+        }
       ]
     },
     {
@@ -13823,6 +14037,113 @@
         "old30/2W31.pdb.gz",
         "old30/2W39.pdb.gz",
         "old30/2W3G.pdb.gz"
+      ],
+      "parts": [
+        {
+          "name": "coordinates-03.zip.part00",
+          "size": 33554432,
+          "sha256": "8e92b89b61cf7233c4a417a9a2fd0980e099967c038b5b162b3e1786cab35180"
+        },
+        {
+          "name": "coordinates-03.zip.part01",
+          "size": 33554432,
+          "sha256": "b7ea654481514187c950d8ccd2a8920ce5c430f225e60f29c5619b4f535933c8"
+        },
+        {
+          "name": "coordinates-03.zip.part02",
+          "size": 33554432,
+          "sha256": "ba401ed79d6445e20d898d23a2fc139cb53cbfd81cd64f77bc52c47b502830fd"
+        },
+        {
+          "name": "coordinates-03.zip.part03",
+          "size": 33554432,
+          "sha256": "9d91e6d9ec7561e57c00667e30a1aeb274605229dcb2fa52234362772eda452d"
+        },
+        {
+          "name": "coordinates-03.zip.part04",
+          "size": 33554432,
+          "sha256": "740e1cd82f984a8e3b6892104e559729f78add759d7df808542936bc0cb293ad"
+        },
+        {
+          "name": "coordinates-03.zip.part05",
+          "size": 33554432,
+          "sha256": "176fd94d1ad205aa8968fe71527f31f7e79bf52f3526cd38cef1582bfebfacd2"
+        },
+        {
+          "name": "coordinates-03.zip.part06",
+          "size": 33554432,
+          "sha256": "1ecce95a84ccbb74cda16d0b3cb3487a0a950b7c69b4cd0c0ddd96b44cdc8f80"
+        },
+        {
+          "name": "coordinates-03.zip.part07",
+          "size": 33554432,
+          "sha256": "34c1eb9f89e99946b91bb01faa0b3b2dc03f71e4f9c50b9dc5fccf8ef9f39ff8"
+        },
+        {
+          "name": "coordinates-03.zip.part08",
+          "size": 33554432,
+          "sha256": "a4a6a52f7c35a59bd814ab0f3536773b1802fc7c69ae2b568e80ef7bd0389767"
+        },
+        {
+          "name": "coordinates-03.zip.part09",
+          "size": 33554432,
+          "sha256": "cbf62f8b5208374cc5a60454ea69c03241bf8cfc22681c7469095457acb7a9d8"
+        },
+        {
+          "name": "coordinates-03.zip.part10",
+          "size": 33554432,
+          "sha256": "c3b6d792efbc0f70f1c92a6fb555f0bd8ae7c9a25f720dcbe128fa1f649039b0"
+        },
+        {
+          "name": "coordinates-03.zip.part11",
+          "size": 33554432,
+          "sha256": "652a92a84d15addceeb0f2c7f75ebf5c14ee0f03658e2bd7152b95463f20266f"
+        },
+        {
+          "name": "coordinates-03.zip.part12",
+          "size": 33554432,
+          "sha256": "7cf25f2a4589d97f538c431c160904cef3b89648d6cca008d1f7debd9bcfb1e1"
+        },
+        {
+          "name": "coordinates-03.zip.part13",
+          "size": 33554432,
+          "sha256": "07e5b92b3c035d0ecfc85e3eca9d150e8df9efd1af04c43487cfa84f494d20f1"
+        },
+        {
+          "name": "coordinates-03.zip.part14",
+          "size": 33554432,
+          "sha256": "d33b18d21a6c5c76c2db0d473c80a12d99b3f476b6475e2b6651039d294adcb2"
+        },
+        {
+          "name": "coordinates-03.zip.part15",
+          "size": 33554432,
+          "sha256": "91f4a42bbb388f8911bda5d9655148eada0353ff41f5eb35503e081bf20467cb"
+        },
+        {
+          "name": "coordinates-03.zip.part16",
+          "size": 33554432,
+          "sha256": "97e738afbe6ceaf42b942772ff4065472c0db5271d21c9829fcc00e1e98c9242"
+        },
+        {
+          "name": "coordinates-03.zip.part17",
+          "size": 33554432,
+          "sha256": "21ade643c1ea49e9063619e76f4f67b8b562fa1f7db8c217cb45fac3305da9d9"
+        },
+        {
+          "name": "coordinates-03.zip.part18",
+          "size": 33554432,
+          "sha256": "9849da3463e6530cf799bcc170d754a0e29484c4599532a6c1f49f2dbe34975d"
+        },
+        {
+          "name": "coordinates-03.zip.part19",
+          "size": 33554432,
+          "sha256": "1a8fbe499b8d62b10bbd862f93f2b8d76de921081a9cac82cf43e7ab795b0d73"
+        },
+        {
+          "name": "coordinates-03.zip.part20",
+          "size": 29494975,
+          "sha256": "353b9b1ead29c947af336a3399344da658b51b8b86b01302aceefca63cbac878"
+        }
       ]
     },
     {
@@ -19131,6 +19452,113 @@
         "old30/4UU5.pdb.gz",
         "old30/4UUC.pdb.gz",
         "old30/4UUL.pdb.gz"
+      ],
+      "parts": [
+        {
+          "name": "coordinates-04.zip.part00",
+          "size": 33554432,
+          "sha256": "0e3e302e00f2d2ebe2a9d9d3f75c276af7b91b70630ab20a59c403de86773370"
+        },
+        {
+          "name": "coordinates-04.zip.part01",
+          "size": 33554432,
+          "sha256": "3a1696667c7cf070101e4797b32bf4de982cfd449eaf945ca1805d312f732674"
+        },
+        {
+          "name": "coordinates-04.zip.part02",
+          "size": 33554432,
+          "sha256": "aaab9adbce3828261d67533c7aa40303a860b4f87871a13a30b4b180ab418a6b"
+        },
+        {
+          "name": "coordinates-04.zip.part03",
+          "size": 33554432,
+          "sha256": "8d172ad4563fa67bf4aae4b930c47b22ff7ba3e60ed2b66937ee38a32ecc95b5"
+        },
+        {
+          "name": "coordinates-04.zip.part04",
+          "size": 33554432,
+          "sha256": "7080f6ed6a4b905f20b4c4743646c93415f783fed5e394f7f0ba9e1c411e3686"
+        },
+        {
+          "name": "coordinates-04.zip.part05",
+          "size": 33554432,
+          "sha256": "d91b8604ff7fa798aeac5f2db3ccbd1cf1ad8b6812ae0347c169e3414afcec6c"
+        },
+        {
+          "name": "coordinates-04.zip.part06",
+          "size": 33554432,
+          "sha256": "e2417562b86ecb987d033f4d8551a9715dcb47a3b79d1b2eebc79e2f0a445739"
+        },
+        {
+          "name": "coordinates-04.zip.part07",
+          "size": 33554432,
+          "sha256": "f7bbf800f2b6742c51b97d0707272b76c4552a8e0e532a4989d911d3363d8498"
+        },
+        {
+          "name": "coordinates-04.zip.part08",
+          "size": 33554432,
+          "sha256": "6b42862afe10d5c8e46b3217ec8dda966ee376e7da3db61208ca704e3aaebf74"
+        },
+        {
+          "name": "coordinates-04.zip.part09",
+          "size": 33554432,
+          "sha256": "1f67fcd17fb18c8fd8504df7d1f75009f94c270bda359bb066316df0e8cc1f0a"
+        },
+        {
+          "name": "coordinates-04.zip.part10",
+          "size": 33554432,
+          "sha256": "7f6cb94bb776ddce7f9a0ea23b6d48c08e7355b09b4141d6e193309a7d4851ad"
+        },
+        {
+          "name": "coordinates-04.zip.part11",
+          "size": 33554432,
+          "sha256": "4f5110e10a675d18350f251ff22c2dfc6e8ccf2129f9777b1e5aecd31190815b"
+        },
+        {
+          "name": "coordinates-04.zip.part12",
+          "size": 33554432,
+          "sha256": "5d6ba9d0f6ce1cb5843855135933edb04f4f0ea715f4161096221e8f3529eac6"
+        },
+        {
+          "name": "coordinates-04.zip.part13",
+          "size": 33554432,
+          "sha256": "e1c18802f88a0a7b10a4c12c50864324f78056b0468132190a3664ac130b9ba9"
+        },
+        {
+          "name": "coordinates-04.zip.part14",
+          "size": 33554432,
+          "sha256": "ab580c30320fc7dd7585acb7386e489550cb53d2808b0965d8b5250663a15484"
+        },
+        {
+          "name": "coordinates-04.zip.part15",
+          "size": 33554432,
+          "sha256": "4979eab86147e73d86e2b62507282aeea2cb9228e383724e3720881843099226"
+        },
+        {
+          "name": "coordinates-04.zip.part16",
+          "size": 33554432,
+          "sha256": "87028e655565bd3d0db3a478e73075c61e4fd43b1f1d682b6f08cf73d2842222"
+        },
+        {
+          "name": "coordinates-04.zip.part17",
+          "size": 33554432,
+          "sha256": "f90081943368b447bff2937ba9495e23e9a6af8dca8894ea020d453ae846728c"
+        },
+        {
+          "name": "coordinates-04.zip.part18",
+          "size": 33554432,
+          "sha256": "599ea7f86d0f6deae6eeda789c0bd1498cd73b0ebee5c9e5d3683e4861a2cfd0"
+        },
+        {
+          "name": "coordinates-04.zip.part19",
+          "size": 33554432,
+          "sha256": "2b9627c0a2aca3a6b5ab8af1666f569acde973c4f1f1d708d14641cf6aea1301"
+        },
+        {
+          "name": "coordinates-04.zip.part20",
+          "size": 29481211,
+          "sha256": "15410a23a5d1d6edb349af83024db07ec4af76a7ee5de29e917147c85d0e3989"
+        }
       ]
     },
     {
@@ -23656,6 +24084,113 @@
         "old30/6XJE.pdb.gz",
         "old30/6XJL.pdb.gz",
         "old30/6XKB.pdb.gz"
+      ],
+      "parts": [
+        {
+          "name": "coordinates-05.zip.part00",
+          "size": 33554432,
+          "sha256": "3252eab9b4373bc95f80e1d7b623ceb17258ef01f26aa4cbe3943269c4fac051"
+        },
+        {
+          "name": "coordinates-05.zip.part01",
+          "size": 33554432,
+          "sha256": "d1f2dd36e4d36f42be8f8242a18f275c14224d548d1fec3bee22e3def9e142e9"
+        },
+        {
+          "name": "coordinates-05.zip.part02",
+          "size": 33554432,
+          "sha256": "5588fa1f1116a1611ed259e101986773711fe0b4c9e3f8e82611e2f81345fb5f"
+        },
+        {
+          "name": "coordinates-05.zip.part03",
+          "size": 33554432,
+          "sha256": "00d5f5974da03c7c57918807ea056ac5887a75f2726c2a15741c1a3c5db0cfa9"
+        },
+        {
+          "name": "coordinates-05.zip.part04",
+          "size": 33554432,
+          "sha256": "51a786aeed4a53523071412fda1946f5d49bd254ad39ba5ed42349cb60ed1047"
+        },
+        {
+          "name": "coordinates-05.zip.part05",
+          "size": 33554432,
+          "sha256": "efd1f6f806f9433ec04fdf8cac5e52ba5034918a51c50a751c1af844e3a0d89e"
+        },
+        {
+          "name": "coordinates-05.zip.part06",
+          "size": 33554432,
+          "sha256": "e0070e228b8bcd897d42f59ec6d22497a1d62b29d96a5a5828c5bfcd09ebb615"
+        },
+        {
+          "name": "coordinates-05.zip.part07",
+          "size": 33554432,
+          "sha256": "f86a1ab3d7ee4725c128b72ee14a6d7eeaa9ece9a85b83019d2b95abeb5c0ffe"
+        },
+        {
+          "name": "coordinates-05.zip.part08",
+          "size": 33554432,
+          "sha256": "d7aa806291992f600089701e079bf61297cdeb428d58c0e8d20a479b0b35b613"
+        },
+        {
+          "name": "coordinates-05.zip.part09",
+          "size": 33554432,
+          "sha256": "d662b6ad137d625efe6ecbd0b635a0f27f9d58b2b4ce7efd64b38678385ae84e"
+        },
+        {
+          "name": "coordinates-05.zip.part10",
+          "size": 33554432,
+          "sha256": "e2ac16223e33c5317ff2700932427cc50c2c3622e4936e0e0a2226c87ff2e580"
+        },
+        {
+          "name": "coordinates-05.zip.part11",
+          "size": 33554432,
+          "sha256": "e8ab0d960ec1065114386edab7c3d171c1cefae3d85088ab02d00a15a359ab6b"
+        },
+        {
+          "name": "coordinates-05.zip.part12",
+          "size": 33554432,
+          "sha256": "14719b4897895933adf4bb62e0c85003d3a8d8830e41197d3defa250d0362b68"
+        },
+        {
+          "name": "coordinates-05.zip.part13",
+          "size": 33554432,
+          "sha256": "c3a717baab6e321e3f24ead6baca827d49b71d645751712d3ac7b10830223b1e"
+        },
+        {
+          "name": "coordinates-05.zip.part14",
+          "size": 33554432,
+          "sha256": "125df38fa6e1d640070b8dad23adca8112de3c46edf213cadc04db4f051926ca"
+        },
+        {
+          "name": "coordinates-05.zip.part15",
+          "size": 33554432,
+          "sha256": "715f675f50a2f1e8a3ebd8a4e2ca3a57be97bddcb78e1abdfadc83acbedf4214"
+        },
+        {
+          "name": "coordinates-05.zip.part16",
+          "size": 33554432,
+          "sha256": "8a19a3caa3e79e37b91077fabbf9f8c22b541196046a03e18b37b7c7f9997d64"
+        },
+        {
+          "name": "coordinates-05.zip.part17",
+          "size": 33554432,
+          "sha256": "092e13e11e745a184ab197a693493c6c9fb2ac367690eb2ee2fb34ee4a19b4aa"
+        },
+        {
+          "name": "coordinates-05.zip.part18",
+          "size": 33554432,
+          "sha256": "da20854ac6f8a35707892e8c9465e756728e5949a9a2767777c4fb0e6e552361"
+        },
+        {
+          "name": "coordinates-05.zip.part19",
+          "size": 33554432,
+          "sha256": "b048ba256b024f45b43b957001d5e841033e74ada1e5b67460b7d23a2625f5cb"
+        },
+        {
+          "name": "coordinates-05.zip.part20",
+          "size": 29302537,
+          "sha256": "de8a57318d43e661baea25e9487ccfd0ebfaad3d5dbc2525adc439371b7ce762"
+        }
       ]
     },
     {
@@ -27677,6 +28212,98 @@
         "old30/9ZRC.pdb.gz",
         "old30/9ZWW.pdb.gz",
         "old30/9ZXA.pdb.gz"
+      ],
+      "parts": [
+        {
+          "name": "coordinates-06.zip.part00",
+          "size": 33554432,
+          "sha256": "8b3af1c8616ed055560bb58396eaa290030bd8f29a0b30b39793fc1cb61819f1"
+        },
+        {
+          "name": "coordinates-06.zip.part01",
+          "size": 33554432,
+          "sha256": "9c0f6f546d440011977f7f3899c2fb6524ac95ab8571fbf3018f8d39d05cebab"
+        },
+        {
+          "name": "coordinates-06.zip.part02",
+          "size": 33554432,
+          "sha256": "cae57e87cc1eb5fc41b6d11216759617f96c98a7db6bde50ef687317ca8b3684"
+        },
+        {
+          "name": "coordinates-06.zip.part03",
+          "size": 33554432,
+          "sha256": "a58c9aa8f984f20d784ea6a332bd492bbcf47b86b271916acc360db09ac02073"
+        },
+        {
+          "name": "coordinates-06.zip.part04",
+          "size": 33554432,
+          "sha256": "7cf98e5a5446ad4e3fb27caedfb714172a82a9bd0766b1bf6f317ca35cae0042"
+        },
+        {
+          "name": "coordinates-06.zip.part05",
+          "size": 33554432,
+          "sha256": "21e7ca2d35ff2df80f8caabb5026c35dab8192e0cad5a0953f3426fe7486959e"
+        },
+        {
+          "name": "coordinates-06.zip.part06",
+          "size": 33554432,
+          "sha256": "5a34aefc8e3661e9bade357b3b055503a9ade157a059a26b596d9c98df484cba"
+        },
+        {
+          "name": "coordinates-06.zip.part07",
+          "size": 33554432,
+          "sha256": "acf777bea098306530507ae8452dde7b09b1d043d606925f747a22484ddd672c"
+        },
+        {
+          "name": "coordinates-06.zip.part08",
+          "size": 33554432,
+          "sha256": "a904b1b53531b1f0ee7013ee7d583c9b27eda557e59f6787f92fd1c370cfb56b"
+        },
+        {
+          "name": "coordinates-06.zip.part09",
+          "size": 33554432,
+          "sha256": "b79e101b161a74f037b48e708904a675e27f836de70aeebb839061adf23a7c1f"
+        },
+        {
+          "name": "coordinates-06.zip.part10",
+          "size": 33554432,
+          "sha256": "959740b4cb527e6aaad78e668919bcdeb9ae81c3555e613057ebfc8179eff885"
+        },
+        {
+          "name": "coordinates-06.zip.part11",
+          "size": 33554432,
+          "sha256": "8391aa1a797d4b875bde5523e1c42f060745ca07d79b05dbf33d8eb47ac1ef47"
+        },
+        {
+          "name": "coordinates-06.zip.part12",
+          "size": 33554432,
+          "sha256": "3e474a386ae73bdbc9bffd4d2c3386f37b6f0e0a1183b5185506c52226c4aa60"
+        },
+        {
+          "name": "coordinates-06.zip.part13",
+          "size": 33554432,
+          "sha256": "d6d3c258c46a913e9aa68c3c48bc423b48e51dfad9c4a347621f4fa681b52d75"
+        },
+        {
+          "name": "coordinates-06.zip.part14",
+          "size": 33554432,
+          "sha256": "322ad1e728948c5d2d1363ea76d2cec7277354b4cd0600754340fdf1de980b2f"
+        },
+        {
+          "name": "coordinates-06.zip.part15",
+          "size": 33554432,
+          "sha256": "33c43b939fa4261a1a8b99f06e065481db6848bc9e2491cfb5319f298dca2d58"
+        },
+        {
+          "name": "coordinates-06.zip.part16",
+          "size": 33554432,
+          "sha256": "e72b1ccb97ec85ebd47ffd81a2ba8672ec49b3c41db728ad8458f6031c21a70d"
+        },
+        {
+          "name": "coordinates-06.zip.part17",
+          "size": 22619885,
+          "sha256": "20c2a02d29eee097ad39d99362ba955bcd8fa6f85f4836be34b69bc45c33d776"
+        }
       ]
     }
   ]

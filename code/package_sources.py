@@ -69,6 +69,8 @@ def main():
     copy(study/'chen-b.pdf', ROOT/'OriginalPaper.pdf')
     copy(study/'course_report/COURSE_REPORT.pdf', ROOT/'report/COURSE_REPORT.pdf')
     copy(study/'course_report/COURSE_REPORT.md', ROOT/'report/COURSE_REPORT.md')
+    for path in (study/'course_report/figures').glob('*.png'):
+        copy(path, ROOT/'report/figures'/path.name)
     for name in ('search_query.json','run_summary.json'):
         copy(study.parent/'pdb_subset'/name,data/'evidence/acquisition/old30'/name)
     for name in ('configuration.json','final_summary.json','selection/search_query.json'):
@@ -93,6 +95,12 @@ def main():
     if current:
         bundles.append(current)
     dump(data/'reference_files.json', records)
+    benchmark_ids = {row['target'].split('/')[0].upper()
+                     for row in json.loads((frozen/'benchmark_selection.json').read_text())}
+    for path, _, _ in files:
+        path = Path(path)
+        if path.name.split('.')[0].upper() in benchmark_ids:
+            copy(path, data/'benchmark_coordinates'/path.name)
     if args.archives:
         archive_dir = data/'archives'
         archive_dir.mkdir(exist_ok=True)
@@ -107,8 +115,13 @@ def main():
                         raise ValueError(f'Coordinate checksum mismatch: {member}')
                     bundle.write(member, relative)
             tempfile.replace(path)
+            parts = []
+            with path.open('rb') as stream:
+                while payload := stream.read(32 * 2**20):
+                    parts.append({'name':f'{filename}.part{len(parts):02}', 'size':len(payload),
+                                  'sha256':hashlib.sha256(payload).hexdigest()})
             assets.append({'name':filename,'size':path.stat().st_size,'sha256':sha(path),
-                           'files':[relative for _,relative,_,_ in members]})
+                           'files':[relative for _,relative,_,_ in members], 'parts':parts})
             print(filename, len(members), path.stat().st_size, flush=True)
         dump(data/'release_archives.json', {'tag':'dataset-v1', 'archives':assets})
     print(f'Packaged {len(records)} reference files ({sum(r["bytes"] for r in records):,} bytes)', flush=True)
