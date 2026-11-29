@@ -231,7 +231,17 @@ The original ordering required 2.74 million counted nodes compared with 6.55 mil
 
 For the reference-weighting comparison, we excluded the source entry and grouped chains by identical canonical sequences from the frozen chain inventory. Within each sequence, weight was divided equally among all its structures and models, retaining structural variability. This yielded approximately 31,615 sequence units per motif. Over all finite LRMSD jumps, the maximum absolute change between chain- and sequence-equal lower CDFs ranged from 0.00054 to 0.02365 across motifs. Propagating unresolved and unusable scores into matched upper CDF bounds gave a maximum difference of 0.02367. The original nonredundant subset membership and redundancy cutoff were unavailable. This sensitivity addresses repeated exact sequences in the modern archive, while near-identical sequences and rare-tail decisions warrant separate checks.
 
-### 4.9. Predicting measured substrate preference in LDH and MDH
+### 4.9. Testing ligand-pose transfer in muconate lactonizing enzymes
+
+The same overall reaction can proceed through different stereochemical mechanisms. We evaluated two homologous muconate lactonizing enzymes (MLEs) whose mechanistic labels came from deuterium incorporation and NMR measurements [15]. Both form (4S)-muconolactone. The Pf-5 enzyme follows a syn course and the M. smegmatis enzyme follows an anti course. This gives an experimentally established distinction even when the catalytic residue identities and reaction product agree.
+
+We used the product-bound structures 3DGB and 3DG6 as templates, and 3FJ4 and 3DG7 as held-out crystal entries. The motif comprises two lysines and three magnesium-coordinating acidic residues. We searched each chain using Cα and a functional-center representation with lysine NZ and acidic carboxylate midpoints. A protein-only rigid fit transferred the template product. The target product oxygen O6 was reserved for scoring. Metal-only and product-free structures supplied additional correspondence controls, for 48 total searches across 13 chains from seven entries.
+
+![Figure 12. Protein-only motif LRMSD versus the position error of the transferred lactone carbonyl oxygen. Each point represents one chain and template pair. The two shapes denote separate target crystal entries.](figures/mle_product_transfer.png)
+
+On the product-bound test chains, both methods recovered all five catalytic residues in all 24 searches. Across mechanisms, Cα LRMSD was 0.254–0.269 Å, while the transferred carbonyl oxygen missed by 8.50–8.64 Å. Transfers between crystals of the same enzyme missed by 0.11–0.20 Å. Using functional centers left a cross-mechanism error of 8.02–8.14 Å. The transferred carbonyl also moved away from the experimentally discussed contact nitrogen, changing cross-mechanism Cα transfer distances from the observed 2.97–3.98 Å to 9.71–11.43 Å. These values show that the local alignment alone was insufficient for successful product-pose transfer. The repeating chain observations describe two proteins with product structures, and the NMR evidence establishes the stereochemical courses independently of the coordinate analysis.
+
+### 4.10. Predicting measured substrate preference in LDH and MDH
 
 This extension used measured turnover of two alternative substrates as the outcome. We curated four wild-type enzymes for which pyruvate and oxaloacetate efficiencies could be paired under the same conditions within an assay [10–13]. The response was the base-10 log of their efficiency ratio. The common mass normalization cancels for the Vmax/Km ratio of L. pentosus. We defined near-balanced activity as measured turnover on both substrates and efficiencies within fivefold (absolute log ratio ≤0.699). Assay conditions differ across proteins, so the response is specific to the reported conditions. In particular, the older L. casei measurements used a different pH for each substrate. We used the two pH 4.8 measurements in Mori et al. instead.
 
@@ -246,7 +256,7 @@ We checked deposited polymer sequences against UniProt and accepted only exact a
 
 We compared full-length global sequence distance, a five-site Cα fit, and a combined distance with specificity-pocket side-chain geometry and residue identity. Global BLOSUM62 alignment defined corresponding sites in E. coli numbering. Core positions were 117, 146, 150, 153 and 177. Pocket positions were 81, 85, 87, 210 and 214. The combined distance averaged the core LRMSD in units of 1 Å, the median side-chain centroid RMSD in units of 2 Å after the core fit, and the fraction of pocket labels that differed. These distances were calculated from protein residues alone. The same exponential distance-weighted predictor was used for all three comparisons, with bandwidth equal to the median between-cluster distance in the training fold and equal prior weight per cluster. At the primary threshold of 60% global identity with 80% alignment coverage, L. pentosus and L. casei (67.5% identity) belonged to the same held-out cluster. The other two proteins formed singleton clusters.
 
-![Figure 12. LDH/MDH substrate preference measured kinetically and predicted with complete 60%-identity sequence clusters held out. Each protein contributes one measured value and one prediction per method. The shaded range marks efficiencies within fivefold.](figures/ldh_specificity.png)
+![Figure 13. LDH/MDH substrate preference measured kinetically and predicted with complete 60%-identity sequence clusters held out. Each protein contributes one measured value and one prediction per method. The shaded range marks efficiencies within fivefold.](figures/ldh_specificity.png)
 
 The cluster-balanced mean absolute errors on the log10 scale were 6.32 for sequence, 7.93 for the Cα core, and 6.42 for Cα plus pocket. The held-out training-mean baseline was 6.89. The pocket reduced error by 1.52 log units relative to the Cα core and increased it by 0.10 relative to sequence. Two-sided paired sign tests on three cluster-level error differences gave Holm-adjusted p=1.00 for both contrasts. The tests are exploratory because there are three clusters and their cross-validation training sets overlap. When the only quantitative MDH was held out, its measured outcome was outside the training response range. The interpolating predictor therefore could not recover this extreme.
 
@@ -315,6 +325,8 @@ This project reproduces the operational structure of MA and its reference-statis
 [13] Mori S, Niide T, Toya Y, Shimizu H. A method for predicting enzyme substrate specificity residues using homologous sequence information. Protein Science. 2025;34:e70318. https://doi.org/10.1002/pro.70318
 
 [14] Cendrin F, Chroboczek J, Zaccai G, Eisenberg H, Mevarech M. Cloning, sequencing, and expression in Escherichia coli of the gene coding for malate dehydrogenase of the extremely halophilic archaebacterium Haloarcula marismortui. Biochemistry. 1993;32:4308–4313. https://doi.org/10.1021/bi00067a020
+
+[15] Sakai A, Fedorov AA, Fedorov EV, et al. Evolution of enzymatic activities in the enolase superfamily: stereochemically distinct mechanisms in two families of cis,cis-muconate lactonizing enzymes. Biochemistry. 2009;48:1445–1453. https://doi.org/10.1021/bi802277h
 
 ## Appendix A. Supplementary Reproduction Figures
 

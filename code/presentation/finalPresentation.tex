@@ -180,19 +180,13 @@
   \end{columns}
 \end{frame}
 
-\begin{frame}{A later study tested ligand-space constraints}
-  \begin{columns}[T,onlytextwidth]
-    \column{.47\textwidth}
-    \kicker{Chen et al. (2006)}
-    Cavity-Aware Match Augmentation required free space for a ligand. Across 18 motifs, the paper reports 80\% false-positive removal and 87\% true-positive retention relative to their point motifs.
-    \column{.47\textwidth}
-    \kicker{What it suggests for this project}
-    Our five representations describe occupied residue positions. A cavity constraint adds a separate source of evidence.
+\begin{frame}{An exact catalytic-site match misplaced the product}
+  \centering
+  \includegraphics[width=.87\textwidth,height=.55\textheight,keepaspectratio]{report/figures/mle_product_transfer.pdf}
 
-    \medskip
-    Test the constraint on the independently labeled positive and functional-conflict cohorts, holding the evaluation families out when choosing the rule.
-  \end{columns}
-  \notefoot{Chen et al., \emph{Cavity-Aware Motifs Reduce False Positives in Protein Function Prediction}, CSB 2006.}
+  \small Both enzymes form the same product by different NMR-supported mechanisms.\par
+  Cross-mechanism C$\alpha$ fit: $0.25$--$0.27$~\AA. Carbonyl error: $8.50$--$8.64$~\AA.
+  \notefoot{Sakai et al., Biochemistry, 2009. The rigid fit used protein atoms alone. Held-out product coordinates were used to score transfer.}
 \end{frame}
 
 \begin{frame}{LDH and MDH were evaluated against measured turnover}
@@ -231,6 +225,9 @@
 
   \medskip
   The README identifies the inputs, commands, figures that correspond to the paper and the optional faster path for statistical review.
+  \medskip
+
+  \href{https://github.com/albertcheng19/CSE407-Zheng-final}{GitHub repository and frozen inputs}
   \notefoot{Chen BY, Fofanov VY, Kristensen DM, Kimmel M, Lichtarge O, Kavraki LE. Algorithms for Structural Comparison and Statistical Analysis of 3D Protein Motifs. PSB 2005, 334--345.}
 \end{frame}
 \end{document}
