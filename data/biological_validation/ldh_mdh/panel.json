@@ -1,0 +1,56 @@
+{
+  "sequence_reference": "P61889",
+  "core_positions": [117, 146, 150, 153, 177],
+  "pocket_positions": [81, 85, 87, 210, 214],
+  "primary_cluster_identity": 0.60,
+  "sensitivity_cluster_identity": 0.70,
+  "cluster_coverage": 0.80,
+  "balanced_log10_window": 0.6989700043360189,
+  "proteins": [
+    {
+      "id": "EcMDH", "name": "E. coli MDH", "accession": "P61889",
+      "efficiency": {"pyruvate": 0.14, "oxaloacetate": 23000000, "units": "M^-1 s^-1", "estimator": "kcat/Km; low-substrate slope for pyruvate"},
+      "assay": "Yin and Kirsch Table 1 and Nicholls et al.; 30 C, pH 7.5; source reports comparable result at 37 C, pH 8.0.",
+      "source": "https://doi.org/10.1073/pnas.0708265104",
+      "primary": "3HHP", "alternative": "2PWZ"
+    },
+    {
+      "id": "GsLDH", "name": "G. stearothermophilus LDH", "accession": "P00344",
+      "efficiency": {"pyruvate": 4200000, "oxaloacetate": 4000, "units": "M^-1 s^-1", "estimator": "kcat/Km"},
+      "assay": "Wilks et al. 1988, wild type; 25 C and pH 6.0 per Yin and Kirsch Table 1.",
+      "source": "https://doi.org/10.1126/science.3201242",
+      "primary": "1LDN"
+    },
+    {
+      "id": "LpLDH", "name": "L. pentosus LDH", "accession": "P56511",
+      "efficiency": {"pyruvate": 690, "oxaloacetate": 315, "units": "(U/mg)/mM", "estimator": "Vmax/Km; common enzyme mass cancels"},
+      "assay": "Arai et al. 2001 Table 1, JCM1558 (ATCC 8041) wild type without FBP; 50 mM MES pH 6.0, 0.1 mM NADH, 30 C. Cloned gene traced via the authors' LPLDH work.",
+      "source": "https://doi.org/10.1128/JB.183.1.397-400.2001",
+      "primary": "1EZ4"
+    },
+    {
+      "id": "LcLDH", "name": "L. casei LDH", "accession": "P00343",
+      "efficiency": {"pyruvate": 220.5, "oxaloacetate": 1.7, "units": "mM^-1 s^-1", "estimator": "kcat/Km"},
+      "assay": "Mori et al. 2025 Table S7; wild type P00343; 50 mM acetate pH 4.8, 0.3 mM NADH, 3 mM FBP. Temperature not stated in the kinetic-assay section.",
+      "source": "https://doi.org/10.1002/pro.70318",
+      "supplement": "https://pmc-oa-opendata.s3.amazonaws.com/PMC12461433.1/PRO-34-e70318-s001.pdf",
+      "primary": "2ZQZ", "alternative": "2ZQY"
+    },
+    {
+      "id": "HmMDH", "name": "H. marismortui MDH", "accession": "Q07841",
+      "efficiency": null,
+      "assay": "Cendrin et al. 1993, native enzyme; oxaloacetate turnover and no reported pyruvate activity. No numerical detection limit for the ratio. Direction-only external control; never fitted.",
+      "source": "https://doi.org/10.1021/bi00067a020",
+      "primary": "4JCO"
+    }
+  ],
+  "entries": {
+    "3HHP": {"sha256": "efd96f908a7c92dc6ddc4cf4d7dc92e27116a8782b3243af47ba7142cd377360", "uniprot_ends_missing": [0, 0], "state": "open"},
+    "2PWZ": {"sha256": "23d8437896378aa898bfe87c19aca9c6e174849f908aa34772180c8de9cbfa70", "uniprot_ends_missing": [0, 0], "state": "apo"},
+    "1LDN": {"sha256": "a027290a8766728718330bdf821243a81b4d655798642555079c184fc40a9aff", "uniprot_ends_missing": [0, 1], "state": "NAD, oxamate, FBP"},
+    "1EZ4": {"sha256": "f0898eaab5991e057edaa351198506a7dfd40eae16ceeeb64b4b764baeb67d39", "uniprot_ends_missing": [2, 0], "state": "NAD"},
+    "2ZQZ": {"sha256": "ca4f9d316fc765f9c804a14d2601ff291f59dfe4887d3fd4019578a137910bca", "uniprot_ends_missing": [0, 0], "state": "unliganded R state"},
+    "2ZQY": {"sha256": "0bc54fcb02be15341515b8d179383e34863159d59099bc2134415ad3516732df", "uniprot_ends_missing": [0, 0], "state": "unliganded T state"},
+    "4JCO": {"sha256": "a10b40e6c425a84103d4dd78620a015c12a1d9f0eb5aea22887c88ed53f9769b", "uniprot_ends_missing": [0, 0], "state": "high-salt crystallization"}
+  }
+}

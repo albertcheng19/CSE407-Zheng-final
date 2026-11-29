@@ -83,6 +83,7 @@ TABLE_TITLES=[
 'Prespecified failure-case families. Original and extended AUCs use different negatives.',
 'Sampling accuracy and individual rarity-threshold stability.',
 'Comparison with the experiments reported by Chen et al. (2005).',
+'LDH/MDH assay-to-structure mapping for the quantitative endpoint.',
 'Reproducibility artifacts and their evidential roles.'
 ]
 

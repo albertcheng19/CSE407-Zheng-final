@@ -168,10 +168,17 @@ This case tests whether a correct five-residue match can transfer the
 observed product geometry between enzymes with an identical overall reaction
 and different experimentally established mechanisms. See
 report/BIOLOGICAL_VALIDATION.md for the experimental evidence, interpretation,
-and a second, prospective test of dehydrogenase substrate preferences.
-The MLE case also runs standalone, with no coordinate download:
+and a paired-kinetic test of LDH/MDH substrate preference. The latter matches
+four quantitative wild types and one directional control to deposited
+structures, verifies their deposited polymer sequences, and compares three
+predictors with whole-sequence-cluster holdout. The LDH/MDH run writes
+ldh_predictions.csv, ldh_specificity.json, and ldh_specificity.pdf/.png in
+the same directory. The JSON includes 60%/70% cluster thresholds, alternate
+structures, pairwise scores, per-chain coverage, and corrected sign tests.
+Both cases also run standalone, with no coordinate download:
 
     python code/mle_validation.py
+    python code/ldh_specificity.py
 
 HOW THE CODE IS USED
 
@@ -215,6 +222,10 @@ code/comparison_plot.py
 code/describe_sources.py
   Command: python code/describe_sources.py
   Role and output: Refreshes this source-file appendix.
+
+code/ldh_specificity.py
+  Command: python code/ldh_specificity.py
+  Role and output: Compares sequence, C-alpha core and pocket predictors against curated paired kinetic efficiencies. Writes the leave-cluster-out predictions, statistics and figure under outputs/biological-validation. Also invoked by runProject.py.
 
 code/mle_validation.py
   Command: python code/mle_validation.py

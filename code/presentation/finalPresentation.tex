@@ -195,6 +195,34 @@
   \notefoot{Chen et al., \emph{Cavity-Aware Motifs Reduce False Positives in Protein Function Prediction}, CSB 2006.}
 \end{frame}
 
+\begin{frame}{LDH and MDH were evaluated against measured turnover}
+  \small
+  \begin{tabular}{@{}llr@{}}
+    \toprule
+    Assayed wild type & Matched structure & Pyruvate / oxaloacetate efficiency\\
+    \midrule
+    \emph{E. coli} MDH & 3HHP & $6.09\times10^{-9}$\\
+    \emph{G. stearothermophilus} LDH & 1LDN & 1,050\\
+    \emph{L. casei} LDH & 2ZQZ & 129.7\\
+    \emph{L. pentosus} LDH & 1EZ4 & \textbf{2.19}\\
+    \bottomrule
+  \end{tabular}
+  \medskip
+
+  I compared full-length sequence, C$\alpha$ core geometry and core plus side-chain pocket geometry and chemistry. At 60\% identity, both \emph{Lactobacillus} proteins were held out together.
+  \notefoot{Sources: Yin and Kirsch 2007, Wilks et al. 1988, Mori et al. 2025 and Arai et al. 2001. Each within-enzyme ratio uses matched assay conditions. One wild type contributes one observation.}
+\end{frame}
+
+\begin{frame}{All three methods missed dual activity under strict holdout}
+  \centering
+  \includegraphics[width=.88\textwidth,height=.59\textheight,keepaspectratio]{report/figures/ldh_specificity.pdf}
+
+  \small
+  Mean errors in log units: sequence 6.32, C$\alpha$ 7.93, pocket 6.42.\par
+  Both pocket comparisons: Holm-adjusted $p=1.00$ across three clusters.
+  \notefoot{At 70\% identity, sequence and pocket recovered the near-balanced call after the 67.5\%-identical relative entered training.}
+\end{frame}
+
 \begin{frame}{Reproduce the analysis}
   \large\texttt{python runProject.py}
 

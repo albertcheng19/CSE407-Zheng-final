@@ -368,6 +368,39 @@ The original ordering required 2.74 million counted nodes compared with 6.55 mil
 For the reference-weighting comparison, we excluded the source entry and grouped chains by identical canonical sequences from the frozen chain inventory. Within each sequence, weight was divided equally among all its structures and models, retaining structural variability. This yielded approximately 31,615 sequence units per motif. Over all finite LRMSD jumps, the maximum absolute change between chain- and sequence-equal lower CDFs ranged from 0.00054 to 0.02365 across motifs. Propagating unresolved and unusable scores into matched upper CDF bounds gave a maximum difference of 0.02367. The original nonredundant subset membership and redundancy cutoff were unavailable. This sensitivity addresses repeated exact sequences in the modern archive, while near-identical sequences and rare-tail decisions warrant separate checks.
 
 
+\subsection{Predicting measured substrate preference in LDH and MDH}
+
+This extension used measured turnover of two alternative substrates as the outcome. We curated four wild-type enzymes for which pyruvate and oxaloacetate efficiencies could be paired under the same conditions within an assay [10–13]. The response was the base-10 log of their efficiency ratio. The common mass normalization cancels for the Vmax/\allowbreak{}Km ratio of L. pentosus. We defined near-balanced activity as measured turnover on both substrates and efficiencies within fivefold (absolute log ratio ≤0.699). Assay conditions differ across proteins, so the response is specific to the reported conditions. In particular, the older L. casei measurements used a different pH for each substrate. We used the two pH 4.8 measurements in Mori et al. instead.
+
+
+\begin{table}[htbp]\centering\small
+\caption{LDH/\allowbreak{}MDH assay-to-structure mapping for the quantitative endpoint.}
+\begin{tabular}{>{\RaggedRight\arraybackslash}p{0.16000\dimexpr\textwidth-10\tabcolsep\relax}>{\RaggedRight\arraybackslash}p{0.19000\dimexpr\textwidth-10\tabcolsep\relax}>{\RaggedRight\arraybackslash}p{0.15000\dimexpr\textwidth-10\tabcolsep\relax}>{\RaggedRight\arraybackslash}p{0.29000\dimexpr\textwidth-10\tabcolsep\relax}>{\RaggedRight\arraybackslash}p{0.21000\dimexpr\textwidth-10\tabcolsep\relax}}
+\toprule
+\textbf{Wild-type protein} & \textbf{UniProt} & \textbf{Primary PDB and complete chains} & \textbf{Pyruvate/\allowbreak{}oxaloacetate efficiency ratio} & \textbf{Assay source} \\
+\midrule
+E. coli MDH & P61889 & 3HHP A, C & 6.09 × 10⁻⁹ & Yin and Kirsch, Table 1 [10] \\
+G. stearothermophilus LDH & P00344 & 1LDN A–H & 1,050 & Wilks et al. [11] \\
+L. pentosus LDH & P56511 & 1EZ4 B, D & 2.19 & Arai et al., Table 1 [12] \\
+L. casei LDH & P00343 & 2ZQZ B, E, F & 129.7 & Mori et al., Table S7 [13] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We checked deposited polymer sequences against UniProt and accepted only exact aligned sequences with the documented terminal omissions. 1EMD differs from the E. coli reference at two positions, including residue 80 beside the specificity loop. We used sequence-matched 3HHP instead. All structural comparisons used chains with complete core and pocket atoms, taking the median distance across chain pairs. A chain was never an independent kinetic observation. H. marismortui 4JCO provided a separate directional control. Pyruvate activity was undetected in its source study [14], so we kept the response out of numerical fitting and scoring.
+
+
+We compared full-length global sequence distance, a five-site Cα fit, and a combined distance with specificity-pocket side-chain geometry and residue identity. Global BLOSUM62 alignment defined corresponding sites in E. coli numbering. Core positions were 117, 146, 150, 153 and 177. Pocket positions were 81, 85, 87, 210 and 214. The combined distance averaged the core LRMSD in units of 1 Å, the median side-chain centroid RMSD in units of 2 Å after the core fit, and the fraction of pocket labels that differed. These distances were calculated from protein residues alone. The same exponential distance-weighted predictor was used for all three comparisons, with bandwidth equal to the median between-cluster distance in the training fold and equal prior weight per cluster. At the primary threshold of 60\% global identity with 80\% alignment coverage, L. pentosus and L. casei (67.5\% identity) belonged to the same held-out cluster. The other two proteins formed singleton clusters.
+
+
+\begin{figure}[htbp]\centering\includegraphics[width=\linewidth,height=0.60\textheight,keepaspectratio]{figures/ldh_specificity.pdf}\caption{LDH/\allowbreak{}MDH substrate preference measured kinetically and predicted with complete 60\%-identity sequence clusters held out. Each protein contributes one measured value and one prediction per method. The shaded range marks efficiencies within fivefold.}\end{figure}
+
+The cluster-balanced mean absolute errors on the log10 scale were 6.32 for sequence, 7.93 for the Cα core, and 6.42 for Cα plus pocket. The held-out training-mean baseline was 6.89. The pocket reduced error by 1.52 log units relative to the Cα core and increased it by 0.10 relative to sequence. Two-sided paired sign tests on three cluster-level error differences gave Holm-adjusted p=1.00 for both contrasts. The tests are exploratory because there are three clusters and their cross-validation training sets overlap. When the only quantitative MDH was held out, its measured outcome was outside the training response range. The interpolating predictor therefore could not recover this extreme.
+
+
+The measured L. pentosus ratio was 2.19. Its predicted log10 ratios were −1.74 (sequence), −4.83 (Cα) and −2.28 (Cα plus pocket). All three missed the near-balanced sample at the primary threshold. The five pocket residue identities were identical in L. pentosus and L. casei. At the looser 70\% threshold, their folds split and sequence and Cα plus pocket returned L. pentosus to the near-balanced band, with predictions of −0.15 and −0.06. They simultaneously missed the measured pyruvate preference of L. casei. The better prediction for L. pentosus under that split therefore has limited value as evidence of generalization to a new clade. Substituting the T-state structure 2ZQY for the R-state 2ZQZ shifted the L. casei Cα prediction by 0.63 log units and the pocket prediction by 0.02. All three models assigned the direction-only H. marismortui control to the oxaloacetate side.
+
+
 \FloatBarrier\section{Discussion}
 
 \subsection{What was reproduced, and what the extension adds}
@@ -432,6 +465,16 @@ This project reproduces the operational structure of MA and its reference-statis
 \begingroup\small\noindent [8] Chen BY, Bryant DH, Fofanov VY, Kristensen DM, Cruess AE, Kimmel M, Lichtarge O, Kavraki LE. Cavity-aware motifs reduce false positives in protein function prediction. Computational Systems Bioinformatics Conference. 2006;5:311–323. \url{https://www.cse.lehigh.edu/~chen/papers/pdfs/csb2006.pdf}\par\endgroup
 
 \begingroup\small\noindent [9] Kristensen DM, Chen BY, Fofanov VY, Ward RM, Lisewski AM, Kimmel M, Kavraki LE, Lichtarge O. Recurrent use of evolutionary importance for functional annotation of proteins based on local structural similarity. Protein Science. 2006;15:1530–1536. \url{https://www.kavrakilab.rice.edu/publications/kristensen-chen2006recurrent-use-of.pdf}\par\endgroup
+
+\begingroup\small\noindent [10] Yin Y, Kirsch JF. Identification of functional paralog shift mutations: conversion of Escherichia coli malate dehydrogenase to a lactate dehydrogenase. PNAS. 2007;104:17353–17357. \url{https://doi.org/10.1073/pnas.0708265104}\par\endgroup
+
+\begingroup\small\noindent [11] Wilks HM, Hart KW, Feeney R, et al. A specific, highly active malate dehydrogenase by redesign of a lactate dehydrogenase framework. Science. 1988;242:1541–1544. \url{https://doi.org/10.1126/science.3201242}\par\endgroup
+
+\begingroup\small\noindent [12] Arai K, Kamata T, Uchikoba H, Fushinobu S, Matsuzawa H, Taguchi H. Some Lactobacillus L-lactate dehydrogenases exhibit comparable catalytic activities for pyruvate and oxaloacetate. Journal of Bacteriology. 2001;183:397–400. \url{https://doi.org/10.1128/JB.183.1.397-400.2001}\par\endgroup
+
+\begingroup\small\noindent [13] Mori S, Niide T, Toya Y, Shimizu H. A method for predicting enzyme substrate specificity residues using homologous sequence information. Protein Science. 2025;34:e70318. \url{https://doi.org/10.1002/pro.70318}\par\endgroup
+
+\begingroup\small\noindent [14] Cendrin F, Chroboczek J, Zaccai G, Eisenberg H, Mevarech M. Cloning, sequencing, and expression in Escherichia coli of the gene coding for malate dehydrogenase of the extremely halophilic archaebacterium Haloarcula marismortui. Biochemistry. 1993;32:4308–4313. \url{https://doi.org/10.1021/bi00067a020}\par\endgroup
 
 \FloatBarrier\clearpage\appendix\setcounter{figure}{0}\renewcommand{\thefigure}{S\arabic{figure}}
 
