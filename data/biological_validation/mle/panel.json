@@ -1,0 +1,22 @@
+{
+  "mechanistic_evidence": "https://doi.org/10.1021/bi802277h",
+  "product_dictionary": "https://www.rcsb.org/ligand/MUC",
+  "product_atoms": ["C1", "C2", "C3", "C4", "C5", "C6", "O1", "O2", "O3", "O6"],
+  "carbonyl_oxygen": "O6",
+  "site_roles": ["protonating_lysine", "metal_aspartate_1", "metal_glutamate", "metal_aspartate_2", "stabilizing_lysine"],
+  "site_labels": ["K", "D", "E", "D", "K"],
+  "enzymes": {
+    "Pf5": {"mechanism": "syn", "residues": [171, 200, 226, 251, 275], "carbonyl_contact": [24, "NE2"]},
+    "Ms": {"mechanism": "anti", "residues": [162, 191, 217, 242, 266], "carbonyl_contact": [294, "NE2"]},
+    "Pp": {"mechanism": "syn", "residues": [169, 198, 224, 249, 273], "carbonyl_contact": null}
+  },
+  "structures": {
+    "3DGB": {"enzyme": "Pf5", "role": "source", "chains": ["A"], "sha256": "318e7deb0c0db506ba8237f55bfaae874ebd062e53834fd644781394a7a0d551"},
+    "3DG6": {"enzyme": "Ms", "role": "source", "chains": ["A"], "sha256": "489f2e9d703c3609ae393e16fa1585517b859dd6be43755b9c389ffe68d843eb"},
+    "3FJ4": {"enzyme": "Pf5", "role": "product_test", "chains": ["A", "B"], "sha256": "dc6c02b21f1d674a82fc746d3be370e31b73a4aecf0492753baca09598cc313d"},
+    "3DG7": {"enzyme": "Ms", "role": "product_test", "chains": ["A", "B", "C", "D"], "sha256": "672203f4a3934a66b39434f5c449e56d2425fa367b17001b695a28aef8cbac34"},
+    "3CT2": {"enzyme": "Pf5", "role": "metal_only", "chains": ["A", "B"], "sha256": "f2462cc02c17670da437cc0df623986b41cf0e348d4290138e979dc0d262c150"},
+    "3DG3": {"enzyme": "Ms", "role": "metal_only", "chains": ["A"], "sha256": "372af25f9f977d0cf1a585c422970a4ba1aff0a977f71e183e468ef8b54db990"},
+    "1MUC": {"enzyme": "Pp", "role": "additional_syn_protein", "chains": ["A", "B"], "sha256": "b6c633e1f823ad4836a3ad0ec50bd1d2282f72d5ef6fcaa6b6401a50096c72bd"}
+  }
+}

@@ -158,6 +158,21 @@ representations in the slides and report. The paper prints 95.4 percent beside
   principal figure has a 300 dpi PNG counterpart. The full technical report
   accompanies the package under report/COURSE_REPORT.pdf.
 
+BIOLOGICAL VALIDATION PILOT
+
+The runner also evaluates a separate muconate lactonizing enzyme (MLE) case
+on seven frozen entries in data/biological_validation/mle. It writes
+mle_comparisons.csv and mle_product_transfer.pdf/.png in
+outputs/full/biological-validation (or outputs/quick/biological-validation).
+This case tests whether a correct five-residue match can transfer the
+observed product geometry between enzymes with an identical overall reaction
+and different experimentally established mechanisms. See
+report/BIOLOGICAL_VALIDATION.md for the experimental evidence, interpretation,
+and a second, prospective test of dehydrogenase substrate preferences.
+The MLE case also runs standalone, with no coordinate download:
+
+    python code/mle_validation.py
+
 HOW THE CODE IS USED
 
 The next appendix lists every source file, including earlier research and
@@ -200,6 +215,10 @@ code/comparison_plot.py
 code/describe_sources.py
   Command: python code/describe_sources.py
   Role and output: Refreshes this source-file appendix.
+
+code/mle_validation.py
+  Command: python code/mle_validation.py
+  Role and output: Runs the separate MLE mechanistic case study on seven packaged PDB entries. Writes the per-comparison CSV and product-transfer plot under outputs/biological-validation. Also invoked by runProject.py.
 
 code/package_sources.py
   Command: python code/package_sources.py PATH_TO_STUDY --archives

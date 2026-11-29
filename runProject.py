@@ -93,6 +93,8 @@ def main():
     #    ranked versus shuffled CA searches. Reuse the scored reference matrix.
     run(CODE/'paper_followup.py', '--workers', str(args.workers))
     run(CODE/'submission_stages.py', 'report')
+    # 7. Evaluate the separate MLE biological pilot on its packaged structures.
+    run(CODE/'mle_validation.py', '--output', str(work/'biological-validation'))
     summary = json.loads((v5/'matrix_manifest.json').read_text(encoding='utf-8'))
     print(f'\nCompleted {mode} analysis of {summary["logical_searches"]:,} reference comparisons.')
     print(f'Results: {v5}')
