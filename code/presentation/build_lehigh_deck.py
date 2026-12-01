@@ -138,12 +138,13 @@ def build(template, poster, output, work):
         return page
 
     s = slide(0)
-    text(s,"CSE 407  /  Structural Bioinformatics",.79,.90,8.4,.32,16,bold=True,color=BLUE,center=True)
-    text(s,"Reproducing\nMatch Augmentation",.77,1.43,8.46,1.72,48,bold=True,color=WHITE,center=True)
-    text(s,"From evolutionary rankings to biochemical validation",.82,3.28,8.36,.30,19,color=BLUE,center=True)
-    text(s,"Ruizhe Zheng · Lehigh University",.75,3.91,8.5,.27,14,color=WHITE,center=True)
-    text(s,"Based on Chen et al. · Pacific Symposium on Biocomputing 2005",2.75,4.95,6.65,.22,9,
-         color=WHITE,link=PAPER)
+    text(s,"CSE 407  /  Structural Bioinformatics",.79,.64,8.4,.32,16,bold=True,color=BLUE,center=True)
+    text(s,"Reproducing\nMatch Augmentation",.77,1.08,8.46,1.72,48,bold=True,color=WHITE,center=True)
+    text(s,"From evolutionary rankings to biochemical validation",.82,2.92,8.36,.30,19,color=BLUE,center=True)
+    text(s,"ORIGINAL PAPER  ·  CHEN ET AL.  ·  PSB 2005",1.25,3.49,7.5,.22,10,bold=True,color=BLUE,center=True)
+    text(s,"Algorithms for Structural Comparison\nand Statistical Analysis of 3D Protein Motifs",
+         1.25,3.76,7.5,.56,15,color=WHITE,center=True,link=PAPER)
+    text(s,"Ruizhe Zheng · Lehigh University",.75,4.57,8.5,.27,13,color=WHITE,center=True)
 
     s = slide()
     head(s,"ORIGINAL PAPER  /  HYPOTHESES","What does evolutionary ranking buy us?")
