@@ -162,8 +162,15 @@ BIOLOGICAL VALIDATION PILOT
 
 The runner also evaluates a separate muconate lactonizing enzyme (MLE) case
 on seven frozen entries in data/biological_validation/mle. It writes
-mle_comparisons.csv and mle_product_transfer.pdf/.png in
+mle_comparisons.csv, mle_product_transfer.pdf/.png, and mle_viewer.html in
 outputs/full/biological-validation (or outputs/quick/biological-validation).
+Open mle_viewer.html with Google Chrome. The HTML is self-contained and
+renders the 24 exact product transfers with native WebGL. Select a
+source/target pair and C-alpha or functional-center fit. Compare the teal
+deposited target ligand with the orange transferred source ligand. The
+dashed line measures the O6 separation. Hidden layers can be toggled, and
+dragging or the arrow keys rotate the overlay. The displayed LRMSD and O6
+gap come from the same protein-only fit as mle_comparisons.csv.
 This case tests whether a correct five-residue match can transfer the
 observed product geometry between enzymes with an identical overall reaction
 and different experimentally established mechanisms. See
@@ -178,6 +185,7 @@ structures, pairwise scores, per-chain coverage, and corrected sign tests.
 Both cases also run standalone, with no coordinate download:
 
     python code/mle_validation.py
+    python code/mle_viewer.py
     python code/ldh_specificity.py
 
 HOW THE CODE IS USED
@@ -197,16 +205,26 @@ Figures 1–4 and the secondary findings with this project. Section 4.8 gives
 the new order and sequence-weighting experiments. Section 5.4 discusses the
 two 2006 follow-up papers and how they inform the proposal extension.
 
-The slides compare published Figures 2, 3 and 4 side by side with results from
-this project. To refresh the slide inputs after a project run, install PyMuPDF
-in the project environment and run:
+The ten-slide Lehigh-template presentation compares published Figures 2, 3
+and 4 with the reproduction and presents the two biochemical extensions.
+Slide 8 shows the default 3D product transfer. Its live view is generated at
+outputs/quick/biological-validation/mle_viewer.html (or outputs/full with a
+full run). The English notes in code/presentation/lehigh_talk.md cover all
+slides in 15 minutes.
+
+To refresh the slide comparison figures, install PyMuPDF and run:
 
     python code/presentation/prepare_assets.py outputs/quick
-    xelatex -jobname=CSE407-Zheng-finalPresentation code/presentation/finalPresentation.tex
 
-Use outputs/full instead of outputs/quick when working from a completed full
-run. To recreate the technical report PDF from the submitted manuscript and
-figures, install PyMuPDF and run:
+To rebuild the editable deck, use the supplied Lehigh PowerPoint template and
+save a Chrome screenshot of the viewer URL with ?poster appended. Install
+PyMuPDF, Pillow and python-pptx in a separate authoring environment and run:
+
+    python code/presentation/build_lehigh_deck.py --template "Lehigh University Presentation Template.pptx" --poster outputs/mle-poster.png --output outputs/CSE407-Zheng-finalPresentation.pptx --speaker-pdf outputs/CSE407-Zheng-15minute-speaker-script.pdf
+
+Export the resulting deck to PDF from PowerPoint. The template and these
+authoring libraries are only required for slide editing. To recreate the
+technical report PDF, install PyMuPDF and run:
 
     python code/research/course_report/build_report.py --report-dir report
     cd report
@@ -231,6 +249,14 @@ code/mle_validation.py
   Command: python code/mle_validation.py
   Role and output: Runs the separate MLE mechanistic case study on seven packaged PDB entries. Writes the per-comparison CSV and product-transfer plot under outputs/biological-validation. Also invoked by runProject.py.
 
+code/mle_viewer.py
+  Command: python code/mle_viewer.py --output outputs/quick/biological-validation
+  Role and output: Verifies fitted and deposited MUC coordinates against the computed MLE CSV and generates mle_viewer.html in the same directory. Also invoked by runProject.py.
+
+code/mle_viewer_template.html
+  Command: python code/mle_viewer.py --output outputs/quick/biological-validation
+  Role and output: Provides the native WebGL rendering and controls for the generated offline HTML opened in Chrome.
+
 code/package_sources.py
   Command: python code/package_sources.py PATH_TO_STUDY --archives
   Role and output: Maintainer command. Populates frozen study inputs and six local ZIP shards from the source workspace.
@@ -239,9 +265,17 @@ code/paper_followup.py
   Command: python runProject.py --from-frozen-scores
   Role and output: Runs the matched-only comparisons, equal-sequence CDF sensitivity and within-MA rank perturbations. Writes paper_followup.json, rank_order_searches.json and figures/PaperStyle_Rarity.pdf. Also invoked by the no-argument entry point.
 
+code/presentation/build_lehigh_deck.py
+  Command: python code/presentation/build_lehigh_deck.py --template "Lehigh University Presentation Template.pptx" --poster outputs/mle-poster.png --output outputs/CSE407-Zheng-finalPresentation.pptx
+  Role and output: Assembles the current Lehigh-template slide deck from comparison figures, the Chrome poster, and timed speaker notes. The optional --speaker-pdf also exports the timed manuscript.
+
+code/presentation/lehigh_talk.md
+  Command: python code/presentation/build_lehigh_deck.py --template "Lehigh University Presentation Template.pptx" --poster outputs/mle-poster.png --output outputs/CSE407-Zheng-finalPresentation.pptx --speaker-pdf outputs/CSE407-Zheng-15minute-speaker-script.pdf
+  Role and output: The editable 15-minute manuscript and source of the slide-specific presenter notes.
+
 code/presentation/finalPresentation.tex
   Command: xelatex -jobname=CSE407-Zheng-finalPresentation code/presentation/finalPresentation.tex
-  Role and output: Compiles the final slides from the repository root with XeLaTeX, Beamer, Arial and the bundled assets.
+  Role and output: Compiles the earlier Beamer slide layout with screenshots and comparison figures. The current submission uses the Lehigh PowerPoint template.
 
 code/presentation/prepare_assets.py
   Command: python code/presentation/prepare_assets.py outputs/quick

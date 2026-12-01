@@ -94,7 +94,9 @@ def main():
     run(CODE/'paper_followup.py', '--workers', str(args.workers))
     run(CODE/'submission_stages.py', 'report')
     # 7. Run the MLE and LDH/MDH follow-ups on their packaged evidence.
+    # Export a standalone Chrome WebGL view from the computed MLE transfers.
     run(CODE/'mle_validation.py', '--output', str(work/'biological-validation'))
+    run(CODE/'mle_viewer.py', '--output', str(work/'biological-validation'))
     run(CODE/'ldh_specificity.py', '--output', str(work/'biological-validation'))
     summary = json.loads((v5/'matrix_manifest.json').read_text(encoding='utf-8'))
     print(f'\nCompleted {mode} analysis of {summary["logical_searches"]:,} reference comparisons.')

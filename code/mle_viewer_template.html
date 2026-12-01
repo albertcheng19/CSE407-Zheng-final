@@ -1,0 +1,231 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MLE product transfer | CSE 407</title>
+<style>
+:root{font:16px/1.45 system-ui,sans-serif;color:#271c16;background:#f6f2ec;--brown:#502d0e;--teal:#00796d;--orange:#bd471f}
+*{box-sizing:border-box}body{margin:0}main{margin:24px auto;padding:0 24px 20px;max-width:1130px}
+h1{font-size:clamp(25px,4vw,38px);line-height:1.12;margin:0 0 .35em;color:var(--brown)}
+p{margin:.35em 0 1em}.controls,.legend{display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:12px 0}
+select,button{font:inherit;color:inherit;background:white;border:1px solid #b7aa9f;border-radius:5px;padding:.28em .5em}
+button{cursor:pointer}.legend span{display:inline-flex;gap:.38em;align-items:center}
+.dot{display:inline-block;width:.65em;height:.65em;border-radius:50%}.teal{background:var(--teal)}.orange{background:var(--orange)}.gray{background:#7c7470}
+#stage{position:relative;overflow:hidden;background:#fff;border:1px solid #d6cbc1;border-radius:8px}
+canvas{display:block;width:100%;height:min(56vh,560px);min-height:300px;touch-action:none;cursor:grab}canvas:active{cursor:grabbing}
+#metric{font-weight:650;color:var(--brown);padding:.7rem 1rem;border-top:1px solid #e4dad0;margin:0;background:#fcfaf7}
+footer{font-size:.84rem;color:#50443d}a{color:var(--brown)}
+body.poster{background:white}body.poster main{margin:0;padding:0;max-width:none}
+body.poster h1,body.poster .controls,body.poster .legend,body.poster .description,body.poster footer,body.poster #metric{display:none}
+body.poster #stage{border:0;border-radius:0}body.poster canvas{height:100vh;min-height:0}
+</style>
+</head>
+<body><main>
+<h1>Five catalytic residues align. The product can still move.</h1>
+<p class="description">Muconate lactonizing enzyme. Match Augmentation fits the protein sites and transfers the source muconolactone into the target frame.</p>
+<div class="controls">
+  <label>Source → target <select id="pair"></select></label>
+  <label>Fit <select id="rep"><option value="ca">Cα</option><option value="functional">Functional centers</option></select></label>
+  <label><input id="trace" type="checkbox" checked> Target Cα trace</label>
+  <label><input id="sites" type="checkbox" checked> Five matched pairs</label>
+  <label><input id="distance" type="checkbox" checked> O6 gap</label>
+  <button id="reset" type="button">Reset view</button>
+</div>
+<div class="legend">
+  <span><i class="dot teal"></i>Observed target product and sites</span>
+  <span><i class="dot orange"></i>Transferred source product and sites</span>
+  <span><i class="dot gray"></i>Target chain and carbonyl O6 gap</span>
+</div>
+<div id="stage">
+  <canvas id="view" tabindex="0" aria-label="Interactive 3D overlay. Drag or use arrow keys to rotate, and use the wheel or plus and minus keys to zoom."></canvas>
+  <p id="metric" aria-live="polite">Initializing WebGL…</p>
+</div>
+<footer>
+  Drag to rotate, scroll to zoom, or focus the view and use the arrow and plus/minus keys.
+  Large spheres are product heavy atoms. Small paired spheres are the five fit coordinates.
+  The dashed segment connects the two O6 atoms. Only nearby consecutive target Cα positions are shown.
+  <a href="https://doi.org/10.1021/bi802277h">Sakai et al. (2009)</a> ·
+  <a href="https://www.rcsb.org/ligand/MUC">wwPDB MUC component</a>
+</footer>
+</main>
+<script id="scenes" type="application/json">__MLE_SCENES__</script>
+<script>
+"use strict";
+const $ = id => document.getElementById(id);
+const data = JSON.parse($("scenes").textContent);
+const canvas = $("view");
+const query = new URLSearchParams(location.search);
+if (query.has("poster")) document.body.classList.add("poster");
+const gl = canvas.getContext("webgl", {antialias:true, preserveDrawingBuffer:query.has("poster")});
+if (!gl) {
+  $("metric").textContent = "WebGL could not start. Open the file in Google Chrome with graphics acceleration available.";
+  throw new Error("WebGL unavailable");
+}
+const vert = `
+attribute vec3 p, n, color;
+uniform vec3 right, up, front;
+uniform vec2 scale;
+uniform float depth;
+varying vec3 tint;
+void main(){
+  gl_Position=vec4(dot(p,right)*scale.x,dot(p,up)*scale.y,-dot(p,front)*depth,1.);
+  vec3 normal=vec3(dot(n,right),dot(n,up),dot(n,front));
+  float light=.56+.44*max(0.,dot(normal,normalize(vec3(-.32,.55,1.))));
+  tint=color*light;
+}`;
+const frag = `precision mediump float; varying vec3 tint; void main(){gl_FragColor=vec4(tint,1.);}`;
+function shader(type, source){
+  const obj=gl.createShader(type);
+  gl.shaderSource(obj,source); gl.compileShader(obj);
+  if(!gl.getShaderParameter(obj,gl.COMPILE_STATUS)) throw new Error(gl.getShaderInfoLog(obj));
+  return obj;
+}
+const prog=gl.createProgram();
+gl.attachShader(prog,shader(gl.VERTEX_SHADER,vert));
+gl.attachShader(prog,shader(gl.FRAGMENT_SHADER,frag));
+gl.linkProgram(prog);
+if(!gl.getProgramParameter(prog,gl.LINK_STATUS)) throw new Error(gl.getProgramInfoLog(prog));
+gl.useProgram(prog);
+const buffer=gl.createBuffer();
+gl.bindBuffer(gl.ARRAY_BUFFER,buffer);
+["p","n","color"].forEach((key,i)=>{
+  const pos=gl.getAttribLocation(prog,key);
+  gl.enableVertexAttribArray(pos); gl.vertexAttribPointer(pos,3,gl.FLOAT,false,36,12*i);
+});
+const uniforms=Object.fromEntries(["right","up","front","scale","depth"].map(k=>[k,gl.getUniformLocation(prog,k)]));
+gl.clearColor(1,1,1,1);
+gl.enable(gl.DEPTH_TEST);
+
+const add=(a,b)=>a.map((x,i)=>x+b[i]);
+const sub=(a,b)=>a.map((x,i)=>x-b[i]);
+const mul=(a,t)=>a.map(x=>x*t);
+const dot=(a,b)=>a.reduce((sum,x,i)=>sum+x*b[i],0);
+const cross=(a,b)=>[a[1]*b[2]-a[2]*b[1],a[2]*b[0]-a[0]*b[2],a[0]*b[1]-a[1]*b[0]];
+const length=a=>Math.hypot(...a);
+const unit=a=>mul(a,1/length(a));
+const ref=[.07,.60,.52], moved=[.90,.34,.14], trace=[.79,.77,.74], gap=[.28,.22,.25];
+const TAU=2*Math.PI;
+let vertices=[], zoom=1, yaw=0, pitch=0, axes, radius, frame=0;
+
+function vertex(p,n,c){vertices.push(...p,...n,...c);}
+function quad(p,n,c){
+  [0,1,2,0,2,3].forEach(i=>vertex(p[i],n[i],c));
+}
+function sphere(center,r,c){
+  const ns=(i,j)=>{
+    const t=i*Math.PI/10, f=j*TAU/14;
+    return [Math.sin(t)*Math.cos(f),Math.sin(t)*Math.sin(f),Math.cos(t)];
+  };
+  for(let i=0;i<10;i++) for(let j=0;j<14;j++){
+    const n=[ns(i,j),ns(i+1,j),ns(i+1,j+1),ns(i,j+1)];
+    quad(n.map(a=>add(center,mul(a,r))),n,c);
+  }
+}
+function rod(a,b,r,c){
+  if(length(sub(b,a))<.001)return;
+  const axis=unit(sub(b,a));
+  const right=unit(cross(axis,Math.abs(axis[2])<.8?[0,0,1]:[0,1,0]));
+  const up=cross(axis,right);
+  for(let i=0;i<10;i++){
+    const n=[i,i+1].map(j=>add(mul(right,Math.cos(j*TAU/10)),mul(up,Math.sin(j*TAU/10))));
+    quad([add(a,mul(n[0],r)),add(b,mul(n[0],r)),add(b,mul(n[1],r)),add(a,mul(n[1],r))],
+         [n[0],n[0],n[1],n[1]],c);
+  }
+}
+function ligand(points,color){
+  data.bonds.forEach(([i,j])=>rod(points[i],points[j],.17,color));
+  points.forEach((p,i)=>sphere(p,i===data.oxygen?.38:.25,color));
+}
+function rotate(v,axis,angle){
+  const c=Math.cos(angle),s=Math.sin(angle);
+  return add(add(mul(v,c),mul(cross(axis,v),s)),mul(axis,dot(v,axis)*(1-c)));
+}
+function camera(c){
+  const delta=sub(c.transferred[data.oxygen],c.observed[data.oxygen]);
+  const right=unit(delta);
+  const candidates=c.targetSite.map(p=>sub(p,mul(right,dot(p,right))));
+  const up=unit(candidates.sort((a,b)=>length(b)-length(a))[0]);
+  return [right,up,cross(right,up)];
+}
+function schedule(){if(!frame)frame=requestAnimationFrame(draw);}
+function draw(){
+  frame=0;
+  const dpr=Math.min(devicePixelRatio,2);
+  const w=Math.round(canvas.clientWidth*dpr),h=Math.round(canvas.clientHeight*dpr);
+  if(canvas.width!==w || canvas.height!==h){canvas.width=w;canvas.height=h;}
+  gl.viewport(0,0,w,h);
+  gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);
+  const up=axes[1];
+  const right=rotate(axes[0],up,yaw);
+  const nextUp=rotate(up,right,pitch);
+  gl.uniform3fv(uniforms.right,right);
+  gl.uniform3fv(uniforms.up,nextUp);
+  gl.uniform3fv(uniforms.front,cross(right,nextUp));
+  const aspect=w/h, scale=zoom/radius;
+  gl.uniform2f(uniforms.scale,scale/Math.max(1,aspect),scale*Math.min(1,aspect));
+  gl.uniform1f(uniforms.depth,1/(radius*3));
+  gl.drawArrays(gl.TRIANGLES,0,vertices.length/9);
+  document.body.dataset.webgl="ready";
+}
+function scene(reset=false){
+  const c=data.cases.find(r=>r.source+" → "+r.target===$("pair").value && r.representation===$("rep").value);
+  if(reset){
+    yaw=pitch=0; zoom=1;
+    axes=camera(c);
+    const points=[...c.observed,...c.transferred,...c.targetSite,...c.sourceSite];
+    radius=Math.max(8.2,Math.max(...points.map(p=>Math.abs(dot(p,axes[1]))))+1.4);
+  }
+  vertices=[];
+  if($("trace").checked)c.trace.forEach(([a,b])=>rod(a,b,.115,trace));
+  if($("sites").checked)c.targetSite.forEach((p,i)=>{
+    rod(p,c.sourceSite[i],.065,gap);
+    sphere(p,.24,ref); sphere(c.sourceSite[i],.21,moved);
+  });
+  if($("distance").checked){
+    const a=c.observed[data.oxygen],d=sub(c.transferred[data.oxygen],a),n=Math.max(1,Math.ceil(length(d)*2));
+    for(let i=0;i<n;i++)rod(add(a,mul(d,i/n)),add(a,mul(d,(i+.55)/n)),.053,gap);
+  }
+  ligand(c.observed,ref); ligand(c.transferred,moved);
+  gl.bufferData(gl.ARRAY_BUFFER,new Float32Array(vertices),gl.STATIC_DRAW);
+  $("metric").textContent=`${c.source} (${c.mechanisms[0]}) → ${c.target} (${c.mechanisms[1]})  ·  Five-residue LRMSD ${c.score.toFixed(2)} Å  ·  Product carbonyl O6 error ${c.error.toFixed(2)} Å`;
+  schedule();
+}
+const casePair=c=>c.source+" → "+c.target;
+const pairs=new Map(data.cases.map(c=>[casePair(c),c.mechanisms]));
+for(const [pair,mechanisms] of pairs){
+  $("pair").add(new Option(pair+" ("+mechanisms.join(" → ")+")",pair));
+}
+const defaultPair="3DGB/A → 3DG7/A";
+if(pairs.has(defaultPair))$("pair").value=defaultPair;
+function selectPair(){
+  const reps=data.cases.filter(c=>casePair(c)===$("pair").value).map(c=>c.representation);
+  for(const option of $("rep").options)option.disabled=!reps.includes(option.value);
+  if(!reps.includes($("rep").value))$("rep").value=reps[0];
+  scene(true);
+}
+$("pair").addEventListener("change",selectPair);
+$("rep").addEventListener("change",()=>scene(true));
+["trace","sites","distance"].forEach(id=>$(id).addEventListener("change",()=>scene()));
+$("reset").onclick=()=>scene(true);
+let pointer;
+canvas.onpointerdown=e=>{pointer=[e.clientX,e.clientY];canvas.setPointerCapture(e.pointerId);};
+canvas.onpointermove=e=>{
+  if(!pointer)return;
+  yaw+=(e.clientX-pointer[0])*.008; pitch+=(e.clientY-pointer[1])*.008;
+  pointer=[e.clientX,e.clientY];schedule();
+};
+canvas.onlostpointercapture=()=>{pointer=null;};
+function zoomBy(f){zoom=Math.min(4,Math.max(.4,zoom*f));schedule();}
+canvas.addEventListener("wheel",e=>{e.preventDefault();zoomBy(Math.exp(-e.deltaY*.001));},{passive:false});
+canvas.onkeydown=e=>{
+  const move={ArrowLeft:[-.12,0],ArrowRight:[.12,0],ArrowUp:[0,-.12],ArrowDown:[0,.12]}[e.key];
+  if(move){yaw+=move[0];pitch+=move[1];schedule();}
+  else if(e.key==="+"||e.key==="=")zoomBy(1.12);
+  else if(e.key==="-")zoomBy(1/1.12);
+  else return;
+  e.preventDefault();
+};
+new ResizeObserver(schedule).observe(canvas);
+selectPair();
+</script></body></html>
