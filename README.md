@@ -4,7 +4,10 @@ Ruizhe Zheng, Lehigh University. See [readme.txt](readme.txt) for the reproducti
 
 Install the environment from `environment.yml`, then run `python runProject.py` from the repository root.
 
-- [Final presentation](CSE407-Zheng-finalPresentation.pdf)
+- [Final presentation (submission PDF)](CSE407-Zheng-finalPresentation.pdf)
+- [15-minute English speaker script (PDF)](report/presentation/CSE407-Zheng-15minute-speaker-script.pdf)
+- [Editable PowerPoint with speaker notes](report/presentation/CSE407-Zheng-finalPresentation.pptx)
+- [Editable speaker script](code/presentation/lehigh_talk.md)
 - [Reproduced paper](OriginalPaper.pdf)
 - [Course report](report/COURSE_REPORT.pdf)
 - [Biological validation pilot and follow-up design](report/BIOLOGICAL_VALIDATION.md)
