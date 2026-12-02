@@ -139,11 +139,12 @@ def build(template, poster, output, work):
 
     s = slide(0)
     text(s,"CSE 407  /  Structural Bioinformatics",.79,.64,8.4,.32,16,bold=True,color=BLUE,center=True)
-    text(s,"Reproducing\nMatch Augmentation",.77,1.08,8.46,1.72,48,bold=True,color=WHITE,center=True)
-    text(s,"From evolutionary rankings to biochemical validation",.82,2.92,8.36,.30,19,color=BLUE,center=True)
-    text(s,"ORIGINAL PAPER  ·  CHEN ET AL.  ·  PSB 2005",1.25,3.49,7.5,.22,10,bold=True,color=BLUE,center=True)
-    text(s,"Algorithms for Structural Comparison\nand Statistical Analysis of 3D Protein Motifs",
-         1.25,3.76,7.5,.56,15,color=WHITE,center=True,link=PAPER)
+    text(s,"ALGORITHMS FOR STRUCTURAL COMPARISON AND\nSTATISTICAL ANALYSIS OF 3D PROTEIN MOTIFS",
+         .35,1.53,9.3,1.02,24.5,bold=True,color=WHITE,center=True)
+    text(s,"Reproducing and extending Match Augmentation",.55,2.85,8.9,.36,20,
+         color=BLUE,center=True)
+    text(s,"Chen et al. · Pacific Symposium on Biocomputing, 2005",1.0,3.67,8.0,.29,13,
+         color=WHITE,center=True,link=PAPER)
     text(s,"Ruizhe Zheng · Lehigh University",.75,4.57,8.5,.27,13,color=WHITE,center=True)
 
     s = slide()
